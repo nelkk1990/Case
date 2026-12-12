@@ -1,0 +1,20 @@
+{
+ "long_kokoro_am_michael.wav": {
+  "dur": 111.6,
+  "wpm": 149,
+  "wer": 0.029,
+  "f0_sd": 3.78
+ },
+ "long_pocket_george.wav": {
+  "dur": 92.0,
+  "wpm": 181,
+  "wer": 0.029,
+  "f0_sd": 2.97
+ },
+ "long_supertonic_M1.wav": {
+  "dur": 118.8,
+  "wpm": 140,
+  "wer": 0.018,
+  "f0_sd": 4.6
+ }
+}

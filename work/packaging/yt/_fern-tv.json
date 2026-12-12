@@ -1,0 +1,457 @@
+{
+ "handle": "@fern-tv",
+ "name": "fern",
+ "channelId": "UCODHrzPMGbNv67e84WDZhQQ",
+ "desc": "Armchair documentaries, almost weekly\n\nMade by @Simplicissimus\nOccasional voice-overs by @hoog-youtube\n",
+ "latest": [
+  {
+   "id": "03PJMQ5b2PE",
+   "title": "The Jewel Thieves Who Outsmarted the World",
+   "meta": [
+    "1.6M",
+    "1d ago"
+   ],
+   "dur": [
+    "21:25"
+   ]
+  },
+  {
+   "id": "vAis3lOIwf8",
+   "title": "The Hunt for the Dark Web\u2019s Worst Criminals",
+   "meta": [
+    "5M",
+    "8d ago"
+   ],
+   "dur": [
+    "25:28"
+   ]
+  },
+  {
+   "id": "wA2DRkzGfr4",
+   "title": "The Worst New YouTube Sponsor",
+   "meta": [
+    "5.9M",
+    "2w ago"
+   ],
+   "dur": [
+    "37:11"
+   ]
+  },
+  {
+   "id": "grBaH7LMnEY",
+   "title": "The iPhone Battery Conspiracy",
+   "meta": [
+    "4.7M",
+    "2w ago"
+   ],
+   "dur": [
+    "37:19"
+   ]
+  },
+  {
+   "id": "JaAn-rwwG6w",
+   "title": "The Scariest Movement in America",
+   "meta": [
+    "5.6M",
+    "4w ago"
+   ],
+   "dur": [
+    "51:30"
+   ]
+  },
+  {
+   "id": "oc8G53Tbsvs",
+   "title": "How the Internet Exposed a $10,000,000 Scam",
+   "meta": [
+    "7M",
+    "1mo ago"
+   ],
+   "dur": [
+    "48:10"
+   ]
+  },
+  {
+   "id": "kp0jkUqVuok",
+   "title": "NATO's Plan If Russia Attacks Tomorrow",
+   "meta": [
+    "5.2M",
+    "1mo ago"
+   ],
+   "dur": [
+    "17:32"
+   ]
+  },
+  {
+   "id": "JN_d89-FEKk",
+   "title": "The Stoner Kids Dealing Guns to the Army",
+   "meta": [
+    "2.8M",
+    "1mo ago"
+   ],
+   "dur": [
+    "46:48"
+   ]
+  },
+  {
+   "id": "88itHnh8eMI",
+   "title": "How Teenagers Got Past America's Toughest Security",
+   "meta": [
+    "2.5M",
+    "1mo ago"
+   ],
+   "dur": [
+    "1:57:16"
+   ]
+  },
+  {
+   "id": "dU7gCt-7kKk",
+   "title": "The Strangest Place on the Internet",
+   "meta": [
+    "4.7M",
+    "2mo ago"
+   ],
+   "dur": [
+    "46:53"
+   ]
+  },
+  {
+   "id": "4zxG_oUxBg4",
+   "title": "The Scariest Building in Europe",
+   "meta": [
+    "3.3M",
+    "2mo ago"
+   ],
+   "dur": [
+    "24:50"
+   ]
+  },
+  {
+   "id": "WOOwVvYoq5I",
+   "title": "The Most Disgusting Influencer Campaign of 2026",
+   "meta": [
+    "12M",
+    "2mo ago"
+   ],
+   "dur": [
+    "20:49"
+   ]
+  },
+  {
+   "id": "d61n1isTfeo",
+   "title": "Why El Mencho Was So Hard to Catch",
+   "meta": [
+    "9.9M",
+    "2mo ago"
+   ],
+   "dur": [
+    "25:50"
+   ]
+  },
+  {
+   "id": "hK8kzWOBi-U",
+   "title": "The FBI's Most Valuable Agent",
+   "meta": [
+    "8.3M",
+    "3mo ago"
+   ],
+   "dur": [
+    "50:56"
+   ]
+  },
+  {
+   "id": "-Gnrp_caPvo",
+   "title": "The Death of Educational Content on YouTube",
+   "meta": [
+    "11M",
+    "3mo ago"
+   ],
+   "dur": [
+    "28:11"
+   ]
+  },
+  {
+   "id": "65hjeAq6Oq0",
+   "title": "McDonald's Darkest Secret",
+   "meta": [
+    "3.1M",
+    "3mo ago"
+   ],
+   "dur": [
+    "29:16"
+   ]
+  },
+  {
+   "id": "zy6ZN1qM3sY",
+   "title": "The Unsolved Murder in Room 1046",
+   "meta": [
+    "6.6M",
+    "3mo ago"
+   ],
+   "dur": [
+    "35:33"
+   ]
+  },
+  {
+   "id": "a4EcjsnM6ro",
+   "title": "The Insane Hunt for China's Biggest Scammer",
+   "meta": [
+    "3.5M",
+    "3mo ago"
+   ],
+   "dur": [
+    "30:00"
+   ]
+  },
+  {
+   "id": "Eo0JQLIG6hA",
+   "title": "Exposing a $1,900,000,000 Pharma Company",
+   "meta": [
+    "4.3M",
+    "4mo ago"
+   ],
+   "dur": [
+    "44:42"
+   ]
+  },
+  {
+   "id": "V6d8Yy7Ji68",
+   "title": "Hansa: The Infiltration of the Dark Web",
+   "meta": [
+    "5.3M",
+    "4mo ago"
+   ],
+   "dur": [
+    "24:30"
+   ]
+  },
+  {
+   "id": "TlioXObelHU",
+   "title": "The Truth About fern",
+   "meta": [
+    "2.5M",
+    "4mo ago"
+   ],
+   "dur": [
+    "12:53"
+   ]
+  },
+  {
+   "id": "xV82vkJ5Pjw",
+   "title": "Why McDonald's Avoids 1.4 Billion People",
+   "meta": [
+    "4.7M",
+    "4mo ago"
+   ],
+   "dur": [
+    "15:18"
+   ]
+  },
+  {
+   "id": "EkLmxmUfgBU",
+   "title": "Inside the Dark World of Poker Cheating",
+   "meta": [
+    "4.5M",
+    "5mo ago"
+   ],
+   "dur": [
+    "28:51"
+   ]
+  },
+  {
+   "id": "dNGUiWKn6Qs",
+   "title": "The Kid Who Hacked America",
+   "meta": [
+    "4.5M",
+    "5mo ago"
+   ],
+   "dur": [
+    "32:21"
+   ]
+  },
+  {
+   "id": "5pO-MTDW6nU",
+   "title": "Why Putin Is (Almost) Impossible to Kill",
+   "meta": [
+    "6.6M",
+    "5mo ago"
+   ],
+   "dur": [
+    "14:59"
+   ]
+  },
+  {
+   "id": "i1zD7dY7QYg",
+   "title": "How Israel Kills Journalists",
+   "meta": [
+    "2.7M",
+    "5mo ago"
+   ],
+   "dur": [
+    "27:45"
+   ]
+  },
+  {
+   "id": "OWykKXo1k7w",
+   "title": "How to Escape Auschwitz",
+   "meta": [
+    "3.2M",
+    "6mo ago"
+   ],
+   "dur": [
+    "38:37"
+   ]
+  },
+  {
+   "id": "euePG4NgpUo",
+   "title": "The Dark Web\u2019s New Deadliest Drug",
+   "meta": [
+    "4.8M",
+    "6mo ago"
+   ],
+   "dur": [
+    "27:24"
+   ]
+  },
+  {
+   "id": "hKLIxxBrM-o",
+   "title": "The Insane Story of Serbia\u2018s Human Slaughterhouse",
+   "meta": [
+    "5.1M",
+    "6mo ago"
+   ],
+   "dur": [
+    "26:04"
+   ]
+  },
+  {
+   "id": "5ZqolNRkxvM",
+   "title": "Decoding the Zodiac Killer",
+   "meta": [
+    "5.6M",
+    "6mo ago"
+   ],
+   "dur": [
+    "41:26"
+   ]
+  }
+ ],
+ "popular": [
+  {
+   "id": "aVA7aXOH1pk",
+   "title": "Mapping the Trump Shooting",
+   "meta": [
+    "22M views",
+    "2 years ago"
+   ],
+   "dur": [
+    "6:12"
+   ]
+  },
+  {
+   "id": "PmtFtWVrxFE",
+   "title": "The Kids Who Hacked The CIA",
+   "meta": [
+    "20M views",
+    "2 years ago"
+   ],
+   "dur": [
+    "23:05"
+   ]
+  },
+  {
+   "id": "gq01C2kjMiM",
+   "title": "The Hunt for the King of the Dark Web",
+   "meta": [
+    "17M views",
+    "3 years ago"
+   ],
+   "dur": [
+    "18:50"
+   ]
+  },
+  {
+   "id": "wLFY_Zu_O08",
+   "title": "How an FBI Agent Infiltrated the KKK",
+   "meta": [
+    "16M views",
+    "1 year ago"
+   ],
+   "dur": [
+    "41:05"
+   ]
+  },
+  {
+   "id": "wkVygetgeRY",
+   "title": "The Hunt for America's Smartest Killer",
+   "meta": [
+    "13M views",
+    "1 year ago"
+   ],
+   "dur": [
+    "28:10"
+   ]
+  },
+  {
+   "id": "VKXQnBlzqzs",
+   "title": "The Only Nazi Hitler Feared",
+   "meta": [
+    "12M views",
+    "9 months ago"
+   ],
+   "dur": [
+    "18:51"
+   ]
+  },
+  {
+   "id": "WOOwVvYoq5I",
+   "title": "The Most Disgusting Influencer Campaign of 2026",
+   "meta": [
+    "12M views",
+    "2 months ago"
+   ],
+   "dur": [
+    "20:49"
+   ]
+  },
+  {
+   "id": "-Gnrp_caPvo",
+   "title": "The Death of Educational Content on YouTube",
+   "meta": [
+    "11M views",
+    "3 months ago"
+   ],
+   "dur": [
+    "28:11"
+   ]
+  },
+  {
+   "id": "LZkl0_9xFOU",
+   "title": "The Kids Who Hacked Xbox",
+   "meta": [
+    "11M views",
+    "2 years ago"
+   ],
+   "dur": [
+    "27:38"
+   ]
+  },
+  {
+   "id": "pc8V5wxAXGk",
+   "title": "The Biggest Nuke in History",
+   "meta": [
+    "11M views",
+    "1 year ago"
+   ],
+   "dur": [
+    "20:55"
+   ]
+  }
+ ],
+ "about": {
+  "subscriberCountText": "5.77M subscribers",
+  "viewCountText": "780,896,127 views",
+  "videoCountText": "152 videos",
+  "joinedDateText": "Joined Sep 24, 2020",
+  "country": "Netherlands"
+ }
+}

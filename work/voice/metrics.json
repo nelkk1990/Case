@@ -1,0 +1,281 @@
+{
+ "kitten2mini_diana.wav": {
+  "dur": 19.9,
+  "wpm": 178,
+  "wer": 0.117,
+  "f0_med": 228,
+  "f0_sd_semitones": 2.7,
+  "hyp": "January 2024, a finance worker in a Rup's Hong Kong office joins a video call with the  company's chief financial officer.  The faces are familiar, so are the voices.  Then the instructions come 15 transfers 200 million Hong Kong dollars, about 25 million  US.  The money goes out, there's just one problem.  Nobody else on that call was real.",
+  "wer_norm": 0.033
+ },
+ "kitten2mini_edith.wav": {
+  "dur": 21.4,
+  "wpm": 166,
+  "wer": 0.117,
+  "f0_med": 159,
+  "f0_sd_semitones": 2.17,
+  "hyp": "January 2024, a finance worker in a Rup's Hong Kong office joins a video call with the company's  chief financial officer.  The faces are familiar, so are the voices.  Then the instructions come, 15 transfers, 200 million Hong Kong dollars, about 25 million  US.  The money goes out, there's just one problem.  Nobody else on that call was real.",
+  "wer_norm": 0.033
+ },
+ "kitten2mini_eleanor.wav": {
+  "dur": 21.2,
+  "wpm": 167,
+  "wer": 0.117,
+  "f0_med": 211,
+  "f0_sd_semitones": 1.89,
+  "hyp": "January 2024, a finance worker in a Rup's Hong Kong office joins a video call with the  company's chief financial officer.  The faces are familiar, so are the voices.  Then the instructions come, 15 transfers 200 million Hong Kong dollars, about 25 million  US.  The money goes out, there's just one problem.  Nobody else on that call was real.",
+  "wer_norm": 0.033
+ },
+ "kitten2mini_grace.wav": {
+  "dur": 19.9,
+  "wpm": 178,
+  "wer": 0.117,
+  "f0_med": 207,
+  "f0_sd_semitones": 2.22,
+  "hyp": "January 2024, a finance worker in a Rup's Hong Kong office joins a video call with the  company's chief financial officer.  The faces are familiar, so are the voices.  Then the instructions come 15 transfers 200 million Hong Kong dollars about 25 million  US.  The money goes out, there's just one problem.  Nobody else on that call was real.",
+  "wer_norm": 0.033
+ },
+ "kitten2mini_iris.wav": {
+  "dur": 21.1,
+  "wpm": 168,
+  "wer": 0.117,
+  "f0_med": 183,
+  "f0_sd_semitones": 3.18,
+  "hyp": "January 2024, a finance worker in a Rup's Hong Kong office joins a video call with the  company's chief financial officer.  The faces are familiar, so are the voices.  Then the instructions come 15 transfers 200 million Hong Kong dollars, about 25 million  US.  The money goes out, there's just one problem.  Nobody else on that call was real.",
+  "wer_norm": 0.033
+ },
+ "kitten2mini_martha.wav": {
+  "dur": 20.5,
+  "wpm": 173,
+  "wer": 0.117,
+  "f0_med": 159,
+  "f0_sd_semitones": 3.18,
+  "hyp": "January 2024, a finance worker in a Rup's Hong Kong office joins a video call with the  company's chief financial officer.  The faces are familiar, so are the voices.  Then the instructions come, 15 transfers, 200 million Hong Kong dollars, about 25 million  US.  The money goes out, there's just one problem.  Nobody else on that call was real.",
+  "wer_norm": 0.033
+ },
+ "kitten2mini_otis.wav": {
+  "dur": 22.2,
+  "wpm": 159,
+  "wer": 0.117,
+  "f0_med": 95,
+  "f0_sd_semitones": 3.67,
+  "hyp": "January 2024, a finance worker in a Rup's Hong Kong office joins a video call with the  company's chief financial officer.  The faces are familiar, so are the voices.  Then the instructions come, 15 transfers, 200 million Hong Kong dollars, about 25 million  US.  The money goes out.  There's just one problem.  Nobody else on that call was real.",
+  "wer_norm": 0.033
+ },
+ "kitten2mini_serena.wav": {
+  "dur": 20.2,
+  "wpm": 175,
+  "wer": 0.117,
+  "f0_med": 277,
+  "f0_sd_semitones": 2.9,
+  "hyp": "January 2024, a finance worker in a Rup's Hong Kong office joins a video call with the  company's chief financial officer.  The faces are familiar, so are the voices.  Then the instructions come, 15 transfers, 200 million Hong Kong dollars, about 25 million  US.  The money goes out, there's just one problem.  Nobody else on that call was real.",
+  "wer_norm": 0.033
+ },
+ "kitten2mini_vincent.wav": {
+  "dur": 21.1,
+  "wpm": 168,
+  "wer": 0.117,
+  "f0_med": 135,
+  "f0_sd_semitones": 4.22,
+  "hyp": "January 2024, a finance worker in a Rupes Hong Kong office joins a video call with the company's  chief financial officer.  The faces are familiar, so are the voices.  Then the instructions come 15 transfers 200 million Hong Kong dollars, about 25 million  US.  The money goes out, there's just one problem.  Nobody else on that call was real.",
+  "wer_norm": 0.033
+ },
+ "kokoro_af_heart.wav": {
+  "dur": 25.4,
+  "wpm": 140,
+  "wer": 0.1,
+  "f0_med": 205,
+  "f0_sd_semitones": 2.92,
+  "hyp": "January 2024, a finance worker in Arab's Hong Kong office joins a video call with the company's chief financial officer.  The faces are familiar.  So are the voices.  Then the instructions come.  15 transfers, 200 million Hong Kong dollars, about 25 million US.  The money goes out.  There's just one problem.  Nobody else on that call was real.",
+  "wer_norm": 0.017
+ },
+ "kokoro_am_fenrir.wav": {
+  "dur": 24.8,
+  "wpm": 143,
+  "wer": 0.1,
+  "f0_med": 138,
+  "f0_sd_semitones": 4.83,
+  "hyp": "January 2024, a finance worker in Arab's Hong Kong office joins a video call with the  company's chief financial officer.  The faces are familiar, so are the voices.  Then the instructions come.  15 transfers 200 million Hong Kong dollars, about 25 million US.  The money goes out.  There's just one problem.  Nobody else on that call was real.",
+  "wer_norm": 0.017
+ },
+ "kokoro_am_michael.wav": {
+  "dur": 28.8,
+  "wpm": 123,
+  "wer": 0.1,
+  "f0_med": 117,
+  "f0_sd_semitones": 3.22,
+  "hyp": "January 2024. A finance worker in Arab's Hong Kong office joins a video call with the company's  chief financial officer. The faces are familiar. So are the voices. Then the instructions come.  15 transfers, 200 million Hong Kong dollars, about 25 million US. The money goes out.  There's just one problem. Nobody else on that call was real.",
+  "wer_norm": 0.017
+ },
+ "kokoro_bm_fable.wav": {
+  "dur": 30.3,
+  "wpm": 117,
+  "wer": 0.133,
+  "f0_med": 102,
+  "f0_sd_semitones": 6.81,
+  "hyp": "January 2000 and 24. A finance worker in Arup's Hong Kong office joins a video call with the  company's chief financial officer. The faces are familiar. So are the voices. Then the instructions  come. 15 transfers, 200 million Hong Kong dollars, about 25 million US. The money goes out.  There's just one problem. Nobody else on that call was real.",
+  "wer_norm": 0.05
+ },
+ "kokoro_bm_george.wav": {
+  "dur": 30.3,
+  "wpm": 117,
+  "wer": 0.15,
+  "f0_med": 144,
+  "f0_sd_semitones": 4.14,
+  "hyp": "January 2000 and 24, a finance worker in Arab's Hong Kong office joins a video call with the  company's chief financial officer. The faces are familiar. So are the voices. Then the  instructions come. 15 transfers, 200 million Hong Kong dollars, about 25 million US. The  money goes out. There's just one problem. Nobody else on that call was real.",
+  "wer_norm": 0.067
+ },
+ "piper_bryce.wav": {
+  "dur": 31.7,
+  "wpm": 112,
+  "wer": 0.15,
+  "f0_med": 132,
+  "f0_sd_semitones": 2.91,
+  "hyp": "January 2000 in 24. A finance worker in Arab's Hong Kong office joins a video call with  the company's chief financial officer. The faces are familiar. So are the voices.  Then the instructions come 15 transfers, 200 million Hong Kong dollars, about 25 million US.  The money goes out. There's just one problem. Nobody else on that call was real.",
+  "wer_norm": 0.067
+ },
+ "piper_joe.wav": {
+  "dur": 26.9,
+  "wpm": 131,
+  "wer": 0.183,
+  "f0_med": 93,
+  "f0_sd_semitones": 2.77,
+  "hyp": "January 2024. A finance worker in Arabs Han Khan office joins a video call with a company's  chief financial officer. The faces are familiar. So are the voices. Then the instructions come,  15 transfers, 200 million Han Khan dollars, about 25 million US. The money goes out.  There's just one problem. Nobody else on that call was real.",
+  "wer_norm": 0.1
+ },
+ "piper_john.wav": {
+  "dur": 28.2,
+  "wpm": 126,
+  "wer": 0.117,
+  "f0_med": 107,
+  "f0_sd_semitones": 2.5,
+  "hyp": "January 2024. A finance worker in Arab's Hong Kong office joins a video call with the company's  chief financial officer. The faces are familiar. So are the voices. Then the instructions come  a 15 transfers to 100 million Hong Kong dollars, about 25 million US. The money goes out. There's  just one problem. Nobody else on that call was real.",
+  "wer_norm": 0.067
+ },
+ "piper_norman.wav": {
+  "dur": 24.4,
+  "wpm": 145,
+  "wer": 0.183,
+  "f0_med": 109,
+  "f0_sd_semitones": 2.92,
+  "hyp": "January 2024.  Finance worker in Arabs Khan Khan office joins a video call with the company's chief financial  officer.  The faces are familiar, so are the voices.  Then the instructions come 15 transfers, 200 million Khan Khan dollars, about 25 million  US.  The money goes out.  There's just one problem.  Nobody else on that call was real.",
+  "wer_norm": 0.1
+ },
+ "pocket_alba.wav": {
+  "dur": 19.9,
+  "wpm": 178,
+  "wer": 0.1,
+  "f0_med": 124,
+  "f0_sd_semitones": 4.9,
+  "hyp": "January 2024. A finance worker in Arab's Hong Kong office joins a video call with the company's  chief financial officer. The faces are familiar. So are the voices. Then the instructions come.  15 transfers. 200 million Hong Kong dollars, about 25 million US. The money goes out. There's  just one problem. Nobody else on that call was real.",
+  "wer_norm": 0.017
+ },
+ "pocket_george.wav": {
+  "dur": 20.9,
+  "wpm": 170,
+  "wer": 0.1,
+  "f0_med": 119,
+  "f0_sd_semitones": 2.78,
+  "hyp": "January 2024.  A finance worker in Arab's Hong Kong office joins a video call with the company's chief  financial officer.  The faces are familiar.  So are the voices.  Then the instructions come.  15 transfers, 200 million Hong Kong dollars, about 25 million US.  The money goes out.  There's just one problem.  Nobody else on that call was real.",
+  "wer_norm": 0.017
+ },
+ "pocket_michael.wav": {
+  "dur": 21.8,
+  "wpm": 162,
+  "wer": 0.1,
+  "f0_med": 94,
+  "f0_sd_semitones": 2.99,
+  "hyp": "January 2024. A finance worker in Arab's Hong Kong office joins a video call with the  company's chief financial officer. The faces are familiar. So are the voices. Then the instructions  come, 15 transfers, 200 million Hong Kong dollars, about 25 million US. The money goes  out. There's just one problem. Nobody else on that call was real.",
+  "wer_norm": 0.017
+ },
+ "pocket_paul.wav": {
+  "dur": 25.3,
+  "wpm": 140,
+  "wer": 0.1,
+  "f0_med": 110,
+  "f0_sd_semitones": 5.75,
+  "hyp": "January 2024. A finance worker in Arab's Hong Kong office joins a video call with the company's  chief financial officer. The faces are familiar. So are the voices. Then the instructions come.  15 transfers, 200 million Hong Kong dollars, about 25 million US. The money goes out. There's just  one problem. Nobody else on that call was real.",
+  "wer_norm": 0.017
+ },
+ "pocket_peter_yearsley.wav": {
+  "dur": 25.2,
+  "wpm": 140,
+  "wer": 0.1,
+  "f0_med": 99,
+  "f0_sd_semitones": 8.78,
+  "hyp": "January 2024. A finance worker in Arabs Hong Kong office joins a video call with the company's  chief financial officer. The faces are familiar, so are the voices. Then the instructions come.  15 transfers, 200 million Hong Kong dollars, about 25 million US. The money goes out. There's  just one problem. Nobody else on that call was real.",
+  "wer_norm": 0.017
+ },
+ "pocket_stuart_bell.wav": {
+  "dur": 27.4,
+  "wpm": 129,
+  "wer": 0.1,
+  "f0_med": 139,
+  "f0_sd_semitones": 7.89,
+  "hyp": "January 2024. A finance worker in Arab's Hong Kong office joins a video call with the company's chief financial officer.  The faces are familiar. So are the voices.  Then the instructions come. 15 transfers, 200 million Hong Kong dollars, about 25 million US.  The money goes out. There's just one problem. Nobody else on that call was real.",
+  "wer_norm": 0.017
+ },
+ "soprano11.wav": {
+  "dur": 19.6,
+  "wpm": 181,
+  "wer": 0.083,
+  "f0_med": 246,
+  "f0_sd_semitones": 3.88,
+  "hyp": "January 2024, a finance worker in Arup's Hong Kong office joins a video call with the company's  chief financial officer. The faces are familiar, so are the voices. Then the instructions come.  15 transfers 200 million Hong Kong dollars. About 25 million us. The money goes out. There's  just one problem. Nobody else on that call was real.",
+  "wer_norm": 0.0
+ },
+ "supertonic3_F1.wav": {
+  "dur": 27.0,
+  "wpm": 131,
+  "wer": 0.117,
+  "f0_med": 185,
+  "f0_sd_semitones": 4.7,
+  "hyp": "January 2024. A finance worker in a Rupp's Hong Kong office joins a video call with the  company's chief financial officer. The faces are familiar. So are the voices. Then the  instructions come. 15 transfers, 200 million Hong Kong dollars, about 25 million US. The  money goes out. There's just one problem. Nobody else on that call was real.",
+  "wer_norm": 0.033
+ },
+ "supertonic3_M1.wav": {
+  "dur": 27.0,
+  "wpm": 131,
+  "wer": 0.083,
+  "f0_med": 133,
+  "f0_sd_semitones": 4.13,
+  "hyp": "January 2024, a finance worker in Arup's Hong Kong office joins a video call with the company's chief financial officer.  The faces are familiar, so are the voices. Then the instructions come.  15 transfers, 200 million Hong Kong dollars, about 25 million US. The money goes out.  There's just one problem. Nobody else on that call was real.",
+  "wer_norm": 0.0
+ },
+ "supertonic3_M2.wav": {
+  "dur": 26.6,
+  "wpm": 133,
+  "wer": 0.083,
+  "f0_med": 93,
+  "f0_sd_semitones": 2.79,
+  "hyp": "January 2024. A finance worker in Arup's Hong Kong office joins a video call with the  company's chief financial officer. The faces are familiar. So are the voices. Then the  instructions come. 15 transfers, 200 million Hong Kong dollars, about 25 million US. The  money goes out.  There's just one problem. Nobody else on that call was real.",
+  "wer_norm": 0.0
+ },
+ "supertonic3_M3.wav": {
+  "dur": 22.7,
+  "wpm": 156,
+  "wer": 0.033,
+  "f0_med": 97,
+  "f0_sd_semitones": 2.37,
+  "hyp": "January 2024, a finance worker in a Rupp's Hong Kong office joins a video call with the  company's chief financial officer.  The faces are familiar, so are the voices.  Then the instructions come.  Fifteen transfers, two hundred million Hong Kong dollars, about twenty-five million US.  The money goes out.  There's just one problem.  Nobody else on that call was real.",
+  "wer_norm": 0.033
+ },
+ "supertonic3_M4.wav": {
+  "dur": 25.6,
+  "wpm": 138,
+  "wer": 0.083,
+  "f0_med": 117,
+  "f0_sd_semitones": 3.7,
+  "hyp": "January 2024, a finance worker in Arup's Hong Kong office joins a video call with the company's chief financial officer.  The faces are familiar.  So are the voices.  Then the instructions come.  15 transfers, 200 million Hong Kong dollars, about 25 million US.  The money goes out.  There's just one problem.  Nobody else on that call was real.",
+  "wer_norm": 0.0
+ },
+ "supertonic3_M5.wav": {
+  "dur": 27.0,
+  "wpm": 131,
+  "wer": 0.117,
+  "f0_med": 87,
+  "f0_sd_semitones": 2.92,
+  "hyp": "January 2024, a finance worker in our Rupp's Hong Kong office joins a video call with the  company's chief financial officer. The faces are familiar, so are the voices. Then the instructions  come, 15 transfers, $200 million Hong Kong dollars, about $25 million US. The money goes  out.  There's just one problem, nobody else on that call was real.",
+  "wer_norm": 0.033
+ }
+}

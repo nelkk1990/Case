@@ -1,0 +1,457 @@
+{
+ "handle": "@ttrustboundary",
+ "name": "Trust Boundary",
+ "channelId": "UCqqkA_fO7iYem4expZnCdSg",
+ "desc": "Trust Boundary shows you exactly how the scam works \u2014 before it works on you.\n\nEvery episode we take one real scam or data breach and animate it step by step: the SIM swap that drained the account, the phishing kit that wrote the perfect email, the leaked password and the 72 hours after. No fear, no hand-waving \u2014 the actual mechanism, the actual losses from the actual case files (FBI IC3, the FTC,",
+ "latest": [
+  {
+   "id": "B1Z-8q4BM64",
+   "title": "What Is Device Code Phishing? The Real Sign-In Page That Signs Someone Else In",
+   "meta": [
+    "25",
+    "6d ago"
+   ],
+   "dur": [
+    "11:55"
+   ]
+  },
+  {
+   "id": "iOwMCsRo9O8",
+   "title": "How Hackers Crack Passwords (and Why 100 Guesses Becomes Billions)",
+   "meta": [
+    "10",
+    "9d ago"
+   ],
+   "dur": [
+    "11:58"
+   ]
+  },
+  {
+   "id": "xNFewDvqHbw",
+   "title": "Is Your Smart TV Spying on You? What the Opt-Out Actually Stops",
+   "meta": [
+    "5",
+    "13d ago"
+   ],
+   "dur": [
+    "11:58"
+   ]
+  },
+  {
+   "id": "hi32ak8DcSY",
+   "title": "What Is Android Banking Malware? Why the Device Is Not Proof It Was You",
+   "meta": [
+    "23",
+    "2w ago"
+   ],
+   "dur": [
+    "11:55"
+   ]
+  },
+  {
+   "id": "pF5QE6wrTA8",
+   "title": "How To Know If Your Phone Is Hacked (And What a Settings Check Can't Tell You)",
+   "meta": [
+    "19",
+    "3w ago"
+   ],
+   "dur": [
+    "10:03"
+   ]
+  },
+  {
+   "id": "bh6l7ZnZrzA",
+   "title": "Is ChatGPT Safe? 4 Settings to Change, and the One Click That Undoes the First",
+   "meta": [
+    "17",
+    "3w ago"
+   ],
+   "dur": [
+    "11:54"
+   ]
+  },
+  {
+   "id": "nLLBMaIGsK0",
+   "title": "AI Voice Cloning Scams: How They Work, and Why Your Ear Won't Save You",
+   "meta": [
+    "15",
+    "1mo ago"
+   ],
+   "dur": [
+    "11:32"
+   ]
+  },
+  {
+   "id": "A2p09Dmrb0M",
+   "title": "AI Agent Security: How OpenAI's Own Test Agents Got Into Hugging Face",
+   "meta": [
+    "9",
+    "1mo ago"
+   ],
+   "dur": [
+    "9:02"
+   ]
+  },
+  {
+   "id": "KanTZIZ3FlM",
+   "title": "How to Secure Windows 11 (2026): 6 Settings and What They Actually Do",
+   "meta": [
+    "348",
+    "1mo ago"
+   ],
+   "dur": [
+    "10:11"
+   ]
+  },
+  {
+   "id": "LJP_6-Pkrr4",
+   "title": "What Is Prompt Injection? How an AI Agent Gets Tricked (With a Real Case)",
+   "meta": [
+    "43",
+    "1mo ago"
+   ],
+   "dur": [
+    "9:25"
+   ]
+  },
+  {
+   "id": "H6T5QraWWZc",
+   "title": "iPhone Security Settings: What Apple Tells You To Change, and What It Won't",
+   "meta": [
+    "23",
+    "1mo ago"
+   ],
+   "dur": [
+    "9:26"
+   ]
+  },
+  {
+   "id": "kTUCTxstGf0",
+   "title": "WordPress Vulnerability: Why They Shipped 25 Updates in One Day",
+   "meta": [
+    "15",
+    "1mo ago"
+   ],
+   "dur": [
+    "6:51"
+   ]
+  },
+  {
+   "id": "_TRKe6TgYs4",
+   "title": "How to Secure Your Home Router: 7 Settings, and the One the FBI Tells You to Switch Off",
+   "meta": [
+    "87",
+    "1mo ago"
+   ],
+   "dur": [
+    "8:57"
+   ]
+  },
+  {
+   "id": "dN9clv56a7k",
+   "title": "Is the Chrome Security Update Urgent? 52 Fixes and Two Very Different Scores",
+   "meta": [
+    "10",
+    "1mo ago"
+   ],
+   "dur": [
+    "7:59"
+   ]
+  },
+  {
+   "id": "mybluAGNB_0",
+   "title": "TransUnion Data Breach: What Happened, and Why It Was Called \"Not Material\"",
+   "meta": [
+    "50",
+    "2mo ago"
+   ],
+   "dur": [
+    "8:46"
+   ]
+  },
+  {
+   "id": "tidtC4pOzC0",
+   "title": "What Is a Data Breach? The Rule That Decides If You Ever Hear About It",
+   "meta": [
+    "12",
+    "2mo ago"
+   ],
+   "dur": [
+    "7:23"
+   ]
+  },
+  {
+   "id": "rVawY1aUlKA",
+   "title": "What Is Meta Muse? The AI Agent Told to Keep a Page on Every Person in Your Life",
+   "meta": [
+    "220",
+    "2mo ago"
+   ],
+   "dur": [
+    "7:57"
+   ]
+  },
+  {
+   "id": "9L3OWETsvpU",
+   "title": "What Is a Romance Scam? How It Works - and Why the Money Is So Hard to Get Back",
+   "meta": [
+    "61",
+    "2mo ago"
+   ],
+   "dur": [
+    "8:29"
+   ]
+  },
+  {
+   "id": "ASMLaBF4Ui0",
+   "title": "Discord Data Breach: What Happened to the ID Photos, and Who Had Them",
+   "meta": [
+    "145",
+    "2mo ago"
+   ],
+   "dur": [
+    "9:04"
+   ]
+  },
+  {
+   "id": "zB4mLcorZkg",
+   "title": "How the Nigerian Prince Scam Works - and Why Victims End Up Moving the Money",
+   "meta": [
+    "17",
+    "2mo ago"
+   ],
+   "dur": [
+    "8:03"
+   ]
+  },
+  {
+   "id": "hG9Rz4nXlDM",
+   "title": "Conduent Data Breach: How a Company You Never Chose Had Your Data",
+   "meta": [
+    "10",
+    "2mo ago"
+   ],
+   "dur": [
+    "6:49"
+   ]
+  },
+  {
+   "id": "QeWhFlncKeI",
+   "title": "Tax Identity Theft: How Someone Files a Return in Your Name - and the Six Digits That Stop It",
+   "meta": [
+    "127",
+    "2mo ago"
+   ],
+   "dur": [
+    "6:48"
+   ]
+  },
+  {
+   "id": "2-5YnFO66QY",
+   "title": "Sextortion Email: How the Scam Works - and Why Your Password Is in It",
+   "meta": [
+    "78",
+    "2mo ago"
+   ],
+   "dur": [
+    "9:07"
+   ]
+  },
+  {
+   "id": "3jUPRFc-Ej0",
+   "title": "PayPal Data Breach: What Happened, and Why You Never Heard About It",
+   "meta": [
+    "29",
+    "2mo ago"
+   ],
+   "dur": [
+    "9:11"
+   ]
+  },
+  {
+   "id": "Ty4voOtgL4A",
+   "title": "Medicare Scam Calls: How They Work - and Why Medicare Really Is Sending New Cards",
+   "meta": [
+    "48",
+    "2mo ago"
+   ],
+   "dur": [
+    "6:58"
+   ]
+  },
+  {
+   "id": "0dfrdPRxPHI",
+   "title": "How the DoorDash Data Breach Actually Happened - and What It Means for You",
+   "meta": [
+    "15",
+    "2mo ago"
+   ],
+   "dur": [
+    "8:44"
+   ]
+  },
+  {
+   "id": "GUuNpXgQ1JM",
+   "title": "How the LastPass Breach Actually Happened - and What It Means for Your Passwords",
+   "meta": [
+    "55",
+    "2mo ago"
+   ],
+   "dur": [
+    "7:14"
+   ]
+  },
+  {
+   "id": "gOtYV5BMysk",
+   "title": "What Happens If You Deposit a Fake Check - and Why the Bank Takes It Back",
+   "meta": [
+    "855",
+    "2mo ago"
+   ],
+   "dur": [
+    "8:25"
+   ]
+  },
+  {
+   "id": "uwnoefVHT3w",
+   "title": "How the Publishers Clearing House Scam Works - and Why the Second Payment Is the Tell",
+   "meta": [
+    "51",
+    "2mo ago"
+   ],
+   "dur": [
+    "6:53"
+   ]
+  },
+  {
+   "id": "HiXbpjfBld8",
+   "title": "How the Ticketmaster Data Breach Actually Happened - and Why 560 Million Is Wrong",
+   "meta": [
+    "202",
+    "2mo ago"
+   ],
+   "dur": [
+    "8:26"
+   ]
+  }
+ ],
+ "popular": [
+  {
+   "id": "tnaFP-nLm18",
+   "title": "Microsoft Tech Support Scam Explained: Nobody Was Hacked, $27 Million Gone",
+   "meta": [
+    "9.9K views",
+    "3 months ago"
+   ],
+   "dur": [
+    "8:25"
+   ]
+  },
+  {
+   "id": "SslfY_5wL64",
+   "title": "AI Agents: The Model Never Calls Anything",
+   "meta": [
+    "7.7K views",
+    "3 months ago"
+   ],
+   "dur": [
+    "5:55"
+   ]
+  },
+  {
+   "id": "VFp_3lFGpkU",
+   "title": "How the Pig Butchering Scam Works: From a Wrong-Number Text to $47 Million",
+   "meta": [
+    "7.7K views",
+    "3 months ago"
+   ],
+   "dur": [
+    "8:08"
+   ]
+  },
+  {
+   "id": "TZn_GgSTyoM",
+   "title": "How Scam Text Messages Work: Five Teams Behind $470 Million in Losses",
+   "meta": [
+    "7.5K views",
+    "3 months ago"
+   ],
+   "dur": [
+    "7:42"
+   ]
+  },
+  {
+   "id": "_YM16YV7oeU",
+   "title": "A Million People Clicked Allow. Nobody Stole a Password.",
+   "meta": [
+    "7.5K views",
+    "3 months ago"
+   ],
+   "dur": [
+    "5:47"
+   ]
+  },
+  {
+   "id": "-tGYzoFsOS0",
+   "title": "How Credential Stuffing Works: The $600,000 Theft With No Break-In",
+   "meta": [
+    "7.4K views",
+    "3 months ago"
+   ],
+   "dur": [
+    "7:55"
+   ]
+  },
+  {
+   "id": "3SEL7_bb3ro",
+   "title": "How the SIM Swap Scam Works: They Took His Phone Number, Then $24 Million",
+   "meta": [
+    "7.1K views",
+    "3 months ago"
+   ],
+   "dur": [
+    "4:45"
+   ]
+  },
+  {
+   "id": "vh_MSvO4vqY",
+   "title": "CI/CD Pipelines: Your Tests Ran On A Different File",
+   "meta": [
+    "6.4K views",
+    "3 months ago"
+   ],
+   "dur": [
+    "6:49"
+   ]
+  },
+  {
+   "id": "ClzoF15NdW0",
+   "title": "What Is a Brushing Scam? Why a Stranger Has Your Name and Address",
+   "meta": [
+    "5.3K views",
+    "3 months ago"
+   ],
+   "dur": [
+    "5:51"
+   ]
+  },
+  {
+   "id": "ImosLIhVCrY",
+   "title": "The ID Token Secret: How Your Login Really Gets Verified",
+   "meta": [
+    "3.2K views",
+    "3 months ago"
+   ],
+   "dur": [
+    "5:44"
+   ]
+  }
+ ],
+ "about": {
+  "subscriberCountText": "793 subscribers",
+  "viewCountText": "94,346 views",
+  "videoCountText": "66 videos",
+  "joinedDateText": "Joined Sep 3, 2012",
+  "country": "United States"
+ }
+}

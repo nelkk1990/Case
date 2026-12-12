@@ -1,0 +1,58 @@
+# id, name, one-line, R, C, T, D, F, risk(neg), cost note
+I = [
+("D01","Evidence Status System","Persistent top-left bug + colour code on every claim: RECORD (admitted/found by a court) · ALLEGED (charged, not proven) · CLAIMED (a party says, unverified) · RECONSTRUCTION (we built this). The voice says the tier aloud at key moments.",2,0,3,3,3,0,"A$0; Remotion component"),
+("D02","The Silence Rule","A perpetrator's own words from the record are never voiced. Music cuts, the message types on in silence with key clicks only, narrator waits. Their words = the loudest silence in the film.",3,1,3,3,3,0,"A$0"),
+("D03","Docket world (case number as identity)","Every episode is 'File' + the real docket (e.g. 1:24-cr-00220-RDM) on the title card, chapter cards as Exhibit A/B/C, status stamp CASE CLOSED / STILL OPEN / NO ONE CHARGED, sign-off 'Case closed.' or 'Case still open.'",1,1,3,2,3,0,"A$0"),
+("D04","The Slip (+ Guess the Slip)","A named segment at ~75-85%: the one mistake or clue that ended it and who spotted it. Pinned comment before reveal timestamp invites guesses; Community post 24h before upload teases 'one detail undid this. Guess.'",3,1,1,2,3,0,"A$0"),
+("D05","Justice Ledger / Recovery Gap","End card that sets four numbers side by side: what it made · what victims lost · what came back · the sentence. A second counter (green 'Recovered') chases the red Loss Counter and never catches it.",2,0,2,3,3,0,"A$0"),
+("D06","Victim-first naming","The first human named in every episode is a victim (initials as in the record), with one concrete cost (a tax bill, a denied benefit). The perpetrator comes second.",2,0,3,2,3,0,"A$0"),
+("D07","Document of the Episode + pinpoint source ledger","One primary page shown whole, then annotated; description lists sources with page/paragraph pinpoints (Indictment ¶23(a), Memo p.6). Public source page per episode.",1,0,3,2,3,0,"A$0 (free page: rentry/GitHub Pages)"),
+("D08","Season frame: 'Who's Really There?'","S1 = identity deception trilogy: fake employees (Chapman) → fake bosses (Arup) → fake staff on the phone (MGM), each ending with a spoken bridge; a Case Board that grows across the season.",2,2,1,2,3,0,"A$0"),
+("D09","Docket Watch (updates + corrections log)","When a featured case moves (sentence, appeal, new arrests) we post a Case Update (Short/community/pinned edit). Public corrections log linked in every description.",1,0,3,2,3,0,"A$0; scheduled docket checks"),
+("D10","DTMF sonic logo","Our 3-note audio signature is the phone-keypad tones of S-O-F-T (7-6-3-8), synthesised in ffmpeg, under the case stamp. Deception-native, licence-free, ownable.",1,0,0,3,3,0,"A$0 procedural"),
+("D11","The Zoom Out reveal","Signature reveal grammar: macro on one tiny object (one sticky note, one transfer) → single continuous pull-out to the full scale (the whole shelf, 15 transfers). Used once per episode at the Promise-1 payoff.",2,1,0,2,2,0,"A$0; parallax/2.5D"),
+("D12","Status tag at first mention","Every person's first mention ends with a spoken status: 'Christina Chapman. Convicted. Says she didn't know.' Ritual + legal safety in one line.",1,0,3,3,3,0,"A$0"),
+("D13","The Defence Card","A fixed right-of-reply card: what the accused says / their lawyer said, verbatim from the record, in the same weight as the prosecution's line.",1,0,3,2,3,0,"A$0"),
+("D14","Two Clocks","Split clocks for cross-border cases (Arizona vs Dandong time). Makes distance and night-shift logic visible.",1,0,0,2,3,0,"A$0"),
+("D15","'What the Company Saw' split screen","Left: what HR/IT/finance saw (a normal hire, a normal call). Right: what was real. Recurs every episode, different systems.",2,1,1,2,3,0,"A$0"),
+("D16","The Paper Cut","The exact form field or check that should have stopped it, shown as a physical document with the field circled (E-Verify, ship-to address, payee field).",1,0,2,2,3,0,"A$0"),
+("D17","Red Flag count (existing, upgraded)","Amber pins numbered 1/5…5/5; viewers count along; Community poll 'how many did you spot?'.",1,0,1,1,3,0,"A$0"),
+("D18","The 3 Checks (existing, upgraded)","Split into one check for the institution, one for you, one for someone you love; each tied back to a pinned red flag. Country-tagged reporting lines.",1,0,2,1,3,0,"A$0"),
+("D19","Proof-of-work stamp","End of cold open: 'Built from 57-page indictment · 17-page sentencing memo · DOJ release'. A count of what we read.",1,1,3,2,3,0,"A$0"),
+("D20","Annotated indictment companion page","Full public filing with our margin notes, published on a free page; the video links to it at the exact moments.",0,0,3,2,2,0,"A$0; 2-3 h/episode"),
+("D21","Original data tracker (e.g. every US laptop-farm case)","Public sortable table of every DOJ laptop-farm/IT-worker case 2024-26 with outcomes. We become the reference others cite.",1,1,3,3,2,0,"A$0; ~1 day build + monthly refresh"),
+("D22","PACER pull: exhibits nobody has shown","Buy the docket entries rivals skipped (plea, statement of offense, exhibits). US$0.10/page, cap US$3 per document.",2,1,3,3,2,0,"⚠ ~US$5-15/episode (needs approval)"),
+("D23","One Exhibit Shorts","35-45 s Shorts built on one court line + one visual, ending on the open question the long-form answers.",1,2,1,1,3,0,"A$0"),
+("D24","Guess-the-case Community teasers","Before each upload: a blurred exhibit + 'Which case is this?'.",0,1,0,1,3,0,"A$0; Community tab availability unverified"),
+("D25","Newsletter 'The Case File'","Weekly email: the episode's source ledger, docket updates, the 3 Checks as a printable card.",0,0,2,1,3,0,"A$0 Kit free tier (needs owner OK for account)"),
+("D26","Printable 3 Checks card for families","One-page PDF per pillar: 'stick this on the fridge'. Share prompt in video.",0,0,2,1,3,0,"A$0"),
+("D27","Mood flip inside one set","Same room/plate, new light = new chapter (fern grammar) on 2.5D plates.",1,0,0,1,2,0,"A$0"),
+("D28","Interview Room POV","Viewer sits in the hiring manager's chair: a reconstructed remote interview with camera-off/'broken mic' flags (from IC3 PSA, labelled reconstruction).",2,1,1,2,2,-1,"A$0; must not imply a specific real interview"),
+("D29","'Admitted' vs 'alleged' read-aloud ritual","When reading a document: 'Admitted, in her plea.' vs 'Alleged, never proven.' Same as D01 in voice form (merged into D01).",1,0,3,2,3,0,"A$0"),
+("D30","Named narrator character","Give the voice a name and backstory ('Agent Hale').",1,1,-2,1,3,-3,"A$0; AI-persona policy risk + dishonest"),
+("D31","Mystery/conspiracy framing","'The secret North Korean army inside America' style hooks.",1,2,-2,0,3,-2,"Attracts wrong crowd (File X) + legal risk"),
+("D32","AI-generated faces for perpetrators/victims","Photoreal synthetic people in reconstructions.",0,1,-2,0,2,-3,"Disclosure, deception and slop risk"),
+("D33","Live trial / sentencing 'watch-alongs'","Premiere events when a covered case is sentenced.",1,1,1,2,1,-1,"Timing unpredictable; sub judice risk"),
+("D34","Viewer case submissions","'Send us a case with a court record'. Source of leads and comments.",0,0,1,1,2,-1,"Moderation + privacy load"),
+("D35","Insider comments pinned","Pin a question inviting first-hand accounts ('Did you ever hire a remote dev who never turned the camera on?').",1,0,1,1,3,0,"A$0"),
+("D36","Episode numbering as 'File 001'","Collectible feel, playlist order.",0,0,0,1,3,0,"A$0"),
+("D37","Steelman beat","Before the reveal, argue why a sensible person/company would do exactly what the victim did.",2,0,2,1,3,0,"A$0"),
+("D38","The Revision","Show a number changing over the case's life ($6.8M at indictment → $17.1M) as a struck-through, re-typed figure.",1,0,1,1,3,0,"A$0"),
+("D39","Map falls for the money route","LEMMiNO-style satellite/dark-map fall from continent to street, route drawn (OSM base).",1,0,0,1,2,0,"A$0; OSM attribution"),
+("D40","Original score per season","Commission or compose a season theme instead of library cues.",1,0,1,2,1,0,"⚠ cost if commissioned"),
+("D41","Human narrator upgrade path","Hire a narrator when the AI voice becomes the visible weak point (≥3 'AI voice' comments/video week 1).",1,0,2,1,1,0,"⚠ A$100-400/episode est."),
+("D42","Re-cut 18-20 min TV edition","Test longer TV-first edits once AVD supports it.",1,0,0,0,2,0,"render time"),
+("D43","'Same trick, 2026' late segment","Every episode closes the loop with a fresh 2025-26 case using the same mechanism.",2,0,1,1,3,0,"A$0; re-verify each"),
+("D44","Chapters named as exhibits","YouTube chapters: 'Exhibit A — The LinkedIn message'.",1,1,1,1,3,0,"A$0"),
+("D45","Caveat chips as design","'We couldn't verify this' / 'Abstract visualisation' / 'Names reduced to initials' chips (fern grammar).",0,0,2,1,3,0,"A$0"),
+("D46","Viewer-in-the-seat cold opens","Open by putting the viewer at the victim's screen at the moment of the con (H7/H8).",2,1,0,1,3,0,"A$0"),
+("D47","Anti-slop pledge on About page","State what is AI (voice, some illustrations, disclosed) and what is not (every claim sourced to a document). Never claim 'human-made'.",0,0,2,2,3,0,"A$0"),
+("D48","Running 'unsolved' board","Cases where nobody was charged (Arup) get a public board that updates; we return when it moves.",1,1,1,2,3,0,"A$0"),
+]
+def tot(x): return x[3]+x[4]+x[5]+x[6]+x[7]+x[8]
+rows = sorted(I, key=lambda x: -tot(x))
+out=["| Rank | ID | Idea | What it is | Ret | CTR | Trust | Distinct | Feasible (CPU/cost) | Risk | **Total /15** | Cost |","|---|---|---|---|---|---|---|---|---|---|---|---|"]
+for n,x in enumerate(rows,1):
+    out.append(f"| {n} | {x[0]} | **{x[1]}** | {x[2]} | {x[3]} | {x[4]} | {x[5]} | {x[6]} | {x[7]} | {x[8]} | **{tot(x)}** | {x[9]} |")
+open("ideas_table.md","w").write("\n".join(out))
+print(len(I)); print("\n".join(f"{x[0]} {tot(x)} {x[1]}" for x in rows))

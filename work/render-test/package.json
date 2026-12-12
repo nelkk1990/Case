@@ -1,0 +1,1 @@
+{"name":"casefile-render-test","private":true,"type":"module","scripts":{},"dependencies":{"@react-three/fiber":"^9.8.2","@remotion/cli":"^4.0.549","@remotion/renderer":"^4.0.549","@remotion/three":"^4.0.549","@types/three":"^0.187.0","react":"^19.2.0","react-dom":"^19.2.0","remotion":"^4.0.549","three":"^0.187.0","typescript":"^7.0.2"}}

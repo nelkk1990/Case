@@ -1,0 +1,2 @@
+pil secs 25.9
+{'cmd': 'python3 pil_casefile.py out/casefile_pillow.mp4', 'rc': 0, 'wall_s': 26.2, 'peak_tree_rss_mb': 484, 'min_memavailable_mb': 2267, 'end': '21:12:54'}

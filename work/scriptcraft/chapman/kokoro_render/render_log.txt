@@ -1,0 +1,13 @@
+part00 00:00 COLD OPEN A - THE CAMERA           dur   48.7s speech-wpm 169.2
+part01 00:52 EXHIBIT A - THE OFFER              dur  130.6s speech-wpm 181.3
+part02 03:03 EXHIBIT B - THE NAMES              dur   99.1s speech-wpm 170.7
+part03 04:42 EXHIBIT C - THE HOUSE              dur  124.6s speech-wpm 172.3
+part04 06:47 MIDPOINT - THE BORDER              dur   76.1s speech-wpm 170.6
+part05 08:02 EXHIBIT D - WHAT SHE KNEW          dur  122.6s speech-wpm 190.6
+part06 10:04 EXHIBIT E - THE SLIP               dur  102.9s speech-wpm 176.9
+part07 11:46 EXHIBIT F - THE LEDGER             dur  121.9s speech-wpm 160.0
+part08 13:48 LATE TWIST - THE FARM DIDN'T CLOSE dur   74.8s speech-wpm 149.7
+part09 15:03 THE 3 CHECKS                       dur   52.2s speech-wpm 182.4
+part10 15:55 ECHO                               dur   17.9s speech-wpm 189.7
+part11 16:13 BRIDGE                             dur    9.2s speech-wpm 199.6
+ALL DONE

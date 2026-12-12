@@ -1,0 +1,16 @@
+C 27061 ms
+B vs A SSIM All:0.973476
+C vs A SSIM All:0.971463
+-rw-r--r-- 1 sandbox sandbox 21621057 Dec 12 03:16 /tmp/bench/A.mp4
+-rw-r--r-- 1 sandbox sandbox 21585183 Dec 12 03:16 /tmp/bench/B.mp4
+-rw-r--r-- 1 sandbox sandbox 17942646 Dec 12 03:17 /tmp/bench/C.mp4
+-rw-r--r-- 1 sandbox sandbox  8077381 Dec 12 03:17 /tmp/bench/in.mp4
+Anull 28411 ms
+encode-only medium/grain 20995 ms
+encode-only veryfast 7467 ms
+-rw-r--r-- 1 sandbox sandbox 21621057 Dec 12 03:16 /tmp/bench/A.mp4
+-rw-r--r-- 1 sandbox sandbox 21585183 Dec 12 03:16 /tmp/bench/B.mp4
+-rw-r--r-- 1 sandbox sandbox 17942646 Dec 12 03:17 /tmp/bench/C.mp4
+-rw-r--r-- 1 sandbox sandbox 21152042 Dec 12 03:18 /tmp/bench/encA.mp4
+-rw-r--r-- 1 sandbox sandbox 18247477 Dec 12 03:18 /tmp/bench/encVF.mp4
+-rw-r--r-- 1 sandbox sandbox  8077381 Dec 12 03:17 /tmp/bench/in.mp4

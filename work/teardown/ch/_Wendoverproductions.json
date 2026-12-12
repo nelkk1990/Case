@@ -1,0 +1,457 @@
+{
+ "handle": "@Wendoverproductions",
+ "name": "Wendover Productions",
+ "channelId": "UC9RM-iSvTu1uPJb8X5yp3EQ",
+ "desc": "Wendover Productions is all about explaining how our world works. From travel, to economics, to geography, to marketing and more, every video will leave you with a little better understanding of our world. New videos go out every other Tuesday.",
+ "latest": [
+  {
+   "id": "uyCqyj-MDNg",
+   "title": "The Decay of the National Park Service",
+   "meta": [
+    "892K",
+    "9d ago"
+   ],
+   "dur": [
+    "24:38"
+   ]
+  },
+  {
+   "id": "HDfFSvCD8j0",
+   "title": "The Airport Lounge Race",
+   "meta": [
+    "1.1M",
+    "2w ago"
+   ],
+   "dur": [
+    "19:03"
+   ]
+  },
+  {
+   "id": "Fz9vY4DVCQ8",
+   "title": "Why There Are So Many Different Hotel Brands",
+   "meta": [
+    "1.3M",
+    "1mo ago"
+   ],
+   "dur": [
+    "20:03"
+   ]
+  },
+  {
+   "id": "2hx9r7JE6mg",
+   "title": "Waymo vs Tesla",
+   "meta": [
+    "1M",
+    "1mo ago"
+   ],
+   "dur": [
+    "18:58"
+   ]
+  },
+  {
+   "id": "vIGub9r4a2o",
+   "title": "America's Most Illegal Military Base",
+   "meta": [
+    "1M",
+    "1mo ago"
+   ],
+   "dur": [
+    "23:49"
+   ]
+  },
+  {
+   "id": "PXuQ5ZEBfTA",
+   "title": "Why Botswana Got So Wealthy",
+   "meta": [
+    "1.2M",
+    "2mo ago"
+   ],
+   "dur": [
+    "18:43"
+   ]
+  },
+  {
+   "id": "gLkbK8h_9fc",
+   "title": "How the Channel Tunnel Works",
+   "meta": [
+    "2.3M",
+    "3mo ago"
+   ],
+   "dur": [
+    "23:27"
+   ]
+  },
+  {
+   "id": "2gpRaJMjHbc",
+   "title": "Why the Ikea Business Model Wins",
+   "meta": [
+    "1M",
+    "3mo ago"
+   ],
+   "dur": [
+    "18:29"
+   ]
+  },
+  {
+   "id": "2iHPVsyv4GU",
+   "title": "How Taiwan is Preparing to Get Invaded",
+   "meta": [
+    "1.8M",
+    "4mo ago"
+   ],
+   "dur": [
+    "16:56"
+   ]
+  },
+  {
+   "id": "dzmoALgtB1Q",
+   "title": "Why Texas Wins",
+   "meta": [
+    "563K",
+    "4mo ago"
+   ],
+   "dur": [
+    "19:16"
+   ]
+  },
+  {
+   "id": "VuliaG_-uao",
+   "title": "Why American Houses Are So Flimsy",
+   "meta": [
+    "776K",
+    "4mo ago"
+   ],
+   "dur": [
+    "14:07"
+   ]
+  },
+  {
+   "id": "DPeRd48YfqY",
+   "title": "How Private Equity Ruined American Youth Sports",
+   "meta": [
+    "642K",
+    "5mo ago"
+   ],
+   "dur": [
+    "18:33"
+   ]
+  },
+  {
+   "id": "ABRjwGo6Usg",
+   "title": "The Problem With Spirit Airlines\u2019 Business Model",
+   "meta": [
+    "716K",
+    "5mo ago"
+   ],
+   "dur": [
+    "22:49"
+   ]
+  },
+  {
+   "id": "hIOW2HKgzPk",
+   "title": "Why Fast Food Got So Expensive",
+   "meta": [
+    "1.5M",
+    "6mo ago"
+   ],
+   "dur": [
+    "19:21"
+   ]
+  },
+  {
+   "id": "2NK0wBBZZ24",
+   "title": "What Went Wrong With California High Speed Rail",
+   "meta": [
+    "978K",
+    "6mo ago"
+   ],
+   "dur": [
+    "21:14"
+   ]
+  },
+  {
+   "id": "GREaEG_0Xcw",
+   "title": "How Car Dealerships Scam America",
+   "meta": [
+    "1.2M",
+    "7mo ago"
+   ],
+   "dur": [
+    "17:55"
+   ]
+  },
+  {
+   "id": "5qjvluMnyAw",
+   "title": "How the Iran War Spiked Oil Prices",
+   "meta": [
+    "1.5M",
+    "7mo ago"
+   ],
+   "dur": [
+    "17:15"
+   ]
+  },
+  {
+   "id": "WGhy62UZnbg",
+   "title": "How Nike Lost Its Way",
+   "meta": [
+    "1.2M",
+    "8mo ago"
+   ],
+   "dur": [
+    "18:16"
+   ]
+  },
+  {
+   "id": "aRUhgrqnpGY",
+   "title": "How ICE's Surveillance System Works",
+   "meta": [
+    "633K",
+    "8mo ago"
+   ],
+   "dur": [
+    "20:37"
+   ]
+  },
+  {
+   "id": "GeYvNkaLAqA",
+   "title": "California's Water Problem",
+   "meta": [
+    "888K",
+    "9mo ago"
+   ],
+   "dur": [
+    "19:35"
+   ]
+  },
+  {
+   "id": "gokC5fXEM00",
+   "title": "How Red Bull Built Its Empire",
+   "meta": [
+    "1.7M",
+    "9mo ago"
+   ],
+   "dur": [
+    "16:54"
+   ]
+  },
+  {
+   "id": "7NBa5o--y3k",
+   "title": "The Cruise Industry's Arms Race",
+   "meta": [
+    "1.1M",
+    "10mo ago"
+   ],
+   "dur": [
+    "17:48"
+   ]
+  },
+  {
+   "id": "XcbAhYQ49_U",
+   "title": "The Cartels Running Up Transatlantic Airfares",
+   "meta": [
+    "1.1M",
+    "10mo ago"
+   ],
+   "dur": [
+    "21:49"
+   ]
+  },
+  {
+   "id": "624QcAMbLxI",
+   "title": "Okinawa vs the US Military: The Decades-Long Feud",
+   "meta": [
+    "1.3M",
+    "10mo ago"
+   ],
+   "dur": [
+    "18:40"
+   ]
+  },
+  {
+   "id": "LU58bHm7GlE",
+   "title": "One Piece of News From Every Country in the World (Pt 2)",
+   "meta": [
+    "270K",
+    "11mo ago"
+   ],
+   "dur": [
+    "37:42"
+   ]
+  },
+  {
+   "id": "fiG1MZATT3M",
+   "title": "One Piece of News From Every Country in the World",
+   "meta": [
+    "555K",
+    "11mo ago"
+   ],
+   "dur": [
+    "42:40"
+   ]
+  },
+  {
+   "id": "uBpgTgFF1ek",
+   "title": "New Zealand's Australia Problem",
+   "meta": [
+    "1.2M",
+    "1y ago"
+   ],
+   "dur": [
+    "17:56"
+   ]
+  },
+  {
+   "id": "EBChGfYdkh0",
+   "title": "The NFL's Concussion Crisis",
+   "meta": [
+    "821K",
+    "1y ago"
+   ],
+   "dur": [
+    "21:46"
+   ]
+  },
+  {
+   "id": "uEVv8SOJ6Is",
+   "title": "How Self Storage Consumed America",
+   "meta": [
+    "1M",
+    "1y ago"
+   ],
+   "dur": [
+    "18:53"
+   ]
+  },
+  {
+   "id": "3_V6HJNDjDs",
+   "title": "Why American Airlines Stopped Making Money",
+   "meta": [
+    "1.5M",
+    "1y ago"
+   ],
+   "dur": [
+    "21:30"
+   ]
+  }
+ ],
+ "popular": [
+  {
+   "id": "c0pS3Zx7Fc8",
+   "title": "Cities at Sea: How Aircraft Carriers Work",
+   "meta": [
+    "14M views",
+    "7 years ago"
+   ],
+   "dur": [
+    "11:54"
+   ]
+  },
+  {
+   "id": "GiBF6v5UAAE",
+   "title": "China's Geography Problem",
+   "meta": [
+    "12M views",
+    "9 years ago"
+   ],
+   "dur": [
+    "10:50"
+   ]
+  },
+  {
+   "id": "YJRqB1xtIxg",
+   "title": "The US President's $2,614 Per Minute Transport System",
+   "meta": [
+    "12M views",
+    "9 years ago"
+   ],
+   "dur": [
+    "12:03"
+   ]
+  },
+  {
+   "id": "BzB5xtGGsTc",
+   "title": "The Economics of Airline Class",
+   "meta": [
+    "12M views",
+    "9 years ago"
+   ],
+   "dur": [
+    "11:38"
+   ]
+  },
+  {
+   "id": "gdy0gBVWAzE",
+   "title": "Living Underwater: How Submarines Work",
+   "meta": [
+    "11M views",
+    "7 years ago"
+   ],
+   "dur": [
+    "12:13"
+   ]
+  },
+  {
+   "id": "b4wRdoWpw0w",
+   "title": "The Failed Logistics of Russia's Invasion of Ukraine",
+   "meta": [
+    "10M views",
+    "4 years ago"
+   ],
+   "dur": [
+    "19:43"
+   ]
+  },
+  {
+   "id": "069y1MpOkQY",
+   "title": "How Budget Airlines Work",
+   "meta": [
+    "10M views",
+    "10 years ago"
+   ],
+   "dur": [
+    "8:28"
+   ]
+  },
+  {
+   "id": "5-QejUTDCWw",
+   "title": "The World's Most Useful Airport [Documentary]",
+   "meta": [
+    "9.9M views",
+    "6 years ago"
+   ],
+   "dur": [
+    "46:30"
+   ]
+  },
+  {
+   "id": "MP1OAm7Pzps",
+   "title": "Why the Northernmost Town in America Exists",
+   "meta": [
+    "9.5M views",
+    "9 years ago"
+   ],
+   "dur": [
+    "9:59"
+   ]
+  },
+  {
+   "id": "zQV_DKQkT8o",
+   "title": "How Africa is Becoming China's China",
+   "meta": [
+    "9.1M views",
+    "8 years ago"
+   ],
+   "dur": [
+    "10:48"
+   ]
+  }
+ ],
+ "about": {
+  "subscriberCountText": "4.92M subscribers",
+  "viewCountText": "851,225,601 views",
+  "videoCountText": "294 videos",
+  "joinedDateText": "Joined Feb 11, 2010",
+  "country": "United States"
+ }
+}

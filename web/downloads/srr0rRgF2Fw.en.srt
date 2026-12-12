@@ -1,0 +1,9485 @@
+1
+00:00:00,160 --> 00:00:02,869
+ 
+Today we're investigating AI deep fakes
+
+2
+00:00:02,869 --> 00:00:02,879
+Today we're investigating AI deep fakes
+ 
+
+3
+00:00:02,879 --> 00:00:05,510
+Today we're investigating AI deep fakes
+>> for the scams, propaganda, [music]
+
+4
+00:00:05,510 --> 00:00:05,520
+>> for the scams, propaganda, [music]
+ 
+
+5
+00:00:05,520 --> 00:00:07,749
+>> for the scams, propaganda, [music]
+and harassment that they enable.
+
+6
+00:00:07,749 --> 00:00:07,759
+and harassment that they enable.
+ 
+
+7
+00:00:07,759 --> 00:00:09,430
+and harassment that they enable.
+>> Pretty spooky, right? Now, I tried to
+
+8
+00:00:09,430 --> 00:00:09,440
+>> Pretty spooky, right? Now, I tried to
+ 
+
+9
+00:00:09,440 --> 00:00:11,509
+>> Pretty spooky, right? Now, I tried to
+make this video 4 years ago, but I
+
+10
+00:00:11,509 --> 00:00:11,519
+make this video 4 years ago, but I
+ 
+
+11
+00:00:11,519 --> 00:00:13,350
+make this video 4 years ago, but I
+failed because it was too difficult to
+
+12
+00:00:13,350 --> 00:00:13,360
+failed because it was too difficult to
+ 
+
+13
+00:00:13,360 --> 00:00:15,589
+failed because it was too difficult to
+even demonstrate the technology. But
+
+14
+00:00:15,589 --> 00:00:15,599
+even demonstrate the technology. But
+ 
+
+15
+00:00:15,599 --> 00:00:18,230
+even demonstrate the technology. But
+today, anyone can be deep faked, even
+
+16
+00:00:18,230 --> 00:00:18,240
+today, anyone can be deep faked, even
+ 
+
+17
+00:00:18,240 --> 00:00:20,230
+today, anyone can be deep faked, even
+the internet detective. Hi everybody,
+
+18
+00:00:20,230 --> 00:00:20,240
+the internet detective. Hi everybody,
+ 
+
+19
+00:00:20,240 --> 00:00:21,670
+the internet detective. Hi everybody,
+this is Coffeezilla, [music]
+
+20
+00:00:21,670 --> 00:00:21,680
+this is Coffeezilla, [music]
+ 
+
+21
+00:00:21,680 --> 00:00:23,429
+this is Coffeezilla, [music]
+and I don't usually do videos like this,
+
+22
+00:00:23,429 --> 00:00:23,439
+and I don't usually do videos like this,
+ 
+
+23
+00:00:23,439 --> 00:00:25,349
+and I don't usually do videos like this,
+but the crypto market is going through a
+
+24
+00:00:25,349 --> 00:00:25,359
+but the crypto market is going through a
+ 
+
+25
+00:00:25,359 --> 00:00:27,429
+but the crypto market is going through a
+major crash. Now, let me stop me right
+
+26
+00:00:27,429 --> 00:00:27,439
+major crash. Now, let me stop me right
+ 
+
+27
+00:00:27,439 --> 00:00:29,109
+major crash. Now, let me stop me right
+there. I can't believe I used to trust
+
+28
+00:00:29,109 --> 00:00:29,119
+there. I can't believe I used to trust
+ 
+
+29
+00:00:29,119 --> 00:00:31,509
+there. I can't believe I used to trust
+that guy. But truthfully, nobody is
+
+30
+00:00:31,509 --> 00:00:31,519
+that guy. But truthfully, nobody is
+ 
+
+31
+00:00:31,519 --> 00:00:33,350
+that guy. But truthfully, nobody is
+really safe from this tech. [music] Mr.
+
+32
+00:00:33,350 --> 00:00:33,360
+really safe from this tech. [music] Mr.
+ 
+
+33
+00:00:33,360 --> 00:00:35,270
+really safe from this tech. [music] Mr.
+Beast, Nigrass Tyson, Joe Rogan, Lex
+
+34
+00:00:35,270 --> 00:00:35,280
+Beast, Nigrass Tyson, Joe Rogan, Lex
+ 
+
+35
+00:00:35,280 --> 00:00:36,709
+Beast, Nigrass Tyson, Joe Rogan, Lex
+Freeman, The Rock, John Cena, they've
+
+36
+00:00:36,709 --> 00:00:36,719
+Freeman, The Rock, John Cena, they've
+ 
+
+37
+00:00:36,719 --> 00:00:38,470
+Freeman, The Rock, John Cena, they've
+all been deep faked. And it's not just
+
+38
+00:00:38,470 --> 00:00:38,480
+all been deep faked. And it's not just
+ 
+
+39
+00:00:38,480 --> 00:00:40,869
+all been deep faked. And it's not just
+for scams, viral videos, news reports.
+
+40
+00:00:40,869 --> 00:00:40,879
+for scams, viral videos, news reports.
+ 
+
+41
+00:00:40,879 --> 00:00:42,470
+for scams, viral videos, news reports.
+The White House has even shared deep
+
+42
+00:00:42,470 --> 00:00:42,480
+The White House has even shared deep
+ 
+
+43
+00:00:42,480 --> 00:00:44,549
+The White House has even shared deep
+fakes. And today, I want to investigate
+
+44
+00:00:44,549 --> 00:00:44,559
+fakes. And today, I want to investigate
+ 
+
+45
+00:00:44,559 --> 00:00:46,869
+fakes. And today, I want to investigate
+all of it so we can finally learn what's
+
+46
+00:00:46,869 --> 00:00:46,879
+all of it so we can finally learn what's
+ 
+
+47
+00:00:46,879 --> 00:00:55,670
+all of it so we can finally learn what's
+real and what's fake.
+
+48
+00:00:55,670 --> 00:00:55,680
+
+ 
+
+49
+00:00:55,680 --> 00:01:00,905
+
+All
+
+50
+00:01:00,905 --> 00:01:00,915
+
+ 
+
+51
+00:01:00,915 --> 00:01:11,030
+
+>> [music]
+
+52
+00:01:11,030 --> 00:01:11,040
+
+ 
+
+53
+00:01:11,040 --> 00:01:13,030
+ 
+>> right, before we can investigate deep
+
+54
+00:01:13,030 --> 00:01:13,040
+>> right, before we can investigate deep
+ 
+
+55
+00:01:13,040 --> 00:01:15,670
+>> right, before we can investigate deep
+fakes, let's break down what they are. A
+
+56
+00:01:15,670 --> 00:01:15,680
+fakes, let's break down what they are. A
+ 
+
+57
+00:01:15,680 --> 00:01:17,670
+fakes, let's break down what they are. A
+deep fake is just a piece of media that
+
+58
+00:01:17,670 --> 00:01:17,680
+deep fake is just a piece of media that
+ 
+
+59
+00:01:17,680 --> 00:01:19,749
+deep fake is just a piece of media that
+makes a person do or say something that
+
+60
+00:01:19,749 --> 00:01:19,759
+makes a person do or say something that
+ 
+
+61
+00:01:19,759 --> 00:01:22,070
+makes a person do or say something that
+never happened using deep learning.
+
+62
+00:01:22,070 --> 00:01:22,080
+never happened using deep learning.
+ 
+
+63
+00:01:22,080 --> 00:01:24,469
+never happened using deep learning.
+Hence the word deep fake. The technology
+
+64
+00:01:24,469 --> 00:01:24,479
+Hence the word deep fake. The technology
+ 
+
+65
+00:01:24,479 --> 00:01:26,149
+Hence the word deep fake. The technology
+has been around since 2017, but it
+
+66
+00:01:26,149 --> 00:01:26,159
+has been around since 2017, but it
+ 
+
+67
+00:01:26,159 --> 00:01:29,109
+has been around since 2017, but it
+started going viral with this.
+
+68
+00:01:29,109 --> 00:01:29,119
+started going viral with this.
+ 
+
+69
+00:01:29,119 --> 00:01:32,789
+started going viral with this.
+>> I'm going to show you some magic.
+
+70
+00:01:32,789 --> 00:01:32,799
+>> I'm going to show you some magic.
+ 
+
+71
+00:01:32,799 --> 00:01:36,149
+>> I'm going to show you some magic.
+>> It's the real thing. [laughter]
+
+72
+00:01:36,149 --> 00:01:36,159
+>> It's the real thing. [laughter]
+ 
+
+73
+00:01:36,159 --> 00:01:38,230
+>> It's the real thing. [laughter]
+>> Except, of course, it's not the real
+
+74
+00:01:38,230 --> 00:01:38,240
+>> Except, of course, it's not the real
+ 
+
+75
+00:01:38,240 --> 00:01:40,310
+>> Except, of course, it's not the real
+thing. That's not Tom Cruz. It's Miles
+
+76
+00:01:40,310 --> 00:01:40,320
+thing. That's not Tom Cruz. It's Miles
+ 
+
+77
+00:01:40,320 --> 00:01:41,830
+thing. That's not Tom Cruz. It's Miles
+Fiser, and he's the co-founder of
+
+78
+00:01:41,830 --> 00:01:41,840
+Fiser, and he's the co-founder of
+ 
+
+79
+00:01:41,840 --> 00:01:43,990
+Fiser, and he's the co-founder of
+Metaphysic AI, and he deepbaked himself
+
+80
+00:01:43,990 --> 00:01:44,000
+Metaphysic AI, and he deepbaked himself
+ 
+
+81
+00:01:44,000 --> 00:01:46,230
+Metaphysic AI, and he deepbaked himself
+several times, fooling almost everyone.
+
+82
+00:01:46,230 --> 00:01:46,240
+several times, fooling almost everyone.
+ 
+
+83
+00:01:46,240 --> 00:01:48,550
+several times, fooling almost everyone.
+If you made a chart of realism from 0 to
+
+84
+00:01:48,550 --> 00:01:48,560
+If you made a chart of realism from 0 to
+ 
+
+85
+00:01:48,560 --> 00:01:50,630
+If you made a chart of realism from 0 to
+100, this felt like [music] a 90. And I
+
+86
+00:01:50,630 --> 00:01:50,640
+100, this felt like [music] a 90. And I
+ 
+
+87
+00:01:50,640 --> 00:01:52,310
+100, this felt like [music] a 90. And I
+was worried about how it could be abused
+
+88
+00:01:52,310 --> 00:01:52,320
+was worried about how it could be abused
+ 
+
+89
+00:01:52,320 --> 00:01:55,030
+was worried about how it could be abused
+with scams, especially as they put in
+
+90
+00:01:55,030 --> 00:01:55,040
+with scams, especially as they put in
+ 
+
+91
+00:01:55,040 --> 00:01:57,270
+with scams, especially as they put in
+more effort, time, and money to push the
+
+92
+00:01:57,270 --> 00:01:57,280
+more effort, time, and money to push the
+ 
+
+93
+00:01:57,280 --> 00:01:59,030
+more effort, time, and money to push the
+realism. And that's why I reached out to
+
+94
+00:01:59,030 --> 00:01:59,040
+realism. And that's why I reached out to
+ 
+
+95
+00:01:59,040 --> 00:02:01,749
+realism. And that's why I reached out to
+Metaphysic AI in 2022 to collaborate and
+
+96
+00:02:01,749 --> 00:02:01,759
+Metaphysic AI in 2022 to collaborate and
+ 
+
+97
+00:02:01,759 --> 00:02:04,230
+Metaphysic AI in 2022 to collaborate and
+they agreed to deep fake me so I could
+
+98
+00:02:04,230 --> 00:02:04,240
+they agreed to deep fake me so I could
+ 
+
+99
+00:02:04,240 --> 00:02:05,749
+they agreed to deep fake me so I could
+warn people. But unfortunately, that's
+
+100
+00:02:05,749 --> 00:02:05,759
+warn people. But unfortunately, that's
+ 
+
+101
+00:02:05,759 --> 00:02:07,350
+warn people. But unfortunately, that's
+when I hit a roadblock because I learned
+
+102
+00:02:07,350 --> 00:02:07,360
+when I hit a roadblock because I learned
+ 
+
+103
+00:02:07,360 --> 00:02:08,710
+when I hit a roadblock because I learned
+about the incredibly complicated
+
+104
+00:02:08,710 --> 00:02:08,720
+about the incredibly complicated
+ 
+
+105
+00:02:08,720 --> 00:02:11,430
+about the incredibly complicated
+technology behind Deep Tom Cruz. I would
+
+106
+00:02:11,430 --> 00:02:11,440
+technology behind Deep Tom Cruz. I would
+ 
+
+107
+00:02:11,440 --> 00:02:13,589
+technology behind Deep Tom Cruz. I would
+need multiple broadcast cameras, lights,
+
+108
+00:02:13,589 --> 00:02:13,599
+need multiple broadcast cameras, lights,
+ 
+
+109
+00:02:13,599 --> 00:02:15,110
+need multiple broadcast cameras, lights,
+I had to read a special script, and
+
+110
+00:02:15,110 --> 00:02:15,120
+I had to read a special script, and
+ 
+
+111
+00:02:15,120 --> 00:02:16,630
+I had to read a special script, and
+that's just to get the model trained.
+
+112
+00:02:16,630 --> 00:02:16,640
+that's just to get the model trained.
+ 
+
+113
+00:02:16,640 --> 00:02:18,470
+that's just to get the model trained.
+Then you have to act. And for a variety
+
+114
+00:02:18,470 --> 00:02:18,480
+Then you have to act. And for a variety
+ 
+
+115
+00:02:18,480 --> 00:02:20,630
+Then you have to act. And for a variety
+of reasons, I wasn't able to finish the
+
+116
+00:02:20,630 --> 00:02:20,640
+of reasons, I wasn't able to finish the
+ 
+
+117
+00:02:20,640 --> 00:02:22,949
+of reasons, I wasn't able to finish the
+video. The magic of Deep Tom Cruz was
+
+118
+00:02:22,949 --> 00:02:22,959
+video. The magic of Deep Tom Cruz was
+ 
+
+119
+00:02:22,959 --> 00:02:24,710
+video. The magic of Deep Tom Cruz was
+that they made a very complicated
+
+120
+00:02:24,710 --> 00:02:24,720
+that they made a very complicated
+ 
+
+121
+00:02:24,720 --> 00:02:27,110
+that they made a very complicated
+process just look really easy. But
+
+122
+00:02:27,110 --> 00:02:27,120
+process just look really easy. But
+ 
+
+123
+00:02:27,120 --> 00:02:28,309
+process just look really easy. But
+ultimately, I'm glad I didn't finish
+
+124
+00:02:28,309 --> 00:02:28,319
+ultimately, I'm glad I didn't finish
+ 
+
+125
+00:02:28,319 --> 00:02:29,750
+ultimately, I'm glad I didn't finish
+that video because I was about to warn
+
+126
+00:02:29,750 --> 00:02:29,760
+that video because I was about to warn
+ 
+
+127
+00:02:29,760 --> 00:02:31,910
+that video because I was about to warn
+the world about this kind of hyper
+
+128
+00:02:31,910 --> 00:02:31,920
+the world about this kind of hyper
+ 
+
+129
+00:02:31,920 --> 00:02:34,390
+the world about this kind of hyper
+realistic deep fake. And that's kind of
+
+130
+00:02:34,390 --> 00:02:34,400
+realistic deep fake. And that's kind of
+ 
+
+131
+00:02:34,400 --> 00:02:36,949
+realistic deep fake. And that's kind of
+what the world already is worried about,
+
+132
+00:02:36,949 --> 00:02:36,959
+what the world already is worried about,
+ 
+
+133
+00:02:36,959 --> 00:02:38,869
+what the world already is worried about,
+right? Because it captures our
+
+134
+00:02:38,869 --> 00:02:38,879
+right? Because it captures our
+ 
+
+135
+00:02:38,879 --> 00:02:41,190
+right? Because it captures our
+imagination. We can all imagine a world
+
+136
+00:02:41,190 --> 00:02:41,200
+imagination. We can all imagine a world
+ 
+
+137
+00:02:41,200 --> 00:02:43,190
+imagination. We can all imagine a world
+where this is the norm that you really
+
+138
+00:02:43,190 --> 00:02:43,200
+where this is the norm that you really
+ 
+
+139
+00:02:43,200 --> 00:02:44,949
+where this is the norm that you really
+can't tell what's real or fake. And
+
+140
+00:02:44,949 --> 00:02:44,959
+can't tell what's real or fake. And
+ 
+
+141
+00:02:44,959 --> 00:02:47,190
+can't tell what's real or fake. And
+that's why every few years a hyperreal
+
+142
+00:02:47,190 --> 00:02:47,200
+that's why every few years a hyperreal
+ 
+
+143
+00:02:47,200 --> 00:02:49,030
+that's why every few years a hyperreal
+deep fake celebrity goes viral because
+
+144
+00:02:49,030 --> 00:02:49,040
+deep fake celebrity goes viral because
+ 
+
+145
+00:02:49,040 --> 00:02:51,350
+deep fake celebrity goes viral because
+it's a step towards that fear.
+
+146
+00:02:51,350 --> 00:02:51,360
+it's a step towards that fear.
+ 
+
+147
+00:02:51,360 --> 00:02:53,190
+it's a step towards that fear.
+>> We're entering an era in which our
+
+148
+00:02:53,190 --> 00:02:53,200
+>> We're entering an era in which our
+ 
+
+149
+00:02:53,200 --> 00:02:55,190
+>> We're entering an era in which our
+enemies can make it look like anyone is
+
+150
+00:02:55,190 --> 00:02:55,200
+enemies can make it look like anyone is
+ 
+
+151
+00:02:55,200 --> 00:02:57,430
+enemies can make it look like anyone is
+saying anything at any point in time
+
+152
+00:02:57,430 --> 00:02:57,440
+saying anything at any point in time
+ 
+
+153
+00:02:57,440 --> 00:02:58,790
+saying anything at any point in time
+like Jordan Pe.
+
+154
+00:02:58,790 --> 00:02:58,800
+like Jordan Pe.
+ 
+
+155
+00:02:58,800 --> 00:03:00,949
+like Jordan Pe.
+>> But today I'm convinced there's a bigger
+
+156
+00:03:00,949 --> 00:03:00,959
+>> But today I'm convinced there's a bigger
+ 
+
+157
+00:03:00,959 --> 00:03:03,670
+>> But today I'm convinced there's a bigger
+risk, something that I spent very little
+
+158
+00:03:03,670 --> 00:03:03,680
+risk, something that I spent very little
+ 
+
+159
+00:03:03,680 --> 00:03:05,910
+risk, something that I spent very little
+time worrying about, which is actually
+
+160
+00:03:05,910 --> 00:03:05,920
+time worrying about, which is actually
+ 
+
+161
+00:03:05,920 --> 00:03:08,070
+time worrying about, which is actually
+the dumb deep fakes, the slop deep
+
+162
+00:03:08,070 --> 00:03:08,080
+the dumb deep fakes, the slop deep
+ 
+
+163
+00:03:08,080 --> 00:03:10,470
+the dumb deep fakes, the slop deep
+fakes, the obviously bad ones that were
+
+164
+00:03:10,470 --> 00:03:10,480
+fakes, the obviously bad ones that were
+ 
+
+165
+00:03:10,480 --> 00:03:12,550
+fakes, the obviously bad ones that were
+made on consumer apps. [music] the kind
+
+166
+00:03:12,550 --> 00:03:12,560
+made on consumer apps. [music] the kind
+ 
+
+167
+00:03:12,560 --> 00:03:14,149
+made on consumer apps. [music] the kind
+of deep fakes you don't need
+
+168
+00:03:14,149 --> 00:03:14,159
+of deep fakes you don't need
+ 
+
+169
+00:03:14,159 --> 00:03:15,990
+of deep fakes you don't need
+professional equipment for or a
+
+170
+00:03:15,990 --> 00:03:16,000
+professional equipment for or a
+ 
+
+171
+00:03:16,000 --> 00:03:18,309
+professional equipment for or a
+Hollywood team for. Early on, most
+
+172
+00:03:18,309 --> 00:03:18,319
+Hollywood team for. Early on, most
+ 
+
+173
+00:03:18,319 --> 00:03:20,309
+Hollywood team for. Early on, most
+people and myself just disregarded them
+
+174
+00:03:20,309 --> 00:03:20,319
+people and myself just disregarded them
+ 
+
+175
+00:03:20,319 --> 00:03:21,589
+people and myself just disregarded them
+because it just seemed like they were
+
+176
+00:03:21,589 --> 00:03:21,599
+because it just seemed like they were
+ 
+
+177
+00:03:21,599 --> 00:03:23,270
+because it just seemed like they were
+obviously fake. But the threat I didn't
+
+178
+00:03:23,270 --> 00:03:23,280
+obviously fake. But the threat I didn't
+ 
+
+179
+00:03:23,280 --> 00:03:26,229
+obviously fake. But the threat I didn't
+see coming was that curve we saw earlier
+
+180
+00:03:26,229 --> 00:03:26,239
+see coming was that curve we saw earlier
+ 
+
+181
+00:03:26,239 --> 00:03:28,550
+see coming was that curve we saw earlier
+flattening and the loweffort deep fake
+
+182
+00:03:28,550 --> 00:03:28,560
+flattening and the loweffort deep fake
+ 
+
+183
+00:03:28,560 --> 00:03:31,030
+flattening and the loweffort deep fake
+starting to get realistic enough to fool
+
+184
+00:03:31,030 --> 00:03:31,040
+starting to get realistic enough to fool
+ 
+
+185
+00:03:31,040 --> 00:03:33,270
+starting to get realistic enough to fool
+enough people. And that makes them far
+
+186
+00:03:33,270 --> 00:03:33,280
+enough people. And that makes them far
+ 
+
+187
+00:03:33,280 --> 00:03:35,589
+enough people. And that makes them far
+more dangerous than deep Tom Cruz could
+
+188
+00:03:35,589 --> 00:03:35,599
+more dangerous than deep Tom Cruz could
+ 
+
+189
+00:03:35,599 --> 00:03:38,229
+more dangerous than deep Tom Cruz could
+ever be because unlike him, anyone can
+
+190
+00:03:38,229 --> 00:03:38,239
+ever be because unlike him, anyone can
+ 
+
+191
+00:03:38,239 --> 00:03:40,550
+ever be because unlike him, anyone can
+make slop deep fakes easily and at
+
+192
+00:03:40,550 --> 00:03:40,560
+make slop deep fakes easily and at
+ 
+
+193
+00:03:40,560 --> 00:03:42,149
+make slop deep fakes easily and at
+scale. And of course, that's exactly
+
+194
+00:03:42,149 --> 00:03:42,159
+scale. And of course, that's exactly
+ 
+
+195
+00:03:42,159 --> 00:03:44,470
+scale. And of course, that's exactly
+what happened in 2025, literally the
+
+196
+00:03:44,470 --> 00:03:44,480
+what happened in 2025, literally the
+ 
+
+197
+00:03:44,480 --> 00:03:47,190
+what happened in 2025, literally the
+year of slop. That's when we all saw a
+
+198
+00:03:47,190 --> 00:03:47,200
+year of slop. That's when we all saw a
+ 
+
+199
+00:03:47,200 --> 00:03:49,030
+year of slop. That's when we all saw a
+title wave of content. And it's not a
+
+200
+00:03:49,030 --> 00:03:49,040
+title wave of content. And it's not a
+ 
+
+201
+00:03:49,040 --> 00:03:51,110
+title wave of content. And it's not a
+surprise why AI tools had gotten cheap
+
+202
+00:03:51,110 --> 00:03:51,120
+surprise why AI tools had gotten cheap
+ 
+
+203
+00:03:51,120 --> 00:03:53,270
+surprise why AI tools had gotten cheap
+enough, easy enough, and just good
+
+204
+00:03:53,270 --> 00:03:53,280
+enough, easy enough, and just good
+ 
+
+205
+00:03:53,280 --> 00:03:55,430
+enough, easy enough, and just good
+enough to flood social media. And
+
+206
+00:03:55,430 --> 00:03:55,440
+enough to flood social media. And
+ 
+
+207
+00:03:55,440 --> 00:03:57,589
+enough to flood social media. And
+unfortunately, I think deep fakes are
+
+208
+00:03:57,589 --> 00:03:57,599
+unfortunately, I think deep fakes are
+ 
+
+209
+00:03:57,599 --> 00:03:59,670
+unfortunately, I think deep fakes are
+experiencing the same phenomenon. Just
+
+210
+00:03:59,670 --> 00:03:59,680
+experiencing the same phenomenon. Just
+ 
+
+211
+00:03:59,680 --> 00:04:01,350
+experiencing the same phenomenon. Just
+think about the difference between the
+
+212
+00:04:01,350 --> 00:04:01,360
+think about the difference between the
+ 
+
+213
+00:04:01,360 --> 00:04:03,190
+think about the difference between the
+two approaches. Four years ago, I was
+
+214
+00:04:03,190 --> 00:04:03,200
+two approaches. Four years ago, I was
+ 
+
+215
+00:04:03,200 --> 00:04:05,190
+two approaches. Four years ago, I was
+set to collaborate with a worldleading
+
+216
+00:04:05,190 --> 00:04:05,200
+set to collaborate with a worldleading
+ 
+
+217
+00:04:05,200 --> 00:04:07,190
+set to collaborate with a worldleading
+deep fake company. I would need their
+
+218
+00:04:07,190 --> 00:04:07,200
+deep fake company. I would need their
+ 
+
+219
+00:04:07,200 --> 00:04:09,030
+deep fake company. I would need their
+help, their specialized technology, a
+
+220
+00:04:09,030 --> 00:04:09,040
+help, their specialized technology, a
+ 
+
+221
+00:04:09,040 --> 00:04:10,789
+help, their specialized technology, a
+custom training set, and a huge amount
+
+222
+00:04:10,789 --> 00:04:10,799
+custom training set, and a huge amount
+ 
+
+223
+00:04:10,799 --> 00:04:13,509
+custom training set, and a huge amount
+of data. But today, I deep fake the
+
+224
+00:04:13,509 --> 00:04:13,519
+of data. But today, I deep fake the
+ 
+
+225
+00:04:13,519 --> 00:04:15,589
+of data. But today, I deep fake the
+intro you saw in the beginning with two
+
+226
+00:04:15,589 --> 00:04:15,599
+intro you saw in the beginning with two
+ 
+
+227
+00:04:15,599 --> 00:04:18,629
+intro you saw in the beginning with two
+$20 subscriptions by myself. I used the
+
+228
+00:04:18,629 --> 00:04:18,639
+$20 subscriptions by myself. I used the
+ 
+
+229
+00:04:18,639 --> 00:04:20,629
+$20 subscriptions by myself. I used the
+likeness of three presidents, the
+
+230
+00:04:20,629 --> 00:04:20,639
+likeness of three presidents, the
+ 
+
+231
+00:04:20,639 --> 00:04:22,629
+likeness of three presidents, the
+world's richest man, the world's most
+
+232
+00:04:22,629 --> 00:04:22,639
+world's richest man, the world's most
+ 
+
+233
+00:04:22,639 --> 00:04:24,710
+world's richest man, the world's most
+popular YouTuber and podcaster, and had
+
+234
+00:04:24,710 --> 00:04:24,720
+popular YouTuber and podcaster, and had
+ 
+
+235
+00:04:24,720 --> 00:04:27,189
+popular YouTuber and podcaster, and had
+them all say things they never said. And
+
+236
+00:04:27,189 --> 00:04:27,199
+them all say things they never said. And
+ 
+
+237
+00:04:27,199 --> 00:04:29,830
+them all say things they never said. And
+how long did it take me? Two days.
+
+238
+00:04:29,830 --> 00:04:29,840
+how long did it take me? Two days.
+ 
+
+239
+00:04:29,840 --> 00:04:31,749
+how long did it take me? Two days.
+Mostly because I'd never done it before.
+
+240
+00:04:31,749 --> 00:04:31,759
+Mostly because I'd never done it before.
+ 
+
+241
+00:04:31,759 --> 00:04:33,590
+Mostly because I'd never done it before.
+And you might say, "Well, it didn't look
+
+242
+00:04:33,590 --> 00:04:33,600
+And you might say, "Well, it didn't look
+ 
+
+243
+00:04:33,600 --> 00:04:35,909
+And you might say, "Well, it didn't look
+as real as deep Tom Cruz." And that's
+
+244
+00:04:35,909 --> 00:04:35,919
+as real as deep Tom Cruz." And that's
+ 
+
+245
+00:04:35,919 --> 00:04:38,629
+as real as deep Tom Cruz." And that's
+absolutely true. But my question that
+
+246
+00:04:38,629 --> 00:04:38,639
+absolutely true. But my question that
+ 
+
+247
+00:04:38,639 --> 00:04:40,950
+absolutely true. But my question that
+I'm starting to ask is, does it need to
+
+248
+00:04:40,950 --> 00:04:40,960
+I'm starting to ask is, does it need to
+ 
+
+249
+00:04:40,960 --> 00:04:43,830
+I'm starting to ask is, does it need to
+be that real? To fool enough people to
+
+250
+00:04:43,830 --> 00:04:43,840
+be that real? To fool enough people to
+ 
+
+251
+00:04:43,840 --> 00:04:46,390
+be that real? To fool enough people to
+be dangerous? How good is the average
+
+252
+00:04:46,390 --> 00:04:46,400
+be dangerous? How good is the average
+ 
+
+253
+00:04:46,400 --> 00:04:48,310
+be dangerous? How good is the average
+person anyways at telling the difference
+
+254
+00:04:48,310 --> 00:04:48,320
+person anyways at telling the difference
+ 
+
+255
+00:04:48,320 --> 00:04:50,950
+person anyways at telling the difference
+between AI fakes and the real thing? And
+
+256
+00:04:50,950 --> 00:04:50,960
+between AI fakes and the real thing? And
+ 
+
+257
+00:04:50,960 --> 00:04:52,950
+between AI fakes and the real thing? And
+this is where I realized I needed an
+
+258
+00:04:52,950 --> 00:04:52,960
+this is where I realized I needed an
+ 
+
+259
+00:04:52,960 --> 00:04:55,110
+this is where I realized I needed an
+expert's help. So, I went to the Discord
+
+260
+00:04:55,110 --> 00:04:55,120
+expert's help. So, I went to the Discord
+ 
+
+261
+00:04:55,120 --> 00:04:57,670
+expert's help. So, I went to the Discord
+diner to find answers. Can you tell me
+
+262
+00:04:57,670 --> 00:04:57,680
+diner to find answers. Can you tell me
+ 
+
+263
+00:04:57,680 --> 00:04:59,670
+diner to find answers. Can you tell me
+your name and what it is you do?
+
+264
+00:04:59,670 --> 00:04:59,680
+your name and what it is you do?
+ 
+
+265
+00:04:59,680 --> 00:05:01,830
+your name and what it is you do?
+>> My name is Hani Fared. I'm a professor
+
+266
+00:05:01,830 --> 00:05:01,840
+>> My name is Hani Fared. I'm a professor
+ 
+
+267
+00:05:01,840 --> 00:05:03,189
+>> My name is Hani Fared. I'm a professor
+here at the University of California,
+
+268
+00:05:03,189 --> 00:05:03,199
+here at the University of California,
+ 
+
+269
+00:05:03,199 --> 00:05:05,430
+here at the University of California,
+Berkeley, where I specialize in digital
+
+270
+00:05:05,430 --> 00:05:05,440
+Berkeley, where I specialize in digital
+ 
+
+271
+00:05:05,440 --> 00:05:08,150
+Berkeley, where I specialize in digital
+forensics, misinformation. The first
+
+272
+00:05:08,150 --> 00:05:08,160
+forensics, misinformation. The first
+ 
+
+273
+00:05:08,160 --> 00:05:10,230
+forensics, misinformation. The first
+thing you want to ask yourself about the
+
+274
+00:05:10,230 --> 00:05:10,240
+thing you want to ask yourself about the
+ 
+
+275
+00:05:10,240 --> 00:05:11,590
+thing you want to ask yourself about the
+type of work that I do, which is
+
+276
+00:05:11,590 --> 00:05:11,600
+type of work that I do, which is
+ 
+
+277
+00:05:11,600 --> 00:05:13,029
+type of work that I do, which is
+building computational, mathematical
+
+278
+00:05:13,029 --> 00:05:13,039
+building computational, mathematical
+ 
+
+279
+00:05:13,039 --> 00:05:14,230
+building computational, mathematical
+techniques to detect [music] fake
+
+280
+00:05:14,230 --> 00:05:14,240
+techniques to detect [music] fake
+ 
+
+281
+00:05:14,240 --> 00:05:16,550
+techniques to detect [music] fake
+content, is do you need it? Can your
+
+282
+00:05:16,550 --> 00:05:16,560
+content, is do you need it? Can your
+ 
+
+283
+00:05:16,560 --> 00:05:18,790
+content, is do you need it? Can your
+visual system and your auditory system
+
+284
+00:05:18,790 --> 00:05:18,800
+visual system and your auditory system
+ 
+
+285
+00:05:18,800 --> 00:05:19,510
+visual system and your auditory system
+tell? [music]
+
+286
+00:05:19,510 --> 00:05:19,520
+tell? [music]
+ 
+
+287
+00:05:19,520 --> 00:05:21,830
+tell? [music]
+We run in my lab here at UC Berkeley
+
+288
+00:05:21,830 --> 00:05:21,840
+We run in my lab here at UC Berkeley
+ 
+
+289
+00:05:21,840 --> 00:05:23,670
+We run in my lab here at UC Berkeley
+perceptual studies where we, for
+
+290
+00:05:23,670 --> 00:05:23,680
+perceptual studies where we, for
+ 
+
+291
+00:05:23,680 --> 00:05:25,590
+perceptual studies where we, for
+example, have people look at images. Uh,
+
+292
+00:05:25,590 --> 00:05:25,600
+example, have people look at images. Uh,
+ 
+
+293
+00:05:25,600 --> 00:05:26,870
+example, have people look at images. Uh,
+half of them are real, half of them are
+
+294
+00:05:26,870 --> 00:05:26,880
+half of them are real, half of them are
+ 
+
+295
+00:05:26,880 --> 00:05:28,070
+half of them are real, half of them are
+fake. Hundreds and hundreds of
+
+296
+00:05:28,070 --> 00:05:28,080
+fake. Hundreds and hundreds of
+ 
+
+297
+00:05:28,080 --> 00:05:29,510
+fake. Hundreds and hundreds of
+participants, they're barely above
+
+298
+00:05:29,510 --> 00:05:29,520
+participants, they're barely above
+ 
+
+299
+00:05:29,520 --> 00:05:31,670
+participants, they're barely above
+chance. images are through what we call
+
+300
+00:05:31,670 --> 00:05:31,680
+chance. images are through what we call
+ 
+
+301
+00:05:31,680 --> 00:05:33,350
+chance. images are through what we call
+the uncanny valley. They are now
+
+302
+00:05:33,350 --> 00:05:33,360
+the uncanny valley. They are now
+ 
+
+303
+00:05:33,360 --> 00:05:36,390
+the uncanny valley. They are now
+indistinguishable. Now with voices u
+
+304
+00:05:36,390 --> 00:05:36,400
+indistinguishable. Now with voices u
+ 
+
+305
+00:05:36,400 --> 00:05:38,790
+indistinguishable. Now with voices u
+same thing real voices fake voices half
+
+306
+00:05:38,790 --> 00:05:38,800
+same thing real voices fake voices half
+ 
+
+307
+00:05:38,800 --> 00:05:41,430
+same thing real voices fake voices half
+real half fake just uh we published the
+
+308
+00:05:41,430 --> 00:05:41,440
+real half fake just uh we published the
+ 
+
+309
+00:05:41,440 --> 00:05:43,430
+real half fake just uh we published the
+study just about a year ago I think uh
+
+310
+00:05:43,430 --> 00:05:43,440
+study just about a year ago I think uh
+ 
+
+311
+00:05:43,440 --> 00:05:45,830
+study just about a year ago I think uh
+maybe 9 months ago [music] also barely
+
+312
+00:05:45,830 --> 00:05:45,840
+maybe 9 months ago [music] also barely
+ 
+
+313
+00:05:45,840 --> 00:05:48,230
+maybe 9 months ago [music] also barely
+above chance with video is interesting
+
+314
+00:05:48,230 --> 00:05:48,240
+above chance with video is interesting
+ 
+
+315
+00:05:48,240 --> 00:05:50,469
+above chance with video is interesting
+so video is we are we were doing this
+
+316
+00:05:50,469 --> 00:05:50,479
+so video is we are we were doing this
+ 
+
+317
+00:05:50,479 --> 00:05:52,390
+so video is we are we were doing this
+literally as we speak we have a paper in
+
+318
+00:05:52,390 --> 00:05:52,400
+literally as we speak we have a paper in
+ 
+
+319
+00:05:52,400 --> 00:05:54,629
+literally as we speak we have a paper in
+under review right now I would say it's
+
+320
+00:05:54,629 --> 00:05:54,639
+under review right now I would say it's
+ 
+
+321
+00:05:54,639 --> 00:05:56,150
+under review right now I would say it's
+a little bit better than images little
+
+322
+00:05:56,150 --> 00:05:56,160
+a little bit better than images little
+ 
+
+323
+00:05:56,160 --> 00:05:57,990
+a little bit better than images little
+bit better than audio your accuracy
+
+324
+00:05:57,990 --> 00:05:58,000
+bit better than audio your accuracy
+ 
+
+325
+00:05:58,000 --> 00:06:00,790
+bit better than audio your accuracy
+where chance is 50% is about [music] 70%
+
+326
+00:06:00,790 --> 00:06:00,800
+where chance is 50% is about [music] 70%
+ 
+
+327
+00:06:00,800 --> 00:06:03,029
+where chance is 50% is about [music] 70%
+give or take so slightly above chance
+
+328
+00:06:03,029 --> 00:06:03,039
+give or take so slightly above chance
+ 
+
+329
+00:06:03,039 --> 00:06:05,749
+give or take so slightly above chance
+but again in the best possible situation
+
+330
+00:06:05,749 --> 00:06:05,759
+but again in the best possible situation
+ 
+
+331
+00:06:05,759 --> 00:06:07,270
+but again in the best possible situation
+in a lab setting where we're telling you
+
+332
+00:06:07,270 --> 00:06:07,280
+in a lab setting where we're telling you
+ 
+
+333
+00:06:07,280 --> 00:06:08,629
+in a lab setting where we're telling you
+what to do. They're not emotional
+
+334
+00:06:08,629 --> 00:06:08,639
+what to do. They're not emotional
+ 
+
+335
+00:06:08,639 --> 00:06:09,749
+what to do. They're not emotional
+videos. They're [music] not
+
+336
+00:06:09,749 --> 00:06:09,759
+videos. They're [music] not
+ 
+
+337
+00:06:09,759 --> 00:06:11,749
+videos. They're [music] not
+partisanship. You don't have a prior
+
+338
+00:06:11,749 --> 00:06:11,759
+partisanship. You don't have a prior
+ 
+
+339
+00:06:11,759 --> 00:06:13,990
+partisanship. You don't have a prior
+belief. I would say within the next 12
+
+340
+00:06:13,990 --> 00:06:14,000
+belief. I would say within the next 12
+ 
+
+341
+00:06:14,000 --> 00:06:16,150
+belief. I would say within the next 12
+months, full-blown video is going to be
+
+342
+00:06:16,150 --> 00:06:16,160
+months, full-blown video is going to be
+ 
+
+343
+00:06:16,160 --> 00:06:18,230
+months, full-blown video is going to be
+over, right? It's it's over.
+
+344
+00:06:18,230 --> 00:06:18,240
+over, right? It's it's over.
+ 
+
+345
+00:06:18,240 --> 00:06:20,390
+over, right? It's it's over.
+>> Let me repeat that. Most people cannot
+
+346
+00:06:20,390 --> 00:06:20,400
+>> Let me repeat that. Most people cannot
+ 
+
+347
+00:06:20,400 --> 00:06:22,710
+>> Let me repeat that. Most people cannot
+tell fake audio. They can't tell fake
+
+348
+00:06:22,710 --> 00:06:22,720
+tell fake audio. They can't tell fake
+ 
+
+349
+00:06:22,720 --> 00:06:24,070
+tell fake audio. They can't tell fake
+pictures. And in 12 months, they
+
+350
+00:06:24,070 --> 00:06:24,080
+pictures. And in 12 months, they
+ 
+
+351
+00:06:24,080 --> 00:06:25,350
+pictures. And in 12 months, they
+probably won't be able to tell fake
+
+352
+00:06:25,350 --> 00:06:25,360
+probably won't be able to tell fake
+ 
+
+353
+00:06:25,360 --> 00:06:28,710
+probably won't be able to tell fake
+videos. What does this mean for us as a
+
+354
+00:06:28,710 --> 00:06:28,720
+videos. What does this mean for us as a
+ 
+
+355
+00:06:28,720 --> 00:06:30,950
+videos. What does this mean for us as a
+people who are living in a world of
+
+356
+00:06:30,950 --> 00:06:30,960
+people who are living in a world of
+ 
+
+357
+00:06:30,960 --> 00:06:33,430
+people who are living in a world of
+media? That is what this investigation
+
+358
+00:06:33,430 --> 00:06:33,440
+media? That is what this investigation
+ 
+
+359
+00:06:33,440 --> 00:06:35,270
+media? That is what this investigation
+is about. We're going to look at the
+
+360
+00:06:35,270 --> 00:06:35,280
+is about. We're going to look at the
+ 
+
+361
+00:06:35,280 --> 00:06:37,830
+is about. We're going to look at the
+three biggest applications of deep fakes
+
+362
+00:06:37,830 --> 00:06:37,840
+three biggest applications of deep fakes
+ 
+
+363
+00:06:37,840 --> 00:06:40,070
+three biggest applications of deep fakes
+in your life. Specifically, scams,
+
+364
+00:06:40,070 --> 00:06:40,080
+in your life. Specifically, scams,
+ 
+
+365
+00:06:40,080 --> 00:06:42,230
+in your life. Specifically, scams,
+propaganda, and explicit [music] media.
+
+366
+00:06:42,230 --> 00:06:42,240
+propaganda, and explicit [music] media.
+ 
+
+367
+00:06:42,240 --> 00:06:44,150
+propaganda, and explicit [music] media.
+Starting with scams, where deep fakes
+
+368
+00:06:44,150 --> 00:06:44,160
+Starting with scams, where deep fakes
+ 
+
+369
+00:06:44,160 --> 00:06:46,230
+Starting with scams, where deep fakes
+are used all of the time to impersonate
+
+370
+00:06:46,230 --> 00:06:46,240
+are used all of the time to impersonate
+ 
+
+371
+00:06:46,240 --> 00:06:47,590
+are used all of the time to impersonate
+people. Whether it be a loved one, a
+
+372
+00:06:47,590 --> 00:06:47,600
+people. Whether it be a loved one, a
+ 
+
+373
+00:06:47,600 --> 00:06:49,830
+people. Whether it be a loved one, a
+celebrity, an influencer like Mr. Beast,
+
+374
+00:06:49,830 --> 00:06:49,840
+celebrity, an influencer like Mr. Beast,
+ 
+
+375
+00:06:49,840 --> 00:06:51,749
+celebrity, an influencer like Mr. Beast,
+they're usually deep fake to sell a
+
+376
+00:06:51,749 --> 00:06:51,759
+they're usually deep fake to sell a
+ 
+
+377
+00:06:51,759 --> 00:06:52,870
+they're usually deep fake to sell a
+worthless product.
+
+378
+00:06:52,870 --> 00:06:52,880
+worthless product.
+ 
+
+379
+00:06:52,880 --> 00:06:54,390
+worthless product.
+>> If you're watching this video, you're
+
+380
+00:06:54,390 --> 00:06:54,400
+>> If you're watching this video, you're
+ 
+
+381
+00:06:54,400 --> 00:06:56,150
+>> If you're watching this video, you're
+one of the 10,000 lucky people who will
+
+382
+00:06:56,150 --> 00:06:56,160
+one of the 10,000 lucky people who will
+ 
+
+383
+00:06:56,160 --> 00:06:58,230
+one of the 10,000 lucky people who will
+get an iPhone 15 Pro for [music] just
+
+384
+00:06:58,230 --> 00:06:58,240
+get an iPhone 15 Pro for [music] just
+ 
+
+385
+00:06:58,240 --> 00:07:00,550
+get an iPhone 15 Pro for [music] just
+$2. that AlphaGrind product that's all
+
+386
+00:07:00,550 --> 00:07:00,560
+$2. that AlphaGrind product that's all
+ 
+
+387
+00:07:00,560 --> 00:07:03,270
+$2. that AlphaGrind product that's all
+over Tik Tok. If you go to Amazon and
+
+388
+00:07:03,270 --> 00:07:03,280
+over Tik Tok. If you go to Amazon and
+ 
+
+389
+00:07:03,280 --> 00:07:05,830
+over Tik Tok. If you go to Amazon and
+you type in libido booster for men,
+
+390
+00:07:05,830 --> 00:07:05,840
+you type in libido booster for men,
+ 
+
+391
+00:07:05,840 --> 00:07:07,110
+you type in libido booster for men,
+you're going to find it right at the
+
+392
+00:07:07,110 --> 00:07:07,120
+you're going to find it right at the
+ 
+
+393
+00:07:07,120 --> 00:07:09,830
+you're going to find it right at the
+top. Or in my case, cryptocurrency. But
+
+394
+00:07:09,830 --> 00:07:09,840
+top. Or in my case, cryptocurrency. But
+ 
+
+395
+00:07:09,840 --> 00:07:12,230
+top. Or in my case, cryptocurrency. But
+it's in moments like these that the best
+
+396
+00:07:12,230 --> 00:07:12,240
+it's in moments like these that the best
+ 
+
+397
+00:07:12,240 --> 00:07:14,309
+it's in moments like these that the best
+opportunities are born. Sometimes
+
+398
+00:07:14,309 --> 00:07:14,319
+opportunities are born. Sometimes
+ 
+
+399
+00:07:14,319 --> 00:07:16,150
+opportunities are born. Sometimes
+they're even selling companionship.
+
+400
+00:07:16,150 --> 00:07:16,160
+they're even selling companionship.
+ 
+
+401
+00:07:16,160 --> 00:07:18,230
+they're even selling companionship.
+>> We'll get through this together, step by
+
+402
+00:07:18,230 --> 00:07:18,240
+>> We'll get through this together, step by
+ 
+
+403
+00:07:18,240 --> 00:07:20,469
+>> We'll get through this together, step by
+step. You're not alone, and I love you
+
+404
+00:07:20,469 --> 00:07:20,479
+step. You're not alone, and I love you
+ 
+
+405
+00:07:20,479 --> 00:07:22,309
+step. You're not alone, and I love you
+more than words can say.
+
+406
+00:07:22,309 --> 00:07:22,319
+more than words can say.
+ 
+
+407
+00:07:22,319 --> 00:07:24,150
+more than words can say.
+>> But the goal every time is to leverage
+
+408
+00:07:24,150 --> 00:07:24,160
+>> But the goal every time is to leverage
+ 
+
+409
+00:07:24,160 --> 00:07:26,309
+>> But the goal every time is to leverage
+your trust in the deep faked identity
+
+410
+00:07:26,309 --> 00:07:26,319
+your trust in the deep faked identity
+ 
+
+411
+00:07:26,319 --> 00:07:28,469
+your trust in the deep faked identity
+and use it to make money. One of the
+
+412
+00:07:28,469 --> 00:07:28,479
+and use it to make money. One of the
+ 
+
+413
+00:07:28,479 --> 00:07:30,469
+and use it to make money. One of the
+most common schemes are live streams of
+
+414
+00:07:30,469 --> 00:07:30,479
+most common schemes are live streams of
+ 
+
+415
+00:07:30,479 --> 00:07:32,710
+most common schemes are live streams of
+President Trump or other famous CEOs
+
+416
+00:07:32,710 --> 00:07:32,720
+President Trump or other famous CEOs
+ 
+
+417
+00:07:32,720 --> 00:07:35,029
+President Trump or other famous CEOs
+deep faked with a pretty simple scam.
+
+418
+00:07:35,029 --> 00:07:35,039
+deep faked with a pretty simple scam.
+ 
+
+419
+00:07:35,039 --> 00:07:36,469
+deep faked with a pretty simple scam.
+>> If you want to come out stronger, you
+
+420
+00:07:36,469 --> 00:07:36,479
+>> If you want to come out stronger, you
+ 
+
+421
+00:07:36,479 --> 00:07:38,390
+>> If you want to come out stronger, you
+need to build your portfolio back up
+
+422
+00:07:38,390 --> 00:07:38,400
+need to build your portfolio back up
+ 
+
+423
+00:07:38,400 --> 00:07:42,469
+need to build your portfolio back up
+fast. And that QR code is your gateway.
+
+424
+00:07:42,469 --> 00:07:42,479
+fast. And that QR code is your gateway.
+ 
+
+425
+00:07:42,479 --> 00:07:45,029
+fast. And that QR code is your gateway.
+Minimum.1 BTC,
+
+426
+00:07:45,029 --> 00:07:45,039
+Minimum.1 BTC,
+ 
+
+427
+00:07:45,039 --> 00:07:48,710
+Minimum.1 BTC,
+one ETH. You send, you get double. It's
+
+428
+00:07:48,710 --> 00:07:48,720
+one ETH. You send, you get double. It's
+ 
+
+429
+00:07:48,720 --> 00:07:50,150
+one ETH. You send, you get double. It's
+a beautiful thing.
+
+430
+00:07:50,150 --> 00:07:50,160
+a beautiful thing.
+ 
+
+431
+00:07:50,160 --> 00:07:51,670
+a beautiful thing.
+>> Yeah, of course, President Trump is not
+
+432
+00:07:51,670 --> 00:07:51,680
+>> Yeah, of course, President Trump is not
+ 
+
+433
+00:07:51,680 --> 00:07:53,350
+>> Yeah, of course, President Trump is not
+actually going to double your money and
+
+434
+00:07:53,350 --> 00:07:53,360
+actually going to double your money and
+ 
+
+435
+00:07:53,360 --> 00:07:55,749
+actually going to double your money and
+scammers just steal whatever you send.
+
+436
+00:07:55,749 --> 00:07:55,759
+scammers just steal whatever you send.
+ 
+
+437
+00:07:55,759 --> 00:07:58,070
+scammers just steal whatever you send.
+But despite YouTube trying for years to
+
+438
+00:07:58,070 --> 00:07:58,080
+But despite YouTube trying for years to
+ 
+
+439
+00:07:58,080 --> 00:08:00,469
+But despite YouTube trying for years to
+shut this down, they keep popping up.
+
+440
+00:08:00,469 --> 00:08:00,479
+shut this down, they keep popping up.
+ 
+
+441
+00:08:00,479 --> 00:08:02,230
+shut this down, they keep popping up.
+These scammers keep bypassing
+
+442
+00:08:02,230 --> 00:08:02,240
+These scammers keep bypassing
+ 
+
+443
+00:08:02,240 --> 00:08:03,909
+These scammers keep bypassing
+restrictions all the time. And sadly,
+
+444
+00:08:03,909 --> 00:08:03,919
+restrictions all the time. And sadly,
+ 
+
+445
+00:08:03,919 --> 00:08:06,390
+restrictions all the time. And sadly,
+YouTube CEO even admits it's getting
+
+446
+00:08:06,390 --> 00:08:06,400
+YouTube CEO even admits it's getting
+ 
+
+447
+00:08:06,400 --> 00:08:08,390
+YouTube CEO even admits it's getting
+harder to detect what's real and what's
+
+448
+00:08:08,390 --> 00:08:08,400
+harder to detect what's real and what's
+ 
+
+449
+00:08:08,400 --> 00:08:11,110
+harder to detect what's real and what's
+AI generated, which he says is critical
+
+450
+00:08:11,110 --> 00:08:11,120
+AI generated, which he says is critical
+ 
+
+451
+00:08:11,120 --> 00:08:13,270
+AI generated, which he says is critical
+for detecting deep fakes. Now, because
+
+452
+00:08:13,270 --> 00:08:13,280
+for detecting deep fakes. Now, because
+ 
+
+453
+00:08:13,280 --> 00:08:15,749
+for detecting deep fakes. Now, because
+of this, YouTube in 2026 is rolling out
+
+454
+00:08:15,749 --> 00:08:15,759
+of this, YouTube in 2026 is rolling out
+ 
+
+455
+00:08:15,759 --> 00:08:17,749
+of this, YouTube in 2026 is rolling out
+new tools to help creators catch deep
+
+456
+00:08:17,749 --> 00:08:17,759
+new tools to help creators catch deep
+ 
+
+457
+00:08:17,759 --> 00:08:20,469
+new tools to help creators catch deep
+fakes. But even those solutions aren't
+
+458
+00:08:20,469 --> 00:08:20,479
+fakes. But even those solutions aren't
+ 
+
+459
+00:08:20,479 --> 00:08:23,029
+fakes. But even those solutions aren't
+perfect. My name is Dr. Myle Varovski,
+
+460
+00:08:23,029 --> 00:08:23,039
+perfect. My name is Dr. Myle Varovski,
+ 
+
+461
+00:08:23,039 --> 00:08:24,629
+perfect. My name is Dr. Myle Varovski,
+better known as Dr. Mike. I'm a
+
+462
+00:08:24,629 --> 00:08:24,639
+better known as Dr. Mike. I'm a
+ 
+
+463
+00:08:24,639 --> 00:08:26,070
+better known as Dr. Mike. I'm a
+board-certified family medicine
+
+464
+00:08:26,070 --> 00:08:26,080
+board-certified family medicine
+ 
+
+465
+00:08:26,080 --> 00:08:28,070
+board-certified family medicine
+physician who makes content online
+
+466
+00:08:28,070 --> 00:08:28,080
+physician who makes content online
+ 
+
+467
+00:08:28,080 --> 00:08:29,670
+physician who makes content online
+focusing on busting [music] health
+
+468
+00:08:29,670 --> 00:08:29,680
+focusing on busting [music] health
+ 
+
+469
+00:08:29,680 --> 00:08:31,830
+focusing on busting [music] health
+misinformation. We are fortunate enough
+
+470
+00:08:31,830 --> 00:08:31,840
+misinformation. We are fortunate enough
+ 
+
+471
+00:08:31,840 --> 00:08:34,550
+misinformation. We are fortunate enough
+that we're participating in a beta with
+
+472
+00:08:34,550 --> 00:08:34,560
+that we're participating in a beta with
+ 
+
+473
+00:08:34,560 --> 00:08:36,949
+that we're participating in a beta with
+the YouTube team on something called the
+
+474
+00:08:36,949 --> 00:08:36,959
+the YouTube team on something called the
+ 
+
+475
+00:08:36,959 --> 00:08:39,670
+the YouTube team on something called the
+likeness detection tool to potentially
+
+476
+00:08:39,670 --> 00:08:39,680
+likeness detection tool to potentially
+ 
+
+477
+00:08:39,680 --> 00:08:41,750
+likeness detection tool to potentially
+flag instances where people [music] are
+
+478
+00:08:41,750 --> 00:08:41,760
+flag instances where people [music] are
+ 
+
+479
+00:08:41,760 --> 00:08:44,070
+flag instances where people [music] are
+misusing my image, my likeness to say
+
+480
+00:08:44,070 --> 00:08:44,080
+misusing my image, my likeness to say
+ 
+
+481
+00:08:44,080 --> 00:08:45,269
+misusing my image, my likeness to say
+things that I'm not saying.
+
+482
+00:08:45,269 --> 00:08:45,279
+things that I'm not saying.
+ 
+
+483
+00:08:45,279 --> 00:08:47,269
+things that I'm not saying.
+>> Have you seen yourself deep faked in the
+
+484
+00:08:47,269 --> 00:08:47,279
+>> Have you seen yourself deep faked in the
+ 
+
+485
+00:08:47,279 --> 00:08:48,310
+>> Have you seen yourself deep faked in the
+wild yet?
+
+486
+00:08:48,310 --> 00:08:48,320
+wild yet?
+ 
+
+487
+00:08:48,320 --> 00:08:50,546
+wild yet?
+>> I am deep faked in the wild every
+
+488
+00:08:50,546 --> 00:08:50,556
+>> I am deep faked in the wild every
+ 
+
+489
+00:08:50,556 --> 00:08:52,949
+>> I am deep faked in the wild every
+[music] single day, numerous times a
+
+490
+00:08:52,949 --> 00:08:52,959
+[music] single day, numerous times a
+ 
+
+491
+00:08:52,959 --> 00:08:55,190
+[music] single day, numerous times a
+day. And we're trying our best to fight
+
+492
+00:08:55,190 --> 00:08:55,200
+day. And we're trying our best to fight
+ 
+
+493
+00:08:55,200 --> 00:08:57,590
+day. And we're trying our best to fight
+back against that given certain [music]
+
+494
+00:08:57,590 --> 00:08:57,600
+back against that given certain [music]
+ 
+
+495
+00:08:57,600 --> 00:09:00,310
+back against that given certain [music]
+platforms have uh tools to fight back
+
+496
+00:09:00,310 --> 00:09:00,320
+platforms have uh tools to fight back
+ 
+
+497
+00:09:00,320 --> 00:09:01,910
+platforms have uh tools to fight back
+against this. But then there are
+
+498
+00:09:01,910 --> 00:09:01,920
+against this. But then there are
+ 
+
+499
+00:09:01,920 --> 00:09:04,630
+against this. But then there are
+platforms where you have no say and you
+
+500
+00:09:04,630 --> 00:09:04,640
+platforms where you have no say and you
+ 
+
+501
+00:09:04,640 --> 00:09:06,389
+platforms where you have no say and you
+just have to be okay with your image
+
+502
+00:09:06,389 --> 00:09:06,399
+just have to be okay with your image
+ 
+
+503
+00:09:06,399 --> 00:09:07,670
+just have to be okay with your image
+being misused.
+
+504
+00:09:07,670 --> 00:09:07,680
+being misused.
+ 
+
+505
+00:09:07,680 --> 00:09:10,070
+being misused.
+>> Right. Dr. Mike highlights a problem.
+
+506
+00:09:10,070 --> 00:09:10,080
+>> Right. Dr. Mike highlights a problem.
+ 
+
+507
+00:09:10,080 --> 00:09:11,990
+>> Right. Dr. Mike highlights a problem.
+He's in the YouTube detection program
+
+508
+00:09:11,990 --> 00:09:12,000
+He's in the YouTube detection program
+ 
+
+509
+00:09:12,000 --> 00:09:13,990
+He's in the YouTube detection program
+stopping deep fakes. But even if that
+
+510
+00:09:13,990 --> 00:09:14,000
+stopping deep fakes. But even if that
+ 
+
+511
+00:09:14,000 --> 00:09:15,990
+stopping deep fakes. But even if that
+were perfect, on other platforms,
+
+512
+00:09:15,990 --> 00:09:16,000
+were perfect, on other platforms,
+ 
+
+513
+00:09:16,000 --> 00:09:17,509
+were perfect, on other platforms,
+there's just nothing to help him.
+
+514
+00:09:17,509 --> 00:09:17,519
+there's just nothing to help him.
+ 
+
+515
+00:09:17,519 --> 00:09:18,949
+there's just nothing to help him.
+>> And the problem in this space is [music]
+
+516
+00:09:18,949 --> 00:09:18,959
+>> And the problem in this space is [music]
+ 
+
+517
+00:09:18,959 --> 00:09:20,550
+>> And the problem in this space is [music]
+you're only as good as the lowest common
+
+518
+00:09:20,550 --> 00:09:20,560
+you're only as good as the lowest common
+ 
+
+519
+00:09:20,560 --> 00:09:22,310
+you're only as good as the lowest common
+denominator. You can have nine out of
+
+520
+00:09:22,310 --> 00:09:22,320
+denominator. You can have nine out of
+ 
+
+521
+00:09:22,320 --> 00:09:23,990
+denominator. You can have nine out of
+ten of these platforms doing the right
+
+522
+00:09:23,990 --> 00:09:24,000
+ten of these platforms doing the right
+ 
+
+523
+00:09:24,000 --> 00:09:25,910
+ten of these platforms doing the right
+thing and one of them not. And guess
+
+524
+00:09:25,910 --> 00:09:25,920
+thing and one of them not. And guess
+ 
+
+525
+00:09:25,920 --> 00:09:27,430
+thing and one of them not. And guess
+where the bad guy goes?
+
+526
+00:09:27,430 --> 00:09:27,440
+where the bad guy goes?
+ 
+
+527
+00:09:27,440 --> 00:09:29,190
+where the bad guy goes?
+>> Well, of course to the place who allows
+
+528
+00:09:29,190 --> 00:09:29,200
+>> Well, of course to the place who allows
+ 
+
+529
+00:09:29,200 --> 00:09:31,269
+>> Well, of course to the place who allows
+deep fakes. Now, I should mention it's
+
+530
+00:09:31,269 --> 00:09:31,279
+deep fakes. Now, I should mention it's
+ 
+
+531
+00:09:31,279 --> 00:09:33,750
+deep fakes. Now, I should mention it's
+not always a real doctor, detective, or
+
+532
+00:09:33,750 --> 00:09:33,760
+not always a real doctor, detective, or
+ 
+
+533
+00:09:33,760 --> 00:09:35,430
+not always a real doctor, detective, or
+Mr. Beast that's being impersonated.
+
+534
+00:09:35,430 --> 00:09:35,440
+Mr. Beast that's being impersonated.
+ 
+
+535
+00:09:35,440 --> 00:09:37,350
+Mr. Beast that's being impersonated.
+Sometimes the deep fake isn't even of a
+
+536
+00:09:37,350 --> 00:09:37,360
+Sometimes the deep fake isn't even of a
+ 
+
+537
+00:09:37,360 --> 00:09:39,430
+Sometimes the deep fake isn't even of a
+real person, but the scam is some kind
+
+538
+00:09:39,430 --> 00:09:39,440
+real person, but the scam is some kind
+ 
+
+539
+00:09:39,440 --> 00:09:41,269
+real person, but the scam is some kind
+of bait and switch. Like when Coridor
+
+540
+00:09:41,269 --> 00:09:41,279
+of bait and switch. Like when Coridor
+ 
+
+541
+00:09:41,279 --> 00:09:43,269
+of bait and switch. Like when Coridor
+Digital showed how an AI modeling photo
+
+542
+00:09:43,269 --> 00:09:43,279
+Digital showed how an AI modeling photo
+ 
+
+543
+00:09:43,279 --> 00:09:45,350
+Digital showed how an AI modeling photo
+was used to bait and switch people into
+
+544
+00:09:45,350 --> 00:09:45,360
+was used to bait and switch people into
+ 
+
+545
+00:09:45,360 --> 00:09:47,110
+was used to bait and switch people into
+buying a product that wasn't what they
+
+546
+00:09:47,110 --> 00:09:47,120
+buying a product that wasn't what they
+ 
+
+547
+00:09:47,120 --> 00:09:48,870
+buying a product that wasn't what they
+advertised. And this is actually a huge
+
+548
+00:09:48,870 --> 00:09:48,880
+advertised. And this is actually a huge
+ 
+
+549
+00:09:48,880 --> 00:09:50,790
+advertised. And this is actually a huge
+problem in e-commerce. The YouTuber
+
+550
+00:09:50,790 --> 00:09:50,800
+problem in e-commerce. The YouTuber
+ 
+
+551
+00:09:50,800 --> 00:09:52,150
+problem in e-commerce. The YouTuber
+Pleasant Green made a video about a
+
+552
+00:09:52,150 --> 00:09:52,160
+Pleasant Green made a video about a
+ 
+
+553
+00:09:52,160 --> 00:09:54,070
+Pleasant Green made a video about a
+trend of old people selling you
+
+554
+00:09:54,070 --> 00:09:54,080
+trend of old people selling you
+ 
+
+555
+00:09:54,080 --> 00:09:55,829
+trend of old people selling you
+handcrafted [music] products only to
+
+556
+00:09:55,829 --> 00:09:55,839
+handcrafted [music] products only to
+ 
+
+557
+00:09:55,839 --> 00:09:58,150
+handcrafted [music] products only to
+find out that all these old artisans are
+
+558
+00:09:58,150 --> 00:09:58,160
+find out that all these old artisans are
+ 
+
+559
+00:09:58,160 --> 00:10:00,470
+find out that all these old artisans are
+AI generated. And the real owners are
+
+560
+00:10:00,470 --> 00:10:00,480
+AI generated. And the real owners are
+ 
+
+561
+00:10:00,480 --> 00:10:02,389
+AI generated. And the real owners are
+selling cheap Chinese knockoffs which
+
+562
+00:10:02,389 --> 00:10:02,399
+selling cheap Chinese knockoffs which
+ 
+
+563
+00:10:02,399 --> 00:10:04,710
+selling cheap Chinese knockoffs which
+look nothing like the product photos.
+
+564
+00:10:04,710 --> 00:10:04,720
+look nothing like the product photos.
+ 
+
+565
+00:10:04,720 --> 00:10:06,710
+look nothing like the product photos.
+That cute couple selling you handk knit
+
+566
+00:10:06,710 --> 00:10:06,720
+That cute couple selling you handk knit
+ 
+
+567
+00:10:06,720 --> 00:10:09,110
+That cute couple selling you handk knit
+sweaters. They don't exist. But even if
+
+568
+00:10:09,110 --> 00:10:09,120
+sweaters. They don't exist. But even if
+ 
+
+569
+00:10:09,120 --> 00:10:11,350
+sweaters. They don't exist. But even if
+the primary use of deep fakes is
+
+570
+00:10:11,350 --> 00:10:11,360
+the primary use of deep fakes is
+ 
+
+571
+00:10:11,360 --> 00:10:13,110
+the primary use of deep fakes is
+impersonating real or fake [music]
+
+572
+00:10:13,110 --> 00:10:13,120
+impersonating real or fake [music]
+ 
+
+573
+00:10:13,120 --> 00:10:15,110
+impersonating real or fake [music]
+people, sometimes it's just to make the
+
+574
+00:10:15,110 --> 00:10:15,120
+people, sometimes it's just to make the
+ 
+
+575
+00:10:15,120 --> 00:10:17,590
+people, sometimes it's just to make the
+scam more efficient or to be safer.
+
+576
+00:10:17,590 --> 00:10:17,600
+scam more efficient or to be safer.
+ 
+
+577
+00:10:17,600 --> 00:10:19,590
+scam more efficient or to be safer.
+Think about scam callers. Previously,
+
+578
+00:10:19,590 --> 00:10:19,600
+Think about scam callers. Previously,
+ 
+
+579
+00:10:19,600 --> 00:10:21,269
+Think about scam callers. Previously,
+they needed a big call center. Sometimes
+
+580
+00:10:21,269 --> 00:10:21,279
+they needed a big call center. Sometimes
+ 
+
+581
+00:10:21,279 --> 00:10:23,030
+they needed a big call center. Sometimes
+they would get raided. But nowadays,
+
+582
+00:10:23,030 --> 00:10:23,040
+they would get raided. But nowadays,
+ 
+
+583
+00:10:23,040 --> 00:10:24,870
+they would get raided. But nowadays,
+those same companies can replace their
+
+584
+00:10:24,870 --> 00:10:24,880
+those same companies can replace their
+ 
+
+585
+00:10:24,880 --> 00:10:27,110
+those same companies can replace their
+workers with 10 times as many AI callers
+
+586
+00:10:27,110 --> 00:10:27,120
+workers with 10 times as many AI callers
+ 
+
+587
+00:10:27,120 --> 00:10:28,790
+workers with 10 times as many AI callers
+who don't sleep, don't ask for a raise,
+
+588
+00:10:28,790 --> 00:10:28,800
+who don't sleep, don't ask for a raise,
+ 
+
+589
+00:10:28,800 --> 00:10:29,990
+who don't sleep, don't ask for a raise,
+sound like a human, and most
+
+590
+00:10:29,990 --> 00:10:30,000
+sound like a human, and most
+ 
+
+591
+00:10:30,000 --> 00:10:31,990
+sound like a human, and most
+importantly, do not blow the whistle on
+
+592
+00:10:31,990 --> 00:10:32,000
+importantly, do not blow the whistle on
+ 
+
+593
+00:10:32,000 --> 00:10:33,829
+importantly, do not blow the whistle on
+you, making the operation both more
+
+594
+00:10:33,829 --> 00:10:33,839
+you, making the operation both more
+ 
+
+595
+00:10:33,839 --> 00:10:37,110
+you, making the operation both more
+scalable and safer to run. As someone
+
+596
+00:10:37,110 --> 00:10:37,120
+scalable and safer to run. As someone
+ 
+
+597
+00:10:37,120 --> 00:10:39,030
+scalable and safer to run. As someone
+who busts scams all the time, by the
+
+598
+00:10:39,030 --> 00:10:39,040
+who busts scams all the time, by the
+ 
+
+599
+00:10:39,040 --> 00:10:40,790
+who busts scams all the time, by the
+way, I can tell you it's usually the
+
+600
+00:10:40,790 --> 00:10:40,800
+way, I can tell you it's usually the
+ 
+
+601
+00:10:40,800 --> 00:10:43,269
+way, I can tell you it's usually the
+ex-wife, co-workers, contractors who
+
+602
+00:10:43,269 --> 00:10:43,279
+ex-wife, co-workers, contractors who
+ 
+
+603
+00:10:43,279 --> 00:10:45,030
+ex-wife, co-workers, contractors who
+unravel the whole thing. But if you need
+
+604
+00:10:45,030 --> 00:10:45,040
+unravel the whole thing. But if you need
+ 
+
+605
+00:10:45,040 --> 00:10:47,030
+unravel the whole thing. But if you need
+fewer people, your risk goes down. Just
+
+606
+00:10:47,030 --> 00:10:47,040
+fewer people, your risk goes down. Just
+ 
+
+607
+00:10:47,040 --> 00:10:48,949
+fewer people, your risk goes down. Just
+look at Checkpoint Research, a cyber
+
+608
+00:10:48,949 --> 00:10:48,959
+look at Checkpoint Research, a cyber
+ 
+
+609
+00:10:48,959 --> 00:10:51,110
+look at Checkpoint Research, a cyber
+security firm who recently uncovered
+
+610
+00:10:51,110 --> 00:10:51,120
+security firm who recently uncovered
+ 
+
+611
+00:10:51,120 --> 00:10:53,350
+security firm who recently uncovered
+malware called VoidLink. It was
+
+612
+00:10:53,350 --> 00:10:53,360
+malware called VoidLink. It was
+ 
+
+613
+00:10:53,360 --> 00:10:55,910
+malware called VoidLink. It was
+described as highly modular, advanced
+
+614
+00:10:55,910 --> 00:10:55,920
+described as highly modular, advanced
+ 
+
+615
+00:10:55,920 --> 00:10:57,750
+described as highly modular, advanced
+with adaptive stealth, resembling the
+
+616
+00:10:57,750 --> 00:10:57,760
+with adaptive stealth, resembling the
+ 
+
+617
+00:10:57,760 --> 00:10:59,829
+with adaptive stealth, resembling the
+efforts of multiple teams of
+
+618
+00:10:59,829 --> 00:10:59,839
+efforts of multiple teams of
+ 
+
+619
+00:10:59,839 --> 00:11:01,350
+efforts of multiple teams of
+professionals, they said. Now,
+
+620
+00:11:01,350 --> 00:11:01,360
+professionals, they said. Now,
+ 
+
+621
+00:11:01,360 --> 00:11:02,710
+professionals, they said. Now,
+previously, all of that would be
+
+622
+00:11:02,710 --> 00:11:02,720
+previously, all of that would be
+ 
+
+623
+00:11:02,720 --> 00:11:04,630
+previously, all of that would be
+expensive and risky to maintain that
+
+624
+00:11:04,630 --> 00:11:04,640
+expensive and risky to maintain that
+ 
+
+625
+00:11:04,640 --> 00:11:05,990
+expensive and risky to maintain that
+headcount. But a few days later,
+
+626
+00:11:05,990 --> 00:11:06,000
+headcount. But a few days later,
+ 
+
+627
+00:11:06,000 --> 00:11:07,910
+headcount. But a few days later,
+Checkpoint Research discovered most of
+
+628
+00:11:07,910 --> 00:11:07,920
+Checkpoint Research discovered most of
+ 
+
+629
+00:11:07,920 --> 00:11:10,949
+Checkpoint Research discovered most of
+the code was authored almost entirely by
+
+630
+00:11:10,949 --> 00:11:10,959
+the code was authored almost entirely by
+ 
+
+631
+00:11:10,959 --> 00:11:12,870
+the code was authored almost entirely by
+artificial intelligence in less than a
+
+632
+00:11:12,870 --> 00:11:12,880
+artificial intelligence in less than a
+ 
+
+633
+00:11:12,880 --> 00:11:15,030
+artificial intelligence in less than a
+week, likely under the direction of a
+
+634
+00:11:15,030 --> 00:11:15,040
+week, likely under the direction of a
+ 
+
+635
+00:11:15,040 --> 00:11:17,750
+week, likely under the direction of a
+single individual. So AI is making
+
+636
+00:11:17,750 --> 00:11:17,760
+single individual. So AI is making
+ 
+
+637
+00:11:17,760 --> 00:11:19,990
+single individual. So AI is making
+sophisticated scamming possible for the
+
+638
+00:11:19,990 --> 00:11:20,000
+sophisticated scamming possible for the
+ 
+
+639
+00:11:20,000 --> 00:11:22,069
+sophisticated scamming possible for the
+first time in history as a solo
+
+640
+00:11:22,069 --> 00:11:22,079
+first time in history as a solo
+ 
+
+641
+00:11:22,079 --> 00:11:24,470
+first time in history as a solo
+operator, and it's much safer that way
+
+642
+00:11:24,470 --> 00:11:24,480
+operator, and it's much safer that way
+ 
+
+643
+00:11:24,480 --> 00:11:26,470
+operator, and it's much safer that way
+with the tools for stealing credibility
+
+644
+00:11:26,470 --> 00:11:26,480
+with the tools for stealing credibility
+ 
+
+645
+00:11:26,480 --> 00:11:28,550
+with the tools for stealing credibility
+or just completely faking your identity
+
+646
+00:11:28,550 --> 00:11:28,560
+or just completely faking your identity
+ 
+
+647
+00:11:28,560 --> 00:11:30,389
+or just completely faking your identity
+easier than ever. [music] And in the
+
+648
+00:11:30,389 --> 00:11:30,399
+easier than ever. [music] And in the
+ 
+
+649
+00:11:30,399 --> 00:11:32,230
+easier than ever. [music] And in the
+best of times, this would all represent
+
+650
+00:11:32,230 --> 00:11:32,240
+best of times, this would all represent
+ 
+
+651
+00:11:32,240 --> 00:11:34,710
+best of times, this would all represent
+a very serious threat. But we are also
+
+652
+00:11:34,710 --> 00:11:34,720
+a very serious threat. But we are also
+ 
+
+653
+00:11:34,720 --> 00:11:37,350
+a very serious threat. But we are also
+in a crime is legal era, making it hard
+
+654
+00:11:37,350 --> 00:11:37,360
+in a crime is legal era, making it hard
+ 
+
+655
+00:11:37,360 --> 00:11:39,110
+in a crime is legal era, making it hard
+to believe we're going to put up a fight
+
+656
+00:11:39,110 --> 00:11:39,120
+to believe we're going to put up a fight
+ 
+
+657
+00:11:39,120 --> 00:11:41,430
+to believe we're going to put up a fight
+against deep fake scams, especially when
+
+658
+00:11:41,430 --> 00:11:41,440
+against deep fake scams, especially when
+ 
+
+659
+00:11:41,440 --> 00:11:43,750
+against deep fake scams, especially when
+our government actually kind of loves
+
+660
+00:11:43,750 --> 00:11:43,760
+our government actually kind of loves
+ 
+
+661
+00:11:43,760 --> 00:11:47,509
+our government actually kind of loves
+deep fakes. Like a lot, a a lot a lot.
+
+662
+00:11:47,509 --> 00:11:47,519
+deep fakes. Like a lot, a a lot a lot.
+ 
+
+663
+00:11:47,519 --> 00:11:49,990
+deep fakes. Like a lot, a a lot a lot.
+Which brings us to our next application,
+
+664
+00:11:49,990 --> 00:11:50,000
+Which brings us to our next application,
+ 
+
+665
+00:11:50,000 --> 00:11:51,910
+Which brings us to our next application,
+propaganda, which is not new, but deep
+
+666
+00:11:51,910 --> 00:11:51,920
+propaganda, which is not new, but deep
+ 
+
+667
+00:11:51,920 --> 00:11:53,670
+propaganda, which is not new, but deep
+fakes are kind of the evolution of it.
+
+668
+00:11:53,670 --> 00:11:53,680
+fakes are kind of the evolution of it.
+ 
+
+669
+00:11:53,680 --> 00:11:55,910
+fakes are kind of the evolution of it.
+Now, most people assume propaganda is
+
+670
+00:11:55,910 --> 00:11:55,920
+Now, most people assume propaganda is
+ 
+
+671
+00:11:55,920 --> 00:11:57,590
+Now, most people assume propaganda is
+brainwashing. It's something that only
+
+672
+00:11:57,590 --> 00:11:57,600
+brainwashing. It's something that only
+ 
+
+673
+00:11:57,600 --> 00:11:59,269
+brainwashing. It's something that only
+dumb people fall for. It could never
+
+674
+00:11:59,269 --> 00:11:59,279
+dumb people fall for. It could never
+ 
+
+675
+00:11:59,279 --> 00:12:01,590
+dumb people fall for. It could never
+affect me, but the effects are much more
+
+676
+00:12:01,590 --> 00:12:01,600
+affect me, but the effects are much more
+ 
+
+677
+00:12:01,600 --> 00:12:03,670
+affect me, but the effects are much more
+complicated than you might realize. Take
+
+678
+00:12:03,670 --> 00:12:03,680
+complicated than you might realize. Take
+ 
+
+679
+00:12:03,680 --> 00:12:05,990
+complicated than you might realize. Take
+for instance these videos of Venezuelans
+
+680
+00:12:05,990 --> 00:12:06,000
+for instance these videos of Venezuelans
+ 
+
+681
+00:12:06,000 --> 00:12:08,069
+for instance these videos of Venezuelans
+crying tears of joy after their leader
+
+682
+00:12:08,069 --> 00:12:08,079
+crying tears of joy after their leader
+ 
+
+683
+00:12:08,079 --> 00:12:32,949
+crying tears of joy after their leader
+was captured.
+
+684
+00:12:32,949 --> 00:12:32,959
+
+ 
+
+685
+00:12:32,959 --> 00:12:34,790
+ 
+Now, these videos were used as evidence
+
+686
+00:12:34,790 --> 00:12:34,800
+Now, these videos were used as evidence
+ 
+
+687
+00:12:34,800 --> 00:12:37,030
+Now, these videos were used as evidence
+that America's raid on Maduro was
+
+688
+00:12:37,030 --> 00:12:37,040
+that America's raid on Maduro was
+ 
+
+689
+00:12:37,040 --> 00:12:38,949
+that America's raid on Maduro was
+actually a great thing even for the
+
+690
+00:12:38,949 --> 00:12:38,959
+actually a great thing even for the
+ 
+
+691
+00:12:38,959 --> 00:12:40,870
+actually a great thing even for the
+people of Venezuela. But those clips,
+
+692
+00:12:40,870 --> 00:12:40,880
+people of Venezuela. But those clips,
+ 
+
+693
+00:12:40,880 --> 00:12:42,230
+people of Venezuela. But those clips,
+turns out, are not real. They're of
+
+694
+00:12:42,230 --> 00:12:42,240
+turns out, are not real. They're of
+ 
+
+695
+00:12:42,240 --> 00:12:44,310
+turns out, are not real. They're of
+course AI generated propaganda. And we
+
+696
+00:12:44,310 --> 00:12:44,320
+course AI generated propaganda. And we
+ 
+
+697
+00:12:44,320 --> 00:12:46,629
+course AI generated propaganda. And we
+should ask, what was the goal and effect
+
+698
+00:12:46,629 --> 00:12:46,639
+should ask, what was the goal and effect
+ 
+
+699
+00:12:46,639 --> 00:12:48,710
+should ask, what was the goal and effect
+of those videos? You might think the
+
+700
+00:12:48,710 --> 00:12:48,720
+of those videos? You might think the
+ 
+
+701
+00:12:48,720 --> 00:12:50,790
+of those videos? You might think the
+goal is to convince us that Venezuelans
+
+702
+00:12:50,790 --> 00:12:50,800
+goal is to convince us that Venezuelans
+ 
+
+703
+00:12:50,800 --> 00:12:52,629
+goal is to convince us that Venezuelans
+are happy and that clearly worked
+
+704
+00:12:52,629 --> 00:12:52,639
+are happy and that clearly worked
+ 
+
+705
+00:12:52,639 --> 00:12:54,389
+are happy and that clearly worked
+because these videos went viral, but
+
+706
+00:12:54,389 --> 00:12:54,399
+because these videos went viral, but
+ 
+
+707
+00:12:54,399 --> 00:12:56,230
+because these videos went viral, but
+what is the effect on people who didn't
+
+708
+00:12:56,230 --> 00:12:56,240
+what is the effect on people who didn't
+ 
+
+709
+00:12:56,240 --> 00:12:57,750
+what is the effect on people who didn't
+fall for it? The people who saw it get
+
+710
+00:12:57,750 --> 00:12:57,760
+fall for it? The people who saw it get
+ 
+
+711
+00:12:57,760 --> 00:13:00,310
+fall for it? The people who saw it get
+debunked a day later. I would know. I
+
+712
+00:13:00,310 --> 00:13:00,320
+debunked a day later. I would know. I
+ 
+
+713
+00:13:00,320 --> 00:13:01,829
+debunked a day later. I would know. I
+was one of those people who happened to
+
+714
+00:13:01,829 --> 00:13:01,839
+was one of those people who happened to
+ 
+
+715
+00:13:01,839 --> 00:13:04,550
+was one of those people who happened to
+see a debunk video. And I brought it up
+
+716
+00:13:04,550 --> 00:13:04,560
+see a debunk video. And I brought it up
+ 
+
+717
+00:13:04,560 --> 00:13:05,990
+see a debunk video. And I brought it up
+with my buddy who we've been talking
+
+718
+00:13:05,990 --> 00:13:06,000
+with my buddy who we've been talking
+ 
+
+719
+00:13:06,000 --> 00:13:07,670
+with my buddy who we've been talking
+about this situation. I asked where he
+
+720
+00:13:07,670 --> 00:13:07,680
+about this situation. I asked where he
+ 
+
+721
+00:13:07,680 --> 00:13:09,750
+about this situation. I asked where he
+heard Venezuelans liked our overthrow.
+
+722
+00:13:09,750 --> 00:13:09,760
+heard Venezuelans liked our overthrow.
+ 
+
+723
+00:13:09,760 --> 00:13:11,670
+heard Venezuelans liked our overthrow.
+He responded he was just reading Reddit,
+
+724
+00:13:11,670 --> 00:13:11,680
+He responded he was just reading Reddit,
+ 
+
+725
+00:13:11,680 --> 00:13:14,470
+He responded he was just reading Reddit,
+no objective data. I said a few fake AI
+
+726
+00:13:14,470 --> 00:13:14,480
+no objective data. I said a few fake AI
+ 
+
+727
+00:13:14,480 --> 00:13:16,069
+no objective data. I said a few fake AI
+videos were floating. Hard to know
+
+728
+00:13:16,069 --> 00:13:16,079
+videos were floating. Hard to know
+ 
+
+729
+00:13:16,079 --> 00:13:18,230
+videos were floating. Hard to know
+what's real. He replied, "Yep, could be
+
+730
+00:13:18,230 --> 00:13:18,240
+what's real. He replied, "Yep, could be
+ 
+
+731
+00:13:18,240 --> 00:13:20,629
+what's real. He replied, "Yep, could be
+bots on Reddit as well." So, think about
+
+732
+00:13:20,629 --> 00:13:20,639
+bots on Reddit as well." So, think about
+ 
+
+733
+00:13:20,639 --> 00:13:22,550
+bots on Reddit as well." So, think about
+this. Me and my friend are trying to
+
+734
+00:13:22,550 --> 00:13:22,560
+this. Me and my friend are trying to
+ 
+
+735
+00:13:22,560 --> 00:13:24,389
+this. Me and my friend are trying to
+just learn what's true, but we realize
+
+736
+00:13:24,389 --> 00:13:24,399
+just learn what's true, but we realize
+ 
+
+737
+00:13:24,399 --> 00:13:26,870
+just learn what's true, but we realize
+there's fake AI videos. Could be bots
+
+738
+00:13:26,870 --> 00:13:26,880
+there's fake AI videos. Could be bots
+ 
+
+739
+00:13:26,880 --> 00:13:29,990
+there's fake AI videos. Could be bots
+astroturfing. What's propaganda's effect
+
+740
+00:13:29,990 --> 00:13:30,000
+astroturfing. What's propaganda's effect
+ 
+
+741
+00:13:30,000 --> 00:13:32,230
+astroturfing. What's propaganda's effect
+on us? I mean, honestly, it's just
+
+742
+00:13:32,230 --> 00:13:32,240
+on us? I mean, honestly, it's just
+ 
+
+743
+00:13:32,240 --> 00:13:33,590
+on us? I mean, honestly, it's just
+suspicion of everything.
+
+744
+00:13:33,590 --> 00:13:33,600
+suspicion of everything.
+ 
+
+745
+00:13:33,600 --> 00:13:35,750
+suspicion of everything.
+>> And this is the real danger here is that
+
+746
+00:13:35,750 --> 00:13:35,760
+>> And this is the real danger here is that
+ 
+
+747
+00:13:35,760 --> 00:13:37,670
+>> And this is the real danger here is that
+we cognitively check out because we give
+
+748
+00:13:37,670 --> 00:13:37,680
+we cognitively check out because we give
+ 
+
+749
+00:13:37,680 --> 00:13:40,150
+we cognitively check out because we give
+up. It's just too complicated. We don't
+
+750
+00:13:40,150 --> 00:13:40,160
+up. It's just too complicated. We don't
+ 
+
+751
+00:13:40,160 --> 00:13:41,350
+up. It's just too complicated. We don't
+know what to believe. We don't know what
+
+752
+00:13:41,350 --> 00:13:41,360
+know what to believe. We don't know what
+ 
+
+753
+00:13:41,360 --> 00:13:42,710
+know what to believe. We don't know what
+not to believe. So, we're like, "All
+
+754
+00:13:42,710 --> 00:13:42,720
+not to believe. So, we're like, "All
+ 
+
+755
+00:13:42,720 --> 00:13:45,670
+not to believe. So, we're like, "All
+right, it just I give up." Right? This
+
+756
+00:13:45,670 --> 00:13:45,680
+right, it just I give up." Right? This
+ 
+
+757
+00:13:45,680 --> 00:13:47,264
+right, it just I give up." Right? This
+is not a good outcome for a democracy.
+
+758
+00:13:47,264 --> 00:13:47,274
+is not a good outcome for a democracy.
+ 
+
+759
+00:13:47,274 --> 00:13:48,629
+is not a good outcome for a democracy.
+[music] So, here's what I can tell you
+
+760
+00:13:48,629 --> 00:13:48,639
+[music] So, here's what I can tell you
+ 
+
+761
+00:13:48,639 --> 00:13:50,790
+[music] So, here's what I can tell you
+about Venezuela. I must have seen a
+
+762
+00:13:50,790 --> 00:13:50,800
+about Venezuela. I must have seen a
+ 
+
+763
+00:13:50,800 --> 00:13:52,629
+about Venezuela. I must have seen a
+dozen videos of people celebrating and
+
+764
+00:13:52,629 --> 00:13:52,639
+dozen videos of people celebrating and
+ 
+
+765
+00:13:52,639 --> 00:13:54,069
+dozen videos of people celebrating and
+thanking Trump. Every single one of them
+
+766
+00:13:54,069 --> 00:13:54,079
+thanking Trump. Every single one of them
+ 
+
+767
+00:13:54,079 --> 00:13:55,750
+thanking Trump. Every single one of them
+was fake. The answer to these questions
+
+768
+00:13:55,750 --> 00:13:55,760
+was fake. The answer to these questions
+ 
+
+769
+00:13:55,760 --> 00:13:58,230
+was fake. The answer to these questions
+are always complicated and nuanced. Was
+
+770
+00:13:58,230 --> 00:13:58,240
+are always complicated and nuanced. Was
+ 
+
+771
+00:13:58,240 --> 00:13:59,590
+are always complicated and nuanced. Was
+there somebody on some street corner
+
+772
+00:13:59,590 --> 00:13:59,600
+there somebody on some street corner
+ 
+
+773
+00:13:59,600 --> 00:14:01,829
+there somebody on some street corner
+celebrating? 100% I believe that that is
+
+774
+00:14:01,829 --> 00:14:01,839
+celebrating? 100% I believe that that is
+ 
+
+775
+00:14:01,839 --> 00:14:04,069
+celebrating? 100% I believe that that is
+to be the case, right? But I I also
+
+776
+00:14:04,069 --> 00:14:04,079
+to be the case, right? But I I also
+ 
+
+777
+00:14:04,079 --> 00:14:05,350
+to be the case, right? But I I also
+think, you know, in this particular
+
+778
+00:14:05,350 --> 00:14:05,360
+think, you know, in this particular
+ 
+
+779
+00:14:05,360 --> 00:14:07,110
+think, you know, in this particular
+case, figuring out what is happening in
+
+780
+00:14:07,110 --> 00:14:07,120
+case, figuring out what is happening in
+ 
+
+781
+00:14:07,120 --> 00:14:08,870
+case, figuring out what is happening in
+the world is incredibly complicated.
+
+782
+00:14:08,870 --> 00:14:08,880
+the world is incredibly complicated.
+ 
+
+783
+00:14:08,880 --> 00:14:11,030
+the world is incredibly complicated.
+Doing that in moments of of military
+
+784
+00:14:11,030 --> 00:14:11,040
+Doing that in moments of of military
+ 
+
+785
+00:14:11,040 --> 00:14:12,550
+Doing that in moments of of military
+conflict is particularly [music]
+
+786
+00:14:12,550 --> 00:14:12,560
+conflict is particularly [music]
+ 
+
+787
+00:14:12,560 --> 00:14:14,550
+conflict is particularly [music]
+complicated and particularly when
+
+788
+00:14:14,550 --> 00:14:14,560
+complicated and particularly when
+ 
+
+789
+00:14:14,560 --> 00:14:16,949
+complicated and particularly when
+everybody wants an answer right now.
+
+790
+00:14:16,949 --> 00:14:16,959
+everybody wants an answer right now.
+ 
+
+791
+00:14:16,959 --> 00:14:19,430
+everybody wants an answer right now.
+>> Yeah, he's right. And because everyone
+
+792
+00:14:19,430 --> 00:14:19,440
+>> Yeah, he's right. And because everyone
+ 
+
+793
+00:14:19,440 --> 00:14:21,350
+>> Yeah, he's right. And because everyone
+wants that answer now, propaganda is
+
+794
+00:14:21,350 --> 00:14:21,360
+wants that answer now, propaganda is
+ 
+
+795
+00:14:21,360 --> 00:14:23,990
+wants that answer now, propaganda is
+happy to step in. But the goal and
+
+796
+00:14:23,990 --> 00:14:24,000
+happy to step in. But the goal and
+ 
+
+797
+00:14:24,000 --> 00:14:26,629
+happy to step in. But the goal and
+effect of propaganda isn't just one
+
+798
+00:14:26,629 --> 00:14:26,639
+effect of propaganda isn't just one
+ 
+
+799
+00:14:26,639 --> 00:14:29,269
+effect of propaganda isn't just one
+thing. For some people, obviously, they
+
+800
+00:14:29,269 --> 00:14:29,279
+thing. For some people, obviously, they
+ 
+
+801
+00:14:29,279 --> 00:14:30,790
+thing. For some people, obviously, they
+made up their mind immediately before
+
+802
+00:14:30,790 --> 00:14:30,800
+made up their mind immediately before
+ 
+
+803
+00:14:30,800 --> 00:14:33,269
+made up their mind immediately before
+the facts came in. But for me and others
+
+804
+00:14:33,269 --> 00:14:33,279
+the facts came in. But for me and others
+ 
+
+805
+00:14:33,279 --> 00:14:35,269
+the facts came in. But for me and others
+who may have seen that debunk video, the
+
+806
+00:14:35,269 --> 00:14:35,279
+who may have seen that debunk video, the
+ 
+
+807
+00:14:35,279 --> 00:14:37,269
+who may have seen that debunk video, the
+effect was more suspicion. And that's
+
+808
+00:14:37,269 --> 00:14:37,279
+effect was more suspicion. And that's
+ 
+
+809
+00:14:37,279 --> 00:14:39,430
+effect was more suspicion. And that's
+funny because later, if you look at the
+
+810
+00:14:39,430 --> 00:14:39,440
+funny because later, if you look at the
+ 
+
+811
+00:14:39,440 --> 00:14:41,750
+funny because later, if you look at the
+bowling way after the event, it turns
+
+812
+00:14:41,750 --> 00:14:41,760
+bowling way after the event, it turns
+ 
+
+813
+00:14:41,760 --> 00:14:43,670
+bowling way after the event, it turns
+out lots of Latin Americans and even
+
+814
+00:14:43,670 --> 00:14:43,680
+out lots of Latin Americans and even
+ 
+
+815
+00:14:43,680 --> 00:14:45,670
+out lots of Latin Americans and even
+Venezuelans were indeed happy about
+
+816
+00:14:45,670 --> 00:14:45,680
+Venezuelans were indeed happy about
+ 
+
+817
+00:14:45,680 --> 00:14:47,750
+Venezuelans were indeed happy about
+Maduro being removed. It's just that
+
+818
+00:14:47,750 --> 00:14:47,760
+Maduro being removed. It's just that
+ 
+
+819
+00:14:47,760 --> 00:14:49,910
+Maduro being removed. It's just that
+those videos were totally fake and not
+
+820
+00:14:49,910 --> 00:14:49,920
+those videos were totally fake and not
+ 
+
+821
+00:14:49,920 --> 00:14:52,550
+those videos were totally fake and not
+based on any kind of facts. So, I'm not
+
+822
+00:14:52,550 --> 00:14:52,560
+based on any kind of facts. So, I'm not
+ 
+
+823
+00:14:52,560 --> 00:14:54,870
+based on any kind of facts. So, I'm not
+saying deep fake propaganda is always
+
+824
+00:14:54,870 --> 00:14:54,880
+saying deep fake propaganda is always
+ 
+
+825
+00:14:54,880 --> 00:14:57,030
+saying deep fake propaganda is always
+wrong, and the opposite is always true.
+
+826
+00:14:57,030 --> 00:14:57,040
+wrong, and the opposite is always true.
+ 
+
+827
+00:14:57,040 --> 00:14:59,110
+wrong, and the opposite is always true.
+But propaganda is always fake, and it
+
+828
+00:14:59,110 --> 00:14:59,120
+But propaganda is always fake, and it
+ 
+
+829
+00:14:59,120 --> 00:15:01,189
+But propaganda is always fake, and it
+makes real facts harder to find. In
+
+830
+00:15:01,189 --> 00:15:01,199
+makes real facts harder to find. In
+ 
+
+831
+00:15:01,199 --> 00:15:03,110
+makes real facts harder to find. In
+other words, it doesn't stop people from
+
+832
+00:15:03,110 --> 00:15:03,120
+other words, it doesn't stop people from
+ 
+
+833
+00:15:03,120 --> 00:15:05,269
+other words, it doesn't stop people from
+working to get informed. It just makes
+
+834
+00:15:05,269 --> 00:15:05,279
+working to get informed. It just makes
+ 
+
+835
+00:15:05,279 --> 00:15:07,430
+working to get informed. It just makes
+people feel like getting informed is too
+
+836
+00:15:07,430 --> 00:15:07,440
+people feel like getting informed is too
+ 
+
+837
+00:15:07,440 --> 00:15:08,949
+people feel like getting informed is too
+much work. This is honestly well
+
+838
+00:15:08,949 --> 00:15:08,959
+much work. This is honestly well
+ 
+
+839
+00:15:08,959 --> 00:15:10,629
+much work. This is honestly well
+understood in places like Russia who are
+
+840
+00:15:10,629 --> 00:15:10,639
+understood in places like Russia who are
+ 
+
+841
+00:15:10,639 --> 00:15:12,550
+understood in places like Russia who are
+more familiar with propaganda. But
+
+842
+00:15:12,550 --> 00:15:12,560
+more familiar with propaganda. But
+ 
+
+843
+00:15:12,560 --> 00:15:14,710
+more familiar with propaganda. But
+Westerners are far more naive. They
+
+844
+00:15:14,710 --> 00:15:14,720
+Westerners are far more naive. They
+ 
+
+845
+00:15:14,720 --> 00:15:16,389
+Westerners are far more naive. They
+think they could never fall for such
+
+846
+00:15:16,389 --> 00:15:16,399
+think they could never fall for such
+ 
+
+847
+00:15:16,399 --> 00:15:19,189
+think they could never fall for such
+cheap tricks. I am Russian. I grew up in
+
+848
+00:15:19,189 --> 00:15:19,199
+cheap tricks. I am Russian. I grew up in
+ 
+
+849
+00:15:19,199 --> 00:15:21,269
+cheap tricks. I am Russian. I grew up in
+Russia. And when people in the West talk
+
+850
+00:15:21,269 --> 00:15:21,279
+Russia. And when people in the West talk
+ 
+
+851
+00:15:21,279 --> 00:15:23,430
+Russia. And when people in the West talk
+about propaganda, I usually understand
+
+852
+00:15:23,430 --> 00:15:23,440
+about propaganda, I usually understand
+ 
+
+853
+00:15:23,440 --> 00:15:25,750
+about propaganda, I usually understand
+the theory they're describing, but
+
+854
+00:15:25,750 --> 00:15:25,760
+the theory they're describing, but
+ 
+
+855
+00:15:25,760 --> 00:15:28,389
+the theory they're describing, but
+emotionally it feels foreign because
+
+856
+00:15:28,389 --> 00:15:28,399
+emotionally it feels foreign because
+ 
+
+857
+00:15:28,399 --> 00:15:30,870
+emotionally it feels foreign because
+what they imagine is very clean, very
+
+858
+00:15:30,870 --> 00:15:30,880
+what they imagine is very clean, very
+ 
+
+859
+00:15:30,880 --> 00:15:33,430
+what they imagine is very clean, very
+cinematic. Real propaganda is messer,
+
+860
+00:15:33,430 --> 00:15:33,440
+cinematic. Real propaganda is messer,
+ 
+
+861
+00:15:33,440 --> 00:15:35,990
+cinematic. Real propaganda is messer,
+more boring, more human. For a long
+
+862
+00:15:35,990 --> 00:15:36,000
+more boring, more human. For a long
+ 
+
+863
+00:15:36,000 --> 00:15:37,750
+more boring, more human. For a long
+time, I thought propaganda was something
+
+864
+00:15:37,750 --> 00:15:37,760
+time, I thought propaganda was something
+ 
+
+865
+00:15:37,760 --> 00:15:39,910
+time, I thought propaganda was something
+that only worked on people who weren't
+
+866
+00:15:39,910 --> 00:15:39,920
+that only worked on people who weren't
+ 
+
+867
+00:15:39,920 --> 00:15:42,470
+that only worked on people who weren't
+worry smart. And that belief itself is
+
+868
+00:15:42,470 --> 00:15:42,480
+worry smart. And that belief itself is
+ 
+
+869
+00:15:42,480 --> 00:15:44,710
+worry smart. And that belief itself is
+exactly what propaganda relies on.
+
+870
+00:15:44,710 --> 00:15:44,720
+exactly what propaganda relies on.
+ 
+
+871
+00:15:44,720 --> 00:15:46,870
+exactly what propaganda relies on.
+Because propaganda doesn't need to make
+
+872
+00:15:46,870 --> 00:15:46,880
+Because propaganda doesn't need to make
+ 
+
+873
+00:15:46,880 --> 00:15:48,790
+Because propaganda doesn't need to make
+you stupid. It just needs to make you
+
+874
+00:15:48,790 --> 00:15:48,800
+you stupid. It just needs to make you
+ 
+
+875
+00:15:48,800 --> 00:15:50,870
+you stupid. It just needs to make you
+tired. When you live inside it,
+
+876
+00:15:50,870 --> 00:15:50,880
+tired. When you live inside it,
+ 
+
+877
+00:15:50,880 --> 00:15:53,350
+tired. When you live inside it,
+propaganda doesn't arrive as an event.
+
+878
+00:15:53,350 --> 00:15:53,360
+propaganda doesn't arrive as an event.
+ 
+
+879
+00:15:53,360 --> 00:15:55,269
+propaganda doesn't arrive as an event.
+There is no moment where you say, "Ah,
+
+880
+00:15:55,269 --> 00:15:55,279
+There is no moment where you say, "Ah,
+ 
+
+881
+00:15:55,279 --> 00:15:57,910
+There is no moment where you say, "Ah,
+yes, now the propaganda has begun." The
+
+882
+00:15:57,910 --> 00:15:57,920
+yes, now the propaganda has begun." The
+ 
+
+883
+00:15:57,920 --> 00:15:59,829
+yes, now the propaganda has begun." The
+real version is quieter, more
+
+884
+00:15:59,829 --> 00:15:59,839
+real version is quieter, more
+ 
+
+885
+00:15:59,839 --> 00:16:02,550
+real version is quieter, more
+psychological, more human. Propaganda
+
+886
+00:16:02,550 --> 00:16:02,560
+psychological, more human. Propaganda
+ 
+
+887
+00:16:02,560 --> 00:16:05,030
+psychological, more human. Propaganda
+doesn't shout at you until you believe.
+
+888
+00:16:05,030 --> 00:16:05,040
+doesn't shout at you until you believe.
+ 
+
+889
+00:16:05,040 --> 00:16:07,749
+doesn't shout at you until you believe.
+It talks until you're too tired to care.
+
+890
+00:16:07,749 --> 00:16:07,759
+It talks until you're too tired to care.
+ 
+
+891
+00:16:07,759 --> 00:16:10,310
+It talks until you're too tired to care.
+And that's why it works. Yeah, he's
+
+892
+00:16:10,310 --> 00:16:10,320
+And that's why it works. Yeah, he's
+ 
+
+893
+00:16:10,320 --> 00:16:12,310
+And that's why it works. Yeah, he's
+right. And now imagine what happens when
+
+894
+00:16:12,310 --> 00:16:12,320
+right. And now imagine what happens when
+ 
+
+895
+00:16:12,320 --> 00:16:14,710
+right. And now imagine what happens when
+slot deep fakes allow propaganda to be
+
+896
+00:16:14,710 --> 00:16:14,720
+slot deep fakes allow propaganda to be
+ 
+
+897
+00:16:14,720 --> 00:16:16,949
+slot deep fakes allow propaganda to be
+churned out at scale. To be clear, this
+
+898
+00:16:16,949 --> 00:16:16,959
+churned out at scale. To be clear, this
+ 
+
+899
+00:16:16,959 --> 00:16:17,990
+churned out at scale. To be clear, this
+isn't something that's going to happen
+
+900
+00:16:17,990 --> 00:16:18,000
+isn't something that's going to happen
+ 
+
+901
+00:16:18,000 --> 00:16:20,230
+isn't something that's going to happen
+in the future. It's already happening.
+
+902
+00:16:20,230 --> 00:16:20,240
+in the future. It's already happening.
+ 
+
+903
+00:16:20,240 --> 00:16:22,069
+in the future. It's already happening.
+Deep fakes were deployed in the Russian
+
+904
+00:16:22,069 --> 00:16:22,079
+Deep fakes were deployed in the Russian
+ 
+
+905
+00:16:22,079 --> 00:16:25,030
+Deep fakes were deployed in the Russian
+Ukraine conflict, Israel, Gaza, fake war
+
+906
+00:16:25,030 --> 00:16:25,040
+Ukraine conflict, Israel, Gaza, fake war
+ 
+
+907
+00:16:25,040 --> 00:16:26,790
+Ukraine conflict, Israel, Gaza, fake war
+videos, fake speeches, deep fakes are
+
+908
+00:16:26,790 --> 00:16:26,800
+videos, fake speeches, deep fakes are
+ 
+
+909
+00:16:26,800 --> 00:16:28,389
+videos, fake speeches, deep fakes are
+everywhere. People even disagree about
+
+910
+00:16:28,389 --> 00:16:28,399
+everywhere. People even disagree about
+ 
+
+911
+00:16:28,399 --> 00:16:30,361
+everywhere. People even disagree about
+which ones are the deep fakes, and
+
+912
+00:16:30,361 --> 00:16:30,371
+which ones are the deep fakes, and
+ 
+
+913
+00:16:30,371 --> 00:16:31,749
+which ones are the deep fakes, and
+[music] it's only getting harder to
+
+914
+00:16:31,749 --> 00:16:31,759
+[music] it's only getting harder to
+ 
+
+915
+00:16:31,759 --> 00:16:34,470
+[music] it's only getting harder to
+spot. This photo of Alex Prey on the
+
+916
+00:16:34,470 --> 00:16:34,480
+spot. This photo of Alex Prey on the
+ 
+
+917
+00:16:34,480 --> 00:16:36,389
+spot. This photo of Alex Prey on the
+ground in Minneapolis, where the details
+
+918
+00:16:36,389 --> 00:16:36,399
+ground in Minneapolis, where the details
+ 
+
+919
+00:16:36,399 --> 00:16:39,030
+ground in Minneapolis, where the details
+are crisp and clear, it's fake. The next
+
+920
+00:16:39,030 --> 00:16:39,040
+are crisp and clear, it's fake. The next
+ 
+
+921
+00:16:39,040 --> 00:16:41,269
+are crisp and clear, it's fake. The next
+one also fake. The real version is
+
+922
+00:16:41,269 --> 00:16:41,279
+one also fake. The real version is
+ 
+
+923
+00:16:41,279 --> 00:16:43,350
+one also fake. The real version is
+blurry. But which one did a congressman
+
+924
+00:16:43,350 --> 00:16:43,360
+blurry. But which one did a congressman
+ 
+
+925
+00:16:43,360 --> 00:16:45,430
+blurry. But which one did a congressman
+use? Well, of course, the fake photo.
+
+926
+00:16:45,430 --> 00:16:45,440
+use? Well, of course, the fake photo.
+ 
+
+927
+00:16:45,440 --> 00:16:48,150
+use? Well, of course, the fake photo.
+When MSNBC also showed an image of Alex
+
+928
+00:16:48,150 --> 00:16:48,160
+When MSNBC also showed an image of Alex
+ 
+
+929
+00:16:48,160 --> 00:16:50,550
+When MSNBC also showed an image of Alex
+Freddy to audiences, it was an AI deep
+
+930
+00:16:50,550 --> 00:16:50,560
+Freddy to audiences, it was an AI deep
+ 
+
+931
+00:16:50,560 --> 00:16:53,030
+Freddy to audiences, it was an AI deep
+fake photo which made him look more tan,
+
+932
+00:16:53,030 --> 00:16:53,040
+fake photo which made him look more tan,
+ 
+
+933
+00:16:53,040 --> 00:16:55,350
+fake photo which made him look more tan,
+more conventionally attractive. Just
+
+934
+00:16:55,350 --> 00:16:55,360
+more conventionally attractive. Just
+ 
+
+935
+00:16:55,360 --> 00:16:56,949
+more conventionally attractive. Just
+recently, the White House deep faked an
+
+936
+00:16:56,949 --> 00:16:56,959
+recently, the White House deep faked an
+ 
+
+937
+00:16:56,959 --> 00:16:58,949
+recently, the White House deep faked an
+arrest photo to make a lady seem like
+
+938
+00:16:58,949 --> 00:16:58,959
+arrest photo to make a lady seem like
+ 
+
+939
+00:16:58,959 --> 00:17:01,189
+arrest photo to make a lady seem like
+she was crying when she was not. When
+
+940
+00:17:01,189 --> 00:17:01,199
+she was crying when she was not. When
+ 
+
+941
+00:17:01,199 --> 00:17:03,189
+she was crying when she was not. When
+people noticed it, you might expect an
+
+942
+00:17:03,189 --> 00:17:03,199
+people noticed it, you might expect an
+ 
+
+943
+00:17:03,199 --> 00:17:05,270
+people noticed it, you might expect an
+apology. But the White House responded
+
+944
+00:17:05,270 --> 00:17:05,280
+apology. But the White House responded
+ 
+
+945
+00:17:05,280 --> 00:17:07,669
+apology. But the White House responded
+instead, "The memes will continue." And
+
+946
+00:17:07,669 --> 00:17:07,679
+instead, "The memes will continue." And
+ 
+
+947
+00:17:07,679 --> 00:17:08,949
+instead, "The memes will continue." And
+I've noticed that's kind of the modern
+
+948
+00:17:08,949 --> 00:17:08,959
+I've noticed that's kind of the modern
+ 
+
+949
+00:17:08,959 --> 00:17:10,710
+I've noticed that's kind of the modern
+excuse for using propaganda. You'll
+
+950
+00:17:10,710 --> 00:17:10,720
+excuse for using propaganda. You'll
+ 
+
+951
+00:17:10,720 --> 00:17:12,150
+excuse for using propaganda. You'll
+notice whenever someone's political
+
+952
+00:17:12,150 --> 00:17:12,160
+notice whenever someone's political
+ 
+
+953
+00:17:12,160 --> 00:17:14,470
+notice whenever someone's political
+allies use deep fakes, they'll excuse it
+
+954
+00:17:14,470 --> 00:17:14,480
+allies use deep fakes, they'll excuse it
+ 
+
+955
+00:17:14,480 --> 00:17:16,870
+allies use deep fakes, they'll excuse it
+as a meme or just a troll, right? But
+
+956
+00:17:16,870 --> 00:17:16,880
+as a meme or just a troll, right? But
+ 
+
+957
+00:17:16,880 --> 00:17:18,949
+as a meme or just a troll, right? But
+when someone's enemies use deep fakes,
+
+958
+00:17:18,949 --> 00:17:18,959
+when someone's enemies use deep fakes,
+ 
+
+959
+00:17:18,959 --> 00:17:21,189
+when someone's enemies use deep fakes,
+it's misinformation. It's inexcusable,
+
+960
+00:17:21,189 --> 00:17:21,199
+it's misinformation. It's inexcusable,
+ 
+
+961
+00:17:21,199 --> 00:17:22,789
+it's misinformation. It's inexcusable,
+right? The video of their opponents
+
+962
+00:17:22,789 --> 00:17:22,799
+right? The video of their opponents
+ 
+
+963
+00:17:22,799 --> 00:17:24,150
+right? The video of their opponents
+getting arrested. Oh, that's that's
+
+964
+00:17:24,150 --> 00:17:24,160
+getting arrested. Oh, that's that's
+ 
+
+965
+00:17:24,160 --> 00:17:25,990
+getting arrested. Oh, that's that's
+funny. That's joke. But the video of
+
+966
+00:17:25,990 --> 00:17:26,000
+funny. That's joke. But the video of
+ 
+
+967
+00:17:26,000 --> 00:17:27,429
+funny. That's joke. But the video of
+their friends getting arrested, that's a
+
+968
+00:17:27,429 --> 00:17:27,439
+their friends getting arrested, that's a
+ 
+
+969
+00:17:27,439 --> 00:17:29,190
+their friends getting arrested, that's a
+call to violence. That's dangerous. Now,
+
+970
+00:17:29,190 --> 00:17:29,200
+call to violence. That's dangerous. Now,
+ 
+
+971
+00:17:29,200 --> 00:17:30,310
+call to violence. That's dangerous. Now,
+personally, I think all of this should
+
+972
+00:17:30,310 --> 00:17:30,320
+personally, I think all of this should
+ 
+
+973
+00:17:30,320 --> 00:17:32,230
+personally, I think all of this should
+be called what it is. It's political
+
+974
+00:17:32,230 --> 00:17:32,240
+be called what it is. It's political
+ 
+
+975
+00:17:32,240 --> 00:17:34,310
+be called what it is. It's political
+propaganda. But don't expect politicians
+
+976
+00:17:34,310 --> 00:17:34,320
+propaganda. But don't expect politicians
+ 
+
+977
+00:17:34,320 --> 00:17:36,470
+propaganda. But don't expect politicians
+to stop using it because this is their
+
+978
+00:17:36,470 --> 00:17:36,480
+to stop using it because this is their
+ 
+
+979
+00:17:36,480 --> 00:17:38,470
+to stop using it because this is their
+dream come true. At the press of a
+
+980
+00:17:38,470 --> 00:17:38,480
+dream come true. At the press of a
+ 
+
+981
+00:17:38,480 --> 00:17:40,070
+dream come true. At the press of a
+button, they can make anything, any
+
+982
+00:17:40,070 --> 00:17:40,080
+button, they can make anything, any
+ 
+
+983
+00:17:40,080 --> 00:17:42,310
+button, they can make anything, any
+narrative seem real. And if people catch
+
+984
+00:17:42,310 --> 00:17:42,320
+narrative seem real. And if people catch
+ 
+
+985
+00:17:42,320 --> 00:17:43,830
+narrative seem real. And if people catch
+them, they can just say, "Oh, it was a
+
+986
+00:17:43,830 --> 00:17:43,840
+them, they can just say, "Oh, it was a
+ 
+
+987
+00:17:43,840 --> 00:17:45,830
+them, they can just say, "Oh, it was a
+joke." Of course, even if they can't say
+
+988
+00:17:45,830 --> 00:17:45,840
+joke." Of course, even if they can't say
+ 
+
+989
+00:17:45,840 --> 00:17:47,990
+joke." Of course, even if they can't say
+it's a joke, like this AI generated ad
+
+990
+00:17:47,990 --> 00:17:48,000
+it's a joke, like this AI generated ad
+ 
+
+991
+00:17:48,000 --> 00:17:50,470
+it's a joke, like this AI generated ad
+of a congressman. I just voted to keep
+
+992
+00:17:50,470 --> 00:17:50,480
+of a congressman. I just voted to keep
+ 
+
+993
+00:17:50,480 --> 00:17:52,789
+of a congressman. I just voted to keep
+the government shut down. They say it'll
+
+994
+00:17:52,789 --> 00:17:52,799
+the government shut down. They say it'll
+ 
+
+995
+00:17:52,799 --> 00:17:55,350
+the government shut down. They say it'll
+hurt farmers, but I wouldn't know. I've
+
+996
+00:17:55,350 --> 00:17:55,360
+hurt farmers, but I wouldn't know. I've
+ 
+
+997
+00:17:55,360 --> 00:17:57,510
+hurt farmers, but I wouldn't know. I've
+only seen a farm on Instagram. Well,
+
+998
+00:17:57,510 --> 00:17:57,520
+only seen a farm on Instagram. Well,
+ 
+
+999
+00:17:57,520 --> 00:17:59,430
+only seen a farm on Instagram. Well,
+technically they told you it was AI
+
+1000
+00:17:59,430 --> 00:17:59,440
+technically they told you it was AI
+ 
+
+1001
+00:17:59,440 --> 00:18:01,510
+technically they told you it was AI
+generated in the bottom left of the
+
+1002
+00:18:01,510 --> 00:18:01,520
+generated in the bottom left of the
+ 
+
+1003
+00:18:01,520 --> 00:18:03,350
+generated in the bottom left of the
+clip. Now, of course, most people aren't
+
+1004
+00:18:03,350 --> 00:18:03,360
+clip. Now, of course, most people aren't
+ 
+
+1005
+00:18:03,360 --> 00:18:04,710
+clip. Now, of course, most people aren't
+going to notice that, but what's most
+
+1006
+00:18:04,710 --> 00:18:04,720
+going to notice that, but what's most
+ 
+
+1007
+00:18:04,720 --> 00:18:07,350
+going to notice that, but what's most
+worrying to me is that most people don't
+
+1008
+00:18:07,350 --> 00:18:07,360
+worrying to me is that most people don't
+ 
+
+1009
+00:18:07,360 --> 00:18:10,390
+worrying to me is that most people don't
+seem to care about the use of fully AI
+
+1010
+00:18:10,390 --> 00:18:10,400
+seem to care about the use of fully AI
+ 
+
+1011
+00:18:10,400 --> 00:18:13,029
+seem to care about the use of fully AI
+generated propaganda if it suits their
+
+1012
+00:18:13,029 --> 00:18:13,039
+generated propaganda if it suits their
+ 
+
+1013
+00:18:13,039 --> 00:18:14,710
+generated propaganda if it suits their
+bias. In fact, when you tell someone
+
+1014
+00:18:14,710 --> 00:18:14,720
+bias. In fact, when you tell someone
+ 
+
+1015
+00:18:14,720 --> 00:18:16,710
+bias. In fact, when you tell someone
+that a video or image is fake, they
+
+1016
+00:18:16,710 --> 00:18:16,720
+that a video or image is fake, they
+ 
+
+1017
+00:18:16,720 --> 00:18:18,630
+that a video or image is fake, they
+sometimes will resist it because they
+
+1018
+00:18:18,630 --> 00:18:18,640
+sometimes will resist it because they
+ 
+
+1019
+00:18:18,640 --> 00:18:20,150
+sometimes will resist it because they
+actually kind [music] of want it to be
+
+1020
+00:18:20,150 --> 00:18:20,160
+actually kind [music] of want it to be
+ 
+
+1021
+00:18:20,160 --> 00:18:22,310
+actually kind [music] of want it to be
+true. Take for instance Joe Rogan.
+
+1022
+00:18:22,310 --> 00:18:22,320
+true. Take for instance Joe Rogan.
+ 
+
+1023
+00:18:22,320 --> 00:18:23,190
+true. Take for instance Joe Rogan.
+>> Have you seen this video?
+
+1024
+00:18:23,190 --> 00:18:23,200
+>> Have you seen this video?
+ 
+
+1025
+00:18:23,200 --> 00:18:24,789
+>> Have you seen this video?
+>> I haven't seen. Please play it. I
+
+1026
+00:18:24,789 --> 00:18:24,799
+>> I haven't seen. Please play it. I
+ 
+
+1027
+00:18:24,799 --> 00:18:25,669
+>> I haven't seen. Please play it. I
+haven't seen it.
+
+1028
+00:18:25,669 --> 00:18:25,679
+haven't seen it.
+ 
+
+1029
+00:18:25,679 --> 00:18:26,950
+haven't seen it.
+>> Please, Jamie. Find that video.
+
+1030
+00:18:26,950 --> 00:18:26,960
+>> Please, Jamie. Find that video.
+ 
+
+1031
+00:18:26,960 --> 00:18:27,909
+>> Please, Jamie. Find that video.
+>> Tim Walt is.
+
+1032
+00:18:27,909 --> 00:18:27,919
+>> Tim Walt is.
+ 
+
+1033
+00:18:27,919 --> 00:18:30,470
+>> Tim Walt is.
+>> But this is weird. That was a big
+
+1034
+00:18:30,470 --> 00:18:30,480
+>> But this is weird. That was a big
+ 
+
+1035
+00:18:30,480 --> 00:18:31,029
+>> But this is weird. That was a big
+mistake.
+
+1036
+00:18:31,029 --> 00:18:31,039
+mistake.
+ 
+
+1037
+00:18:31,039 --> 00:18:32,390
+mistake.
+>> That's probably a real person. It might
+
+1038
+00:18:32,390 --> 00:18:32,400
+>> That's probably a real person. It might
+ 
+
+1039
+00:18:32,400 --> 00:18:34,230
+>> That's probably a real person. It might
+not be Tim Waltz. The Trump is [music]
+
+1040
+00:18:34,230 --> 00:18:34,240
+not be Tim Waltz. The Trump is [music]
+ 
+
+1041
+00:18:34,240 --> 00:18:35,190
+not be Tim Waltz. The Trump is [music]
+AI generated.
+
+1042
+00:18:35,190 --> 00:18:35,200
+AI generated.
+ 
+
+1043
+00:18:35,200 --> 00:18:36,230
+AI generated.
+>> No, he slaps his ass.
+
+1044
+00:18:36,230 --> 00:18:36,240
+>> No, he slaps his ass.
+ 
+
+1045
+00:18:36,240 --> 00:18:37,029
+>> No, he slaps his ass.
+>> I mean, that is hilarious.
+
+1046
+00:18:37,029 --> 00:18:37,039
+>> I mean, that is hilarious.
+ 
+
+1047
+00:18:37,039 --> 00:18:38,390
+>> I mean, that is hilarious.
+>> Oh, definitely him.
+
+1048
+00:18:38,390 --> 00:18:38,400
+>> Oh, definitely him.
+ 
+
+1049
+00:18:38,400 --> 00:18:40,310
+>> Oh, definitely him.
+>> This is all 100% real. Jamie, you're
+
+1050
+00:18:40,310 --> 00:18:40,320
+>> This is all 100% real. Jamie, you're
+ 
+
+1051
+00:18:40,320 --> 00:18:41,430
+>> This is all 100% real. Jamie, you're
+you're a plant by the
+
+1052
+00:18:41,430 --> 00:18:41,440
+you're a plant by the
+ 
+
+1053
+00:18:41,440 --> 00:18:43,430
+you're a plant by the
+>> Jamie's compromised. And I'm worried
+
+1054
+00:18:43,430 --> 00:18:43,440
+>> Jamie's compromised. And I'm worried
+ 
+
+1055
+00:18:43,440 --> 00:18:44,470
+>> Jamie's compromised. And I'm worried
+about Jamie. And I'm worried about
+
+1056
+00:18:44,470 --> 00:18:44,480
+about Jamie. And I'm worried about
+ 
+
+1057
+00:18:44,480 --> 00:18:46,789
+about Jamie. And I'm worried about
+Grock. Does it say that it's AI?
+
+1058
+00:18:46,789 --> 00:18:46,799
+Grock. Does it say that it's AI?
+ 
+
+1059
+00:18:46,799 --> 00:18:47,669
+Grock. Does it say that it's AI?
+>> I mean, yes.
+
+1060
+00:18:47,669 --> 00:18:47,679
+>> I mean, yes.
+ 
+
+1061
+00:18:47,679 --> 00:18:48,710
+>> I mean, yes.
+>> You say it's AI.
+
+1062
+00:18:48,710 --> 00:18:48,720
+>> You say it's AI.
+ 
+
+1063
+00:18:48,720 --> 00:18:49,990
+>> You say it's AI.
+>> No, the video. Everybody says it.
+
+1064
+00:18:49,990 --> 00:18:50,000
+>> No, the video. Everybody says it.
+ 
+
+1065
+00:18:50,000 --> 00:18:51,842
+>> No, the video. Everybody says it.
+>> The video I played on top says it's AI
+
+1066
+00:18:51,842 --> 00:18:51,852
+>> The video I played on top says it's AI
+ 
+
+1067
+00:18:51,852 --> 00:18:53,029
+>> The video I played on top says it's AI
+[music] generated.
+
+1068
+00:18:53,029 --> 00:18:53,039
+[music] generated.
+ 
+
+1069
+00:18:53,039 --> 00:18:55,350
+[music] generated.
+>> Riley Moore fell for an AI generated
+
+1070
+00:18:55,350 --> 00:18:55,360
+>> Riley Moore fell for an AI generated
+ 
+
+1071
+00:18:55,360 --> 00:18:57,909
+>> Riley Moore fell for an AI generated
+video of Minnesota. I fell for it, too.
+
+1072
+00:18:57,909 --> 00:18:57,919
+video of Minnesota. I fell for it, too.
+ 
+
+1073
+00:18:57,919 --> 00:19:01,510
+video of Minnesota. I fell for it, too.
+Now, I love this clip because it shows a
+
+1074
+00:19:01,510 --> 00:19:01,520
+Now, I love this clip because it shows a
+ 
+
+1075
+00:19:01,520 --> 00:19:04,549
+Now, I love this clip because it shows a
+bias so clearly that we all share. Rogan
+
+1076
+00:19:04,549 --> 00:19:04,559
+bias so clearly that we all share. Rogan
+ 
+
+1077
+00:19:04,559 --> 00:19:06,230
+bias so clearly that we all share. Rogan
+sees something that's AI generated. He
+
+1078
+00:19:06,230 --> 00:19:06,240
+sees something that's AI generated. He
+ 
+
+1079
+00:19:06,240 --> 00:19:07,909
+sees something that's AI generated. He
+believes it because it already fits
+
+1080
+00:19:07,909 --> 00:19:07,919
+believes it because it already fits
+ 
+
+1081
+00:19:07,919 --> 00:19:09,990
+believes it because it already fits
+something he already kind of believes to
+
+1082
+00:19:09,990 --> 00:19:10,000
+something he already kind of believes to
+ 
+
+1083
+00:19:10,000 --> 00:19:11,669
+something he already kind of believes to
+be true. But when Jaime tells him he's
+
+1084
+00:19:11,669 --> 00:19:11,679
+be true. But when Jaime tells him he's
+ 
+
+1085
+00:19:11,679 --> 00:19:13,830
+be true. But when Jaime tells him he's
+falling for AI generated propaganda, he
+
+1086
+00:19:13,830 --> 00:19:13,840
+falling for AI generated propaganda, he
+ 
+
+1087
+00:19:13,840 --> 00:19:16,230
+falling for AI generated propaganda, he
+resists it until it's so obvious that he
+
+1088
+00:19:16,230 --> 00:19:16,240
+resists it until it's so obvious that he
+ 
+
+1089
+00:19:16,240 --> 00:19:18,470
+resists it until it's so obvious that he
+admits kind of why he fell for it in the
+
+1090
+00:19:18,470 --> 00:19:18,480
+admits kind of why he fell for it in the
+ 
+
+1091
+00:19:18,480 --> 00:19:19,029
+admits kind of why he fell for it in the
+first place.
+
+1092
+00:19:19,029 --> 00:19:19,039
+first place.
+ 
+
+1093
+00:19:19,039 --> 00:19:20,789
+first place.
+>> And you know why I fell for it? Yeah.
+
+1094
+00:19:20,789 --> 00:19:20,799
+>> And you know why I fell for it? Yeah.
+ 
+
+1095
+00:19:20,799 --> 00:19:22,549
+>> And you know why I fell for it? Yeah.
+>> Because I believe that he's capable of
+
+1096
+00:19:22,549 --> 00:19:22,559
+>> Because I believe that he's capable of
+ 
+
+1097
+00:19:22,559 --> 00:19:23,270
+>> Because I believe that he's capable of
+doing something.
+
+1098
+00:19:23,270 --> 00:19:23,280
+doing something.
+ 
+
+1099
+00:19:23,280 --> 00:19:24,150
+doing something.
+>> That's his essence.
+
+1100
+00:19:24,150 --> 00:19:24,160
+>> That's his essence.
+ 
+
+1101
+00:19:24,160 --> 00:19:25,830
+>> That's his essence.
+>> He's so weird.
+
+1102
+00:19:25,830 --> 00:19:25,840
+>> He's so weird.
+ 
+
+1103
+00:19:25,840 --> 00:19:27,430
+>> He's so weird.
+>> Yeah. The reason he fell for it is
+
+1104
+00:19:27,430 --> 00:19:27,440
+>> Yeah. The reason he fell for it is
+ 
+
+1105
+00:19:27,440 --> 00:19:29,430
+>> Yeah. The reason he fell for it is
+because the deep fake already fit Joe's
+
+1106
+00:19:29,430 --> 00:19:29,440
+because the deep fake already fit Joe's
+ 
+
+1107
+00:19:29,440 --> 00:19:31,430
+because the deep fake already fit Joe's
+view of the world. And so it bypassed
+
+1108
+00:19:31,430 --> 00:19:31,440
+view of the world. And so it bypassed
+ 
+
+1109
+00:19:31,440 --> 00:19:33,430
+view of the world. And so it bypassed
+the obvious red flags that would be
+
+1110
+00:19:33,430 --> 00:19:33,440
+the obvious red flags that would be
+ 
+
+1111
+00:19:33,440 --> 00:19:35,669
+the obvious red flags that would be
+clear to someone else. And it's the same
+
+1112
+00:19:35,669 --> 00:19:35,679
+clear to someone else. And it's the same
+ 
+
+1113
+00:19:35,679 --> 00:19:37,190
+clear to someone else. And it's the same
+reason that people on the left would
+
+1114
+00:19:37,190 --> 00:19:37,200
+reason that people on the left would
+ 
+
+1115
+00:19:37,200 --> 00:19:39,110
+reason that people on the left would
+believe a story about Trump's leaked
+
+1116
+00:19:39,110 --> 00:19:39,120
+believe a story about Trump's leaked
+ 
+
+1117
+00:19:39,120 --> 00:19:40,310
+believe a story about Trump's leaked
+Epstein audio.
+
+1118
+00:19:40,310 --> 00:19:40,320
+Epstein audio.
+ 
+
+1119
+00:19:40,320 --> 00:19:43,510
+Epstein audio.
+>> Not releasing the Epstein files.
+
+1120
+00:19:43,510 --> 00:19:43,520
+>> Not releasing the Epstein files.
+ 
+
+1121
+00:19:43,520 --> 00:19:45,430
+>> Not releasing the Epstein files.
+Marjgery Taylor Green. I don't care what
+
+1122
+00:19:45,430 --> 00:19:45,440
+Marjgery Taylor Green. I don't care what
+ 
+
+1123
+00:19:45,440 --> 00:19:47,669
+Marjgery Taylor Green. I don't care what
+you do. Start a Just don't let him
+
+1124
+00:19:47,669 --> 00:19:47,679
+you do. Start a Just don't let him
+ 
+
+1125
+00:19:47,679 --> 00:19:49,830
+you do. Start a Just don't let him
+get out. If I go down, I will bring all
+
+1126
+00:19:49,830 --> 00:19:49,840
+get out. If I go down, I will bring all
+ 
+
+1127
+00:19:49,840 --> 00:19:50,950
+get out. If I go down, I will bring all
+of you down with me.
+
+1128
+00:19:50,950 --> 00:19:50,960
+of you down with me.
+ 
+
+1129
+00:19:50,960 --> 00:19:53,029
+of you down with me.
+>> Now, that's an AI clip that circulated.
+
+1130
+00:19:53,029 --> 00:19:53,039
+>> Now, that's an AI clip that circulated.
+ 
+
+1131
+00:19:53,039 --> 00:19:54,870
+>> Now, that's an AI clip that circulated.
+It's fake. It's also the reason people
+
+1132
+00:19:54,870 --> 00:19:54,880
+It's fake. It's also the reason people
+ 
+
+1133
+00:19:54,880 --> 00:19:56,950
+It's fake. It's also the reason people
+believed videos about food stamp
+
+1134
+00:19:56,950 --> 00:19:56,960
+believed videos about food stamp
+ 
+
+1135
+00:19:56,960 --> 00:19:58,230
+believed videos about food stamp
+entitled moms.
+
+1136
+00:19:58,230 --> 00:19:58,240
+entitled moms.
+ 
+
+1137
+00:19:58,240 --> 00:20:00,710
+entitled moms.
+>> Y'all ain't hear me. They cut my food
+
+1138
+00:20:00,710 --> 00:20:00,720
+>> Y'all ain't hear me. They cut my food
+ 
+
+1139
+00:20:00,720 --> 00:20:02,630
+>> Y'all ain't hear me. They cut my food
+stamps. I ain't paying for none of this.
+
+1140
+00:20:02,630 --> 00:20:02,640
+stamps. I ain't paying for none of this.
+ 
+
+1141
+00:20:02,640 --> 00:20:05,110
+stamps. I ain't paying for none of this.
+I got babies at home that got to eat.
+
+1142
+00:20:05,110 --> 00:20:05,120
+I got babies at home that got to eat.
+ 
+
+1143
+00:20:05,120 --> 00:20:06,230
+I got babies at home that got to eat.
+You think I'm just going to leave my
+
+1144
+00:20:06,230 --> 00:20:06,240
+You think I'm just going to leave my
+ 
+
+1145
+00:20:06,240 --> 00:20:08,950
+You think I'm just going to leave my
+cart here? Hell no. I ain't paying
+
+1146
+00:20:08,950 --> 00:20:08,960
+cart here? Hell no. I ain't paying
+ 
+
+1147
+00:20:08,960 --> 00:20:11,510
+cart here? Hell no. I ain't paying
+nothing. I'm walking out with it. Try
+
+1148
+00:20:11,510 --> 00:20:11,520
+nothing. I'm walking out with it. Try
+ 
+
+1149
+00:20:11,520 --> 00:20:12,870
+nothing. I'm walking out with it. Try
+and stop me.
+
+1150
+00:20:12,870 --> 00:20:12,880
+and stop me.
+ 
+
+1151
+00:20:12,880 --> 00:20:14,950
+and stop me.
+>> Now, once again, that's an AI deep fake.
+
+1152
+00:20:14,950 --> 00:20:14,960
+>> Now, once again, that's an AI deep fake.
+ 
+
+1153
+00:20:14,960 --> 00:20:17,190
+>> Now, once again, that's an AI deep fake.
+But each of those clips fit into a
+
+1154
+00:20:17,190 --> 00:20:17,200
+But each of those clips fit into a
+ 
+
+1155
+00:20:17,200 --> 00:20:20,390
+But each of those clips fit into a
+target audience's imagination of what is
+
+1156
+00:20:20,390 --> 00:20:20,400
+target audience's imagination of what is
+ 
+
+1157
+00:20:20,400 --> 00:20:21,750
+target audience's imagination of what is
+happening in the world. So, it is
+
+1158
+00:20:21,750 --> 00:20:21,760
+happening in the world. So, it is
+ 
+
+1159
+00:20:21,760 --> 00:20:24,150
+happening in the world. So, it is
+believed even after you might point out
+
+1160
+00:20:24,150 --> 00:20:24,160
+believed even after you might point out
+ 
+
+1161
+00:20:24,160 --> 00:20:25,990
+believed even after you might point out
+to these people that this stuff is fake,
+
+1162
+00:20:25,990 --> 00:20:26,000
+to these people that this stuff is fake,
+ 
+
+1163
+00:20:26,000 --> 00:20:28,149
+to these people that this stuff is fake,
+many will resist it or fall back on the
+
+1164
+00:20:28,149 --> 00:20:28,159
+many will resist it or fall back on the
+ 
+
+1165
+00:20:28,159 --> 00:20:29,909
+many will resist it or fall back on the
+same reasoning that Rogan gave.
+
+1166
+00:20:29,909 --> 00:20:29,919
+same reasoning that Rogan gave.
+ 
+
+1167
+00:20:29,919 --> 00:20:31,990
+same reasoning that Rogan gave.
+>> And you know why I fell for it? because
+
+1168
+00:20:31,990 --> 00:20:32,000
+>> And you know why I fell for it? because
+ 
+
+1169
+00:20:32,000 --> 00:20:33,669
+>> And you know why I fell for it? because
+I believe that he's capable of doing
+
+1170
+00:20:33,669 --> 00:20:33,679
+I believe that he's capable of doing
+ 
+
+1171
+00:20:33,679 --> 00:20:35,110
+I believe that he's capable of doing
+something essence.
+
+1172
+00:20:35,110 --> 00:20:35,120
+something essence.
+ 
+
+1173
+00:20:35,120 --> 00:20:36,789
+something essence.
+>> He's so weird.
+
+1174
+00:20:36,789 --> 00:20:36,799
+>> He's so weird.
+ 
+
+1175
+00:20:36,799 --> 00:20:38,390
+>> He's so weird.
+>> Yeah, exactly. Maybe that video was
+
+1176
+00:20:38,390 --> 00:20:38,400
+>> Yeah, exactly. Maybe that video was
+ 
+
+1177
+00:20:38,400 --> 00:20:39,909
+>> Yeah, exactly. Maybe that video was
+fake, but it's probably something that's
+
+1178
+00:20:39,909 --> 00:20:39,919
+fake, but it's probably something that's
+ 
+
+1179
+00:20:39,919 --> 00:20:41,750
+fake, but it's probably something that's
+already happening anyways. And that
+
+1180
+00:20:41,750 --> 00:20:41,760
+already happening anyways. And that
+ 
+
+1181
+00:20:41,760 --> 00:20:44,230
+already happening anyways. And that
+instinct is why deep fakes are so
+
+1182
+00:20:44,230 --> 00:20:44,240
+instinct is why deep fakes are so
+ 
+
+1183
+00:20:44,240 --> 00:20:46,630
+instinct is why deep fakes are so
+dangerous. They let us see and hear what
+
+1184
+00:20:46,630 --> 00:20:46,640
+dangerous. They let us see and hear what
+ 
+
+1185
+00:20:46,640 --> 00:20:48,710
+dangerous. They let us see and hear what
+we already expected to. It allows
+
+1186
+00:20:48,710 --> 00:20:48,720
+we already expected to. It allows
+ 
+
+1187
+00:20:48,720 --> 00:20:51,110
+we already expected to. It allows
+propagandists to further radicalize us
+
+1188
+00:20:51,110 --> 00:20:51,120
+propagandists to further radicalize us
+ 
+
+1189
+00:20:51,120 --> 00:20:53,510
+propagandists to further radicalize us
+into beliefs that we already have. And
+
+1190
+00:20:53,510 --> 00:20:53,520
+into beliefs that we already have. And
+ 
+
+1191
+00:20:53,520 --> 00:20:55,029
+into beliefs that we already have. And
+even if you don't fall for it, the
+
+1192
+00:20:55,029 --> 00:20:55,039
+even if you don't fall for it, the
+ 
+
+1193
+00:20:55,039 --> 00:20:57,029
+even if you don't fall for it, the
+propaganda is still poison because it
+
+1194
+00:20:57,029 --> 00:20:57,039
+propaganda is still poison because it
+ 
+
+1195
+00:20:57,039 --> 00:20:59,270
+propaganda is still poison because it
+wears you out. If you see enough of it,
+
+1196
+00:20:59,270 --> 00:20:59,280
+wears you out. If you see enough of it,
+ 
+
+1197
+00:20:59,280 --> 00:21:00,870
+wears you out. If you see enough of it,
+you don't bother to learn what the truth
+
+1198
+00:21:00,870 --> 00:21:00,880
+you don't bother to learn what the truth
+ 
+
+1199
+00:21:00,880 --> 00:21:03,830
+you don't bother to learn what the truth
+is. Who knows what's real anyways? And
+
+1200
+00:21:03,830 --> 00:21:03,840
+is. Who knows what's real anyways? And
+ 
+
+1201
+00:21:03,840 --> 00:21:06,149
+is. Who knows what's real anyways? And
+speaking of that, what's real? Let's
+
+1202
+00:21:06,149 --> 00:21:06,159
+speaking of that, what's real? Let's
+ 
+
+1203
+00:21:06,159 --> 00:21:13,909
+speaking of that, what's real? Let's
+talk about the real roots of deep fakes.
+
+1204
+00:21:13,909 --> 00:21:13,919
+
+ 
+
+1205
+00:21:13,919 --> 00:21:18,070
+ 
+>> Hello, handsome.
+
+1206
+00:21:18,070 --> 00:21:18,080
+
+ 
+
+1207
+00:21:18,080 --> 00:21:20,529
+ 
+You look lonely.
+
+1208
+00:21:20,529 --> 00:21:20,539
+You look lonely.
+ 
+
+1209
+00:21:20,539 --> 00:21:21,909
+You look lonely.
+[music]
+
+1210
+00:21:21,909 --> 00:21:21,919
+[music]
+ 
+
+1211
+00:21:21,919 --> 00:21:26,149
+[music]
+I can fix that.
+
+1212
+00:21:26,149 --> 00:21:26,159
+
+ 
+
+1213
+00:21:26,159 --> 00:21:31,830
+
+Sh.
+
+1214
+00:21:31,830 --> 00:21:31,840
+
+ 
+
+1215
+00:21:31,840 --> 00:21:33,990
+ 
+Adult media is credited as an early
+
+1216
+00:21:33,990 --> 00:21:34,000
+Adult media is credited as an early
+ 
+
+1217
+00:21:34,000 --> 00:21:36,310
+Adult media is credited as an early
+driver of technological change and deep
+
+1218
+00:21:36,310 --> 00:21:36,320
+driver of technological change and deep
+ 
+
+1219
+00:21:36,320 --> 00:21:37,590
+driver of technological change and deep
+fakes are no different.
+
+1220
+00:21:37,590 --> 00:21:37,600
+fakes are no different.
+ 
+
+1221
+00:21:37,600 --> 00:21:39,590
+fakes are no different.
+>> My name is Cecilia Denastasio and I'm a
+
+1222
+00:21:39,590 --> 00:21:39,600
+>> My name is Cecilia Denastasio and I'm a
+ 
+
+1223
+00:21:39,600 --> 00:21:41,029
+>> My name is Cecilia Denastasio and I'm a
+reporter with Bloomberg [music] News
+
+1224
+00:21:41,029 --> 00:21:41,039
+reporter with Bloomberg [music] News
+ 
+
+1225
+00:21:41,039 --> 00:21:43,029
+reporter with Bloomberg [music] News
+>> and specifically you talk about deep
+
+1226
+00:21:43,029 --> 00:21:43,039
+>> and specifically you talk about deep
+ 
+
+1227
+00:21:43,039 --> 00:21:45,270
+>> and specifically you talk about deep
+fakes, right? Like the rise of this
+
+1228
+00:21:45,270 --> 00:21:45,280
+fakes, right? Like the rise of this
+ 
+
+1229
+00:21:45,280 --> 00:21:47,350
+fakes, right? Like the rise of this
+technology. Can you give me a quick lay
+
+1230
+00:21:47,350 --> 00:21:47,360
+technology. Can you give me a quick lay
+ 
+
+1231
+00:21:47,360 --> 00:21:48,789
+technology. Can you give me a quick lay
+of the land of like what has [music]
+
+1232
+00:21:48,789 --> 00:21:48,799
+of the land of like what has [music]
+ 
+
+1233
+00:21:48,799 --> 00:21:50,950
+of the land of like what has [music]
+been happening in the last few years?
+
+1234
+00:21:50,950 --> 00:21:50,960
+been happening in the last few years?
+ 
+
+1235
+00:21:50,960 --> 00:21:53,280
+been happening in the last few years?
+>> So we started hearing the word deep fake
+
+1236
+00:21:53,280 --> 00:21:53,290
+>> So we started hearing the word deep fake
+ 
+
+1237
+00:21:53,290 --> 00:21:56,710
+>> So we started hearing the word deep fake
+[music] in around 2017. It was
+
+1238
+00:21:56,710 --> 00:21:56,720
+[music] in around 2017. It was
+ 
+
+1239
+00:21:56,720 --> 00:21:58,950
+[music] in around 2017. It was
+popularized through a subreddit, also
+
+1240
+00:21:58,950 --> 00:21:58,960
+popularized through a subreddit, also
+ 
+
+1241
+00:21:58,960 --> 00:22:01,270
+popularized through a subreddit, also
+called [music] uh deep fakes, where
+
+1242
+00:22:01,270 --> 00:22:01,280
+called [music] uh deep fakes, where
+ 
+
+1243
+00:22:01,280 --> 00:22:03,510
+called [music] uh deep fakes, where
+people would post sort of face swapped
+
+1244
+00:22:03,510 --> 00:22:03,520
+people would post sort of face swapped
+ 
+
+1245
+00:22:03,520 --> 00:22:05,909
+people would post sort of face swapped
+images [music] of celebrities that were
+
+1246
+00:22:05,909 --> 00:22:05,919
+images [music] of celebrities that were
+ 
+
+1247
+00:22:05,919 --> 00:22:07,669
+images [music] of celebrities that were
+intended to be pornographic. That
+
+1248
+00:22:07,669 --> 00:22:07,679
+intended to be pornographic. That
+ 
+
+1249
+00:22:07,679 --> 00:22:09,990
+intended to be pornographic. That
+subreddit got about 100,000 members
+
+1250
+00:22:09,990 --> 00:22:10,000
+subreddit got about 100,000 members
+ 
+
+1251
+00:22:10,000 --> 00:22:12,230
+subreddit got about 100,000 members
+before [music] it was banned. Even
+
+1252
+00:22:12,230 --> 00:22:12,240
+before [music] it was banned. Even
+ 
+
+1253
+00:22:12,240 --> 00:22:13,990
+before [music] it was banned. Even
+though people weren't able to post deep
+
+1254
+00:22:13,990 --> 00:22:14,000
+though people weren't able to post deep
+ 
+
+1255
+00:22:14,000 --> 00:22:15,830
+though people weren't able to post deep
+fakes on that subreddit anymore, demand
+
+1256
+00:22:15,830 --> 00:22:15,840
+fakes on that subreddit anymore, demand
+ 
+
+1257
+00:22:15,840 --> 00:22:17,350
+fakes on that subreddit anymore, demand
+for the deep fakes and demand for the
+
+1258
+00:22:17,350 --> 00:22:17,360
+for the deep fakes and demand for the
+ 
+
+1259
+00:22:17,360 --> 00:22:18,825
+for the deep fakes and demand for the
+technology producing those deep fakes
+
+1260
+00:22:18,825 --> 00:22:18,835
+technology producing those deep fakes
+ 
+
+1261
+00:22:18,835 --> 00:22:21,190
+technology producing those deep fakes
+[music] only grew. So, it turns out deep
+
+1262
+00:22:21,190 --> 00:22:21,200
+[music] only grew. So, it turns out deep
+ 
+
+1263
+00:22:21,200 --> 00:22:23,350
+[music] only grew. So, it turns out deep
+fakes originally came from people
+
+1264
+00:22:23,350 --> 00:22:23,360
+fakes originally came from people
+ 
+
+1265
+00:22:23,360 --> 00:22:25,110
+fakes originally came from people
+wanting to digitally address people
+
+1266
+00:22:25,110 --> 00:22:25,120
+wanting to digitally address people
+ 
+
+1267
+00:22:25,120 --> 00:22:27,430
+wanting to digitally address people
+without consent or face swap celebrities
+
+1268
+00:22:27,430 --> 00:22:27,440
+without consent or face swap celebrities
+ 
+
+1269
+00:22:27,440 --> 00:22:29,669
+without consent or face swap celebrities
+into explicit videos, which for the
+
+1270
+00:22:29,669 --> 00:22:29,679
+into explicit videos, which for the
+ 
+
+1271
+00:22:29,679 --> 00:22:31,350
+into explicit videos, which for the
+person on the receiving end, to be
+
+1272
+00:22:31,350 --> 00:22:31,360
+person on the receiving end, to be
+ 
+
+1273
+00:22:31,360 --> 00:22:33,350
+person on the receiving end, to be
+clear, is an awful experience.
+
+1274
+00:22:33,350 --> 00:22:33,360
+clear, is an awful experience.
+ 
+
+1275
+00:22:33,360 --> 00:22:35,590
+clear, is an awful experience.
+>> It is incredibly traumatizing to wake up
+
+1276
+00:22:35,590 --> 00:22:35,600
+>> It is incredibly traumatizing to wake up
+ 
+
+1277
+00:22:35,600 --> 00:22:38,230
+>> It is incredibly traumatizing to wake up
+one [music] morning and just see someone
+
+1278
+00:22:38,230 --> 00:22:38,240
+one [music] morning and just see someone
+ 
+
+1279
+00:22:38,240 --> 00:22:40,950
+one [music] morning and just see someone
+on the internet go through your image
+
+1280
+00:22:40,950 --> 00:22:40,960
+on the internet go through your image
+ 
+
+1281
+00:22:40,960 --> 00:22:42,870
+on the internet go through your image
+and decide, you know, [music] I don't
+
+1282
+00:22:42,870 --> 00:22:42,880
+and decide, you know, [music] I don't
+ 
+
+1283
+00:22:42,880 --> 00:22:44,149
+and decide, you know, [music] I don't
+want to see you with clothes on. I want
+
+1284
+00:22:44,149 --> 00:22:44,159
+want to see you with clothes on. I want
+ 
+
+1285
+00:22:44,159 --> 00:22:45,430
+want to see you with clothes on. I want
+to see you in this different way. And
+
+1286
+00:22:45,430 --> 00:22:45,440
+to see you in this different way. And
+ 
+
+1287
+00:22:45,440 --> 00:22:48,149
+to see you in this different way. And
+just take your agency away. What they're
+
+1288
+00:22:48,149 --> 00:22:48,159
+just take your agency away. What they're
+ 
+
+1289
+00:22:48,159 --> 00:22:50,470
+just take your agency away. What they're
+doing is [music] telling these women
+
+1290
+00:22:50,470 --> 00:22:50,480
+doing is [music] telling these women
+ 
+
+1291
+00:22:50,480 --> 00:22:55,990
+doing is [music] telling these women
+like you are not a person. You are to me
+
+1292
+00:22:55,990 --> 00:22:56,000
+like you are not a person. You are to me
+ 
+
+1293
+00:22:56,000 --> 00:22:58,789
+like you are not a person. You are to me
+this object of [music] desire and that
+
+1294
+00:22:58,789 --> 00:22:58,799
+this object of [music] desire and that
+ 
+
+1295
+00:22:58,799 --> 00:23:01,750
+this object of [music] desire and that
+is a very difficult thing for people to
+
+1296
+00:23:01,750 --> 00:23:01,760
+is a very difficult thing for people to
+ 
+
+1297
+00:23:01,760 --> 00:23:03,190
+is a very difficult thing for people to
+take sitting down.
+
+1298
+00:23:03,190 --> 00:23:03,200
+take sitting down.
+ 
+
+1299
+00:23:03,200 --> 00:23:04,870
+take sitting down.
+>> And unfortunately these non-consentual
+
+1300
+00:23:04,870 --> 00:23:04,880
+>> And unfortunately these non-consentual
+ 
+
+1301
+00:23:04,880 --> 00:23:06,789
+>> And unfortunately these non-consentual
+deep fakes have become huge online and
+
+1302
+00:23:06,789 --> 00:23:06,799
+deep fakes have become huge online and
+ 
+
+1303
+00:23:06,799 --> 00:23:09,190
+deep fakes have become huge online and
+for years there were sort of no laws
+
+1304
+00:23:09,190 --> 00:23:09,200
+for years there were sort of no laws
+ 
+
+1305
+00:23:09,200 --> 00:23:11,226
+for years there were sort of no laws
+against them. Now, luckily, Congress
+
+1306
+00:23:11,226 --> 00:23:11,236
+against them. Now, luckily, Congress
+ 
+
+1307
+00:23:11,236 --> 00:23:13,110
+against them. Now, luckily, Congress
+[music] finally remembered we can make
+
+1308
+00:23:13,110 --> 00:23:13,120
+[music] finally remembered we can make
+ 
+
+1309
+00:23:13,120 --> 00:23:15,270
+[music] finally remembered we can make
+laws and the Take It Down Act was
+
+1310
+00:23:15,270 --> 00:23:15,280
+laws and the Take It Down Act was
+ 
+
+1311
+00:23:15,280 --> 00:23:16,950
+laws and the Take It Down Act was
+created to criminalize the
+
+1312
+00:23:16,950 --> 00:23:16,960
+created to criminalize the
+ 
+
+1313
+00:23:16,960 --> 00:23:18,870
+created to criminalize the
+non-consensual publication of intimate
+
+1314
+00:23:18,870 --> 00:23:18,880
+non-consensual publication of intimate
+ 
+
+1315
+00:23:18,880 --> 00:23:21,110
+non-consensual publication of intimate
+imagery. Not only that, the Defiance Act
+
+1316
+00:23:21,110 --> 00:23:21,120
+imagery. Not only that, the Defiance Act
+ 
+
+1317
+00:23:21,120 --> 00:23:22,950
+imagery. Not only that, the Defiance Act
+is also being pushed, which lets the
+
+1318
+00:23:22,950 --> 00:23:22,960
+is also being pushed, which lets the
+ 
+
+1319
+00:23:22,960 --> 00:23:25,029
+is also being pushed, which lets the
+victim sue the perpetrator. And this has
+
+1320
+00:23:25,029 --> 00:23:25,039
+victim sue the perpetrator. And this has
+ 
+
+1321
+00:23:25,039 --> 00:23:26,549
+victim sue the perpetrator. And this has
+been gathering a lot of public support,
+
+1322
+00:23:26,549 --> 00:23:26,559
+been gathering a lot of public support,
+ 
+
+1323
+00:23:26,559 --> 00:23:26,950
+been gathering a lot of public support,
+too.
+
+1324
+00:23:26,950 --> 00:23:26,960
+too.
+ 
+
+1325
+00:23:26,960 --> 00:23:28,256
+too.
+>> It's the newest form of victimization
+
+1326
+00:23:28,256 --> 00:23:28,266
+>> It's the newest form of victimization
+ 
+
+1327
+00:23:28,266 --> 00:23:29,110
+>> It's the newest form of victimization
+[music]
+
+1328
+00:23:29,110 --> 00:23:29,120
+[music]
+ 
+
+1329
+00:23:29,120 --> 00:23:32,070
+[music]
+happening at scale to your daughters,
+
+1330
+00:23:32,070 --> 00:23:32,080
+happening at scale to your daughters,
+ 
+
+1331
+00:23:32,080 --> 00:23:34,230
+happening at scale to your daughters,
+your sisters, your friends, [music] and
+
+1332
+00:23:34,230 --> 00:23:34,240
+your sisters, your friends, [music] and
+ 
+
+1333
+00:23:34,240 --> 00:23:37,029
+your sisters, your friends, [music] and
+neighbors. A staggering one in eight
+
+1334
+00:23:37,029 --> 00:23:37,039
+neighbors. A staggering one in eight
+ 
+
+1335
+00:23:37,039 --> 00:23:38,789
+neighbors. A staggering one in eight
+girls today are experiencing the harms
+
+1336
+00:23:38,789 --> 00:23:38,799
+girls today are experiencing the harms
+ 
+
+1337
+00:23:38,799 --> 00:23:41,350
+girls today are experiencing the harms
+of AI generated deep [music] fake porn.
+
+1338
+00:23:41,350 --> 00:23:41,360
+of AI generated deep [music] fake porn.
+ 
+
+1339
+00:23:41,360 --> 00:23:42,789
+of AI generated deep [music] fake porn.
+>> Yeah, she's right. I mean, ultimately,
+
+1340
+00:23:42,789 --> 00:23:42,799
+>> Yeah, she's right. I mean, ultimately,
+ 
+
+1341
+00:23:42,799 --> 00:23:44,470
+>> Yeah, she's right. I mean, ultimately,
+this stuff is kind of a no-brainer. It
+
+1342
+00:23:44,470 --> 00:23:44,480
+this stuff is kind of a no-brainer. It
+ 
+
+1343
+00:23:44,480 --> 00:23:45,669
+this stuff is kind of a no-brainer. It
+should be banned. It should be
+
+1344
+00:23:45,669 --> 00:23:45,679
+should be banned. It should be
+ 
+
+1345
+00:23:45,679 --> 00:23:47,510
+should be banned. It should be
+prosecuted. And that's not even getting
+
+1346
+00:23:47,510 --> 00:23:47,520
+prosecuted. And that's not even getting
+ 
+
+1347
+00:23:47,520 --> 00:23:49,190
+prosecuted. And that's not even getting
+into the fact that a lot of the targets
+
+1348
+00:23:49,190 --> 00:23:49,200
+into the fact that a lot of the targets
+ 
+
+1349
+00:23:49,200 --> 00:23:51,590
+into the fact that a lot of the targets
+of this stuff are not over 18. Deep
+
+1350
+00:23:51,590 --> 00:23:51,600
+of this stuff are not over 18. Deep
+ 
+
+1351
+00:23:51,600 --> 00:23:53,990
+of this stuff are not over 18. Deep
+fakes regularly produce CSAM, child
+
+1352
+00:23:53,990 --> 00:23:54,000
+fakes regularly produce CSAM, child
+ 
+
+1353
+00:23:54,000 --> 00:23:56,149
+fakes regularly produce CSAM, child
+exploitation material. So, all of this
+
+1354
+00:23:56,149 --> 00:23:56,159
+exploitation material. So, all of this
+ 
+
+1355
+00:23:56,159 --> 00:23:58,070
+exploitation material. So, all of this
+has finally kind of icked lawmakers
+
+1356
+00:23:58,070 --> 00:23:58,080
+has finally kind of icked lawmakers
+ 
+
+1357
+00:23:58,080 --> 00:24:00,149
+has finally kind of icked lawmakers
+enough to start pushing change, which is
+
+1358
+00:24:00,149 --> 00:24:00,159
+enough to start pushing change, which is
+ 
+
+1359
+00:24:00,159 --> 00:24:02,230
+enough to start pushing change, which is
+good. Like, it's the lowest bar. But to
+
+1360
+00:24:02,230 --> 00:24:02,240
+good. Like, it's the lowest bar. But to
+ 
+
+1361
+00:24:02,240 --> 00:24:04,390
+good. Like, it's the lowest bar. But to
+be clear, no laws are perfect. And these
+
+1362
+00:24:04,390 --> 00:24:04,400
+be clear, no laws are perfect. And these
+ 
+
+1363
+00:24:04,400 --> 00:24:06,149
+be clear, no laws are perfect. And these
+laws specifically put the burden of
+
+1364
+00:24:06,149 --> 00:24:06,159
+laws specifically put the burden of
+ 
+
+1365
+00:24:06,159 --> 00:24:07,350
+laws specifically put the burden of
+finding and reporting this
+
+1366
+00:24:07,350 --> 00:24:07,360
+finding and reporting this
+ 
+
+1367
+00:24:07,360 --> 00:24:09,750
+finding and reporting this
+non-consensual imagery onto the victims
+
+1368
+00:24:09,750 --> 00:24:09,760
+non-consensual imagery onto the victims
+ 
+
+1369
+00:24:09,760 --> 00:24:11,350
+non-consensual imagery onto the victims
+of it instead of the platforms
+
+1370
+00:24:11,350 --> 00:24:11,360
+of it instead of the platforms
+ 
+
+1371
+00:24:11,360 --> 00:24:13,510
+of it instead of the platforms
+themselves, which is kind of messed up
+
+1372
+00:24:13,510 --> 00:24:13,520
+themselves, which is kind of messed up
+ 
+
+1373
+00:24:13,520 --> 00:24:15,430
+themselves, which is kind of messed up
+when you think about it, especially when
+
+1374
+00:24:15,430 --> 00:24:15,440
+when you think about it, especially when
+ 
+
+1375
+00:24:15,440 --> 00:24:17,350
+when you think about it, especially when
+sometimes the platforms themselves are
+
+1376
+00:24:17,350 --> 00:24:17,360
+sometimes the platforms themselves are
+ 
+
+1377
+00:24:17,360 --> 00:24:19,350
+sometimes the platforms themselves are
+creating the imagery or media in the
+
+1378
+00:24:19,350 --> 00:24:19,360
+creating the imagery or media in the
+ 
+
+1379
+00:24:19,360 --> 00:24:21,510
+creating the imagery or media in the
+first place. I'm talking about Grock.
+
+1380
+00:24:21,510 --> 00:24:21,520
+first place. I'm talking about Grock.
+ 
+
+1381
+00:24:21,520 --> 00:24:23,830
+first place. I'm talking about Grock.
+>> In 2025, Grock [music]
+
+1382
+00:24:23,830 --> 00:24:23,840
+>> In 2025, Grock [music]
+ 
+
+1383
+00:24:23,840 --> 00:24:26,230
+>> In 2025, Grock [music]
+released what they called spicy mode.
+
+1384
+00:24:26,230 --> 00:24:26,240
+released what they called spicy mode.
+ 
+
+1385
+00:24:26,240 --> 00:24:29,350
+released what they called spicy mode.
+Toward the end of the year, users began
+
+1386
+00:24:29,350 --> 00:24:29,360
+Toward the end of the year, users began
+ 
+
+1387
+00:24:29,360 --> 00:24:31,791
+Toward the end of the year, users began
+utilizing Grock's new spicy mode to turn
+
+1388
+00:24:31,791 --> 00:24:31,801
+utilizing Grock's new spicy mode to turn
+ 
+
+1389
+00:24:31,801 --> 00:24:34,549
+utilizing Grock's new spicy mode to turn
+[music] X into the number one deep fake
+
+1390
+00:24:34,549 --> 00:24:34,559
+[music] X into the number one deep fake
+ 
+
+1391
+00:24:34,559 --> 00:24:36,710
+[music] X into the number one deep fake
+generator across the entire internet.
+
+1392
+00:24:36,710 --> 00:24:36,720
+generator across the entire internet.
+ 
+
+1393
+00:24:36,720 --> 00:24:38,789
+generator across the entire internet.
+According to our analysis, what happened
+
+1394
+00:24:38,789 --> 00:24:38,799
+According to our analysis, what happened
+ 
+
+1395
+00:24:38,799 --> 00:24:41,510
+According to our analysis, what happened
+was that in a 24-hour period, early
+
+1396
+00:24:41,510 --> 00:24:41,520
+was that in a 24-hour period, early
+ 
+
+1397
+00:24:41,520 --> 00:24:43,110
+was that in a 24-hour period, early
+January, [music] we found that Grock had
+
+1398
+00:24:43,110 --> 00:24:43,120
+January, [music] we found that Grock had
+ 
+
+1399
+00:24:43,120 --> 00:24:46,549
+January, [music] we found that Grock had
+generated 6,700
+
+1400
+00:24:46,549 --> 00:24:46,559
+generated 6,700
+ 
+
+1401
+00:24:46,559 --> 00:24:48,549
+generated 6,700
+non-consensual sexualized [music] deep
+
+1402
+00:24:48,549 --> 00:24:48,559
+non-consensual sexualized [music] deep
+ 
+
+1403
+00:24:48,559 --> 00:24:52,470
+non-consensual sexualized [music] deep
+fakes in 1 hour. That was just one hour.
+
+1404
+00:24:52,470 --> 00:24:52,480
+fakes in 1 hour. That was just one hour.
+ 
+
+1405
+00:24:52,480 --> 00:24:53,750
+fakes in 1 hour. That was just one hour.
+That's huge. Experts [music] we
+
+1406
+00:24:53,750 --> 00:24:53,760
+That's huge. Experts [music] we
+ 
+
+1407
+00:24:53,760 --> 00:24:55,590
+That's huge. Experts [music] we
+interviewed said that it was completely
+
+1408
+00:24:55,590 --> 00:24:55,600
+interviewed said that it was completely
+ 
+
+1409
+00:24:55,600 --> 00:24:58,070
+interviewed said that it was completely
+unprecedented and it continued for days.
+
+1410
+00:24:58,070 --> 00:24:58,080
+unprecedented and it continued for days.
+ 
+
+1411
+00:24:58,080 --> 00:25:00,070
+unprecedented and it continued for days.
+>> Yeah. So, Grock, who's also owned by the
+
+1412
+00:25:00,070 --> 00:25:00,080
+>> Yeah. So, Grock, who's also owned by the
+ 
+
+1413
+00:25:00,080 --> 00:25:02,710
+>> Yeah. So, Grock, who's also owned by the
+same people who own X, produced 6,700
+
+1414
+00:25:02,710 --> 00:25:02,720
+same people who own X, produced 6,700
+ 
+
+1415
+00:25:02,720 --> 00:25:04,710
+same people who own X, produced 6,700
+non-consentual deep fakes in 1 hour. And
+
+1416
+00:25:04,710 --> 00:25:04,720
+non-consentual deep fakes in 1 hour. And
+ 
+
+1417
+00:25:04,720 --> 00:25:05,909
+non-consentual deep fakes in 1 hour. And
+our laws would require all those
+
+1418
+00:25:05,909 --> 00:25:05,919
+our laws would require all those
+ 
+
+1419
+00:25:05,919 --> 00:25:07,909
+our laws would require all those
+affected to manually fill out reports
+
+1420
+00:25:07,909 --> 00:25:07,919
+affected to manually fill out reports
+ 
+
+1421
+00:25:07,919 --> 00:25:09,909
+affected to manually fill out reports
+for each of those posts, which is
+
+1422
+00:25:09,909 --> 00:25:09,919
+for each of those posts, which is
+ 
+
+1423
+00:25:09,919 --> 00:25:11,830
+for each of those posts, which is
+obviously unrealistic. I mean, if you're
+
+1424
+00:25:11,830 --> 00:25:11,840
+obviously unrealistic. I mean, if you're
+ 
+
+1425
+00:25:11,840 --> 00:25:13,669
+obviously unrealistic. I mean, if you're
+a billion-dollar company with a spicy
+
+1426
+00:25:13,669 --> 00:25:13,679
+a billion-dollar company with a spicy
+ 
+
+1427
+00:25:13,679 --> 00:25:15,830
+a billion-dollar company with a spicy
+deep fake tool, you should be liable for
+
+1428
+00:25:15,830 --> 00:25:15,840
+deep fake tool, you should be liable for
+ 
+
+1429
+00:25:15,840 --> 00:25:17,750
+deep fake tool, you should be liable for
+that spicy deep fake tool. And maybe
+
+1430
+00:25:17,750 --> 00:25:17,760
+that spicy deep fake tool. And maybe
+ 
+
+1431
+00:25:17,760 --> 00:25:19,430
+that spicy deep fake tool. And maybe
+Elon knows that because eventually he
+
+1432
+00:25:19,430 --> 00:25:19,440
+Elon knows that because eventually he
+ 
+
+1433
+00:25:19,440 --> 00:25:20,950
+Elon knows that because eventually he
+capitulated and claimed he was
+
+1434
+00:25:20,950 --> 00:25:20,960
+capitulated and claimed he was
+ 
+
+1435
+00:25:20,960 --> 00:25:22,710
+capitulated and claimed he was
+restricting the tool use. Although like
+
+1436
+00:25:22,710 --> 00:25:22,720
+restricting the tool use. Although like
+ 
+
+1437
+00:25:22,720 --> 00:25:24,710
+restricting the tool use. Although like
+a lot of things Elon says, this has been
+
+1438
+00:25:24,710 --> 00:25:24,720
+a lot of things Elon says, this has been
+ 
+
+1439
+00:25:24,720 --> 00:25:26,390
+a lot of things Elon says, this has been
+disputed. Ultimately though, that's just
+
+1440
+00:25:26,390 --> 00:25:26,400
+disputed. Ultimately though, that's just
+ 
+
+1441
+00:25:26,400 --> 00:25:28,710
+disputed. Ultimately though, that's just
+part of the deep fake story in explicit
+
+1442
+00:25:28,710 --> 00:25:28,720
+part of the deep fake story in explicit
+ 
+
+1443
+00:25:28,720 --> 00:25:31,269
+part of the deep fake story in explicit
+content. The use of non-consensual
+
+1444
+00:25:31,269 --> 00:25:31,279
+content. The use of non-consensual
+ 
+
+1445
+00:25:31,279 --> 00:25:33,750
+content. The use of non-consensual
+imagery. We are trying to ban that. It
+
+1446
+00:25:33,750 --> 00:25:33,760
+imagery. We are trying to ban that. It
+ 
+
+1447
+00:25:33,760 --> 00:25:36,470
+imagery. We are trying to ban that. It
+is imperfect. But ultimately, almost all
+
+1448
+00:25:36,470 --> 00:25:36,480
+is imperfect. But ultimately, almost all
+ 
+
+1449
+00:25:36,480 --> 00:25:38,390
+is imperfect. But ultimately, almost all
+the stakeholders agree it should be
+
+1450
+00:25:38,390 --> 00:25:38,400
+the stakeholders agree it should be
+ 
+
+1451
+00:25:38,400 --> 00:25:40,310
+the stakeholders agree it should be
+banned. It's just a disagreement about
+
+1452
+00:25:40,310 --> 00:25:40,320
+banned. It's just a disagreement about
+ 
+
+1453
+00:25:40,320 --> 00:25:42,390
+banned. It's just a disagreement about
+how that's in practice going to happen.
+
+1454
+00:25:42,390 --> 00:25:42,400
+how that's in practice going to happen.
+ 
+
+1455
+00:25:42,400 --> 00:25:44,149
+how that's in practice going to happen.
+But the other part of the story is that
+
+1456
+00:25:44,149 --> 00:25:44,159
+But the other part of the story is that
+ 
+
+1457
+00:25:44,159 --> 00:25:45,909
+But the other part of the story is that
+part of what Grock showed is how much
+
+1458
+00:25:45,909 --> 00:25:45,919
+part of what Grock showed is how much
+ 
+
+1459
+00:25:45,919 --> 00:25:47,909
+part of what Grock showed is how much
+engagement this type of material can
+
+1460
+00:25:47,909 --> 00:25:47,919
+engagement this type of material can
+ 
+
+1461
+00:25:47,919 --> 00:25:49,909
+engagement this type of material can
+generate. And so certain businesses are
+
+1462
+00:25:49,909 --> 00:25:49,919
+generate. And so certain businesses are
+ 
+
+1463
+00:25:49,919 --> 00:25:52,310
+generate. And so certain businesses are
+in a mad scramble to leverage it in a
+
+1464
+00:25:52,310 --> 00:25:52,320
+in a mad scramble to leverage it in a
+ 
+
+1465
+00:25:52,320 --> 00:25:53,669
+in a mad scramble to leverage it in a
+legal [music] way. Maybe you've seen
+
+1466
+00:25:53,669 --> 00:25:53,679
+legal [music] way. Maybe you've seen
+ 
+
+1467
+00:25:53,679 --> 00:25:56,310
+legal [music] way. Maybe you've seen
+stories of companionship bots Open AI is
+
+1468
+00:25:56,310 --> 00:25:56,320
+stories of companionship bots Open AI is
+ 
+
+1469
+00:25:56,320 --> 00:25:58,870
+stories of companionship bots Open AI is
+considering a not safe for work mode.
+
+1470
+00:25:58,870 --> 00:25:58,880
+considering a not safe for work mode.
+ 
+
+1471
+00:25:58,880 --> 00:26:01,350
+considering a not safe for work mode.
+Other people are fully deep faking women
+
+1472
+00:26:01,350 --> 00:26:01,360
+Other people are fully deep faking women
+ 
+
+1473
+00:26:01,360 --> 00:26:04,149
+Other people are fully deep faking women
+who don't exist at all. And still others
+
+1474
+00:26:04,149 --> 00:26:04,159
+who don't exist at all. And still others
+ 
+
+1475
+00:26:04,159 --> 00:26:06,070
+who don't exist at all. And still others
+are trying to deep fake someone who does
+
+1476
+00:26:06,070 --> 00:26:06,080
+are trying to deep fake someone who does
+ 
+
+1477
+00:26:06,080 --> 00:26:08,230
+are trying to deep fake someone who does
+exist but with their consent like an
+
+1478
+00:26:08,230 --> 00:26:08,240
+exist but with their consent like an
+ 
+
+1479
+00:26:08,240 --> 00:26:09,510
+exist but with their consent like an
+only fans agency.
+
+1480
+00:26:09,510 --> 00:26:09,520
+only fans agency.
+ 
+
+1481
+00:26:09,520 --> 00:26:11,590
+only fans agency.
+>> All the marketing content is AI. [music]
+
+1482
+00:26:11,590 --> 00:26:11,600
+>> All the marketing content is AI. [music]
+ 
+
+1483
+00:26:11,600 --> 00:26:13,510
+>> All the marketing content is AI. [music]
+So obviously why we do this is cuz we
+
+1484
+00:26:13,510 --> 00:26:13,520
+So obviously why we do this is cuz we
+ 
+
+1485
+00:26:13,520 --> 00:26:16,149
+So obviously why we do this is cuz we
+can get the model to create content, but
+
+1486
+00:26:16,149 --> 00:26:16,159
+can get the model to create content, but
+ 
+
+1487
+00:26:16,159 --> 00:26:17,750
+can get the model to create content, but
+with AI these days and how
+
+1488
+00:26:17,750 --> 00:26:17,760
+with AI these days and how
+ 
+
+1489
+00:26:17,760 --> 00:26:20,390
+with AI these days and how
+hyperrealistic it is, we can create like
+
+1490
+00:26:20,390 --> 00:26:20,400
+hyperrealistic it is, we can create like
+ 
+
+1491
+00:26:20,400 --> 00:26:22,470
+hyperrealistic it is, we can create like
+unlimited quality content at a few
+
+1492
+00:26:22,470 --> 00:26:22,480
+unlimited quality content at a few
+ 
+
+1493
+00:26:22,480 --> 00:26:24,149
+unlimited quality content at a few
+clicks of a finger. So obviously we
+
+1494
+00:26:24,149 --> 00:26:24,159
+clicks of a finger. So obviously we
+ 
+
+1495
+00:26:24,159 --> 00:26:25,669
+clicks of a finger. So obviously we
+leverage that [music]
+
+1496
+00:26:25,669 --> 00:26:25,679
+leverage that [music]
+ 
+
+1497
+00:26:25,679 --> 00:26:27,430
+leverage that [music]
+and create as much content as possible
+
+1498
+00:26:27,430 --> 00:26:27,440
+and create as much content as possible
+ 
+
+1499
+00:26:27,440 --> 00:26:29,669
+and create as much content as possible
+and split it out across every social
+
+1500
+00:26:29,669 --> 00:26:29,679
+and split it out across every social
+ 
+
+1501
+00:26:29,679 --> 00:26:31,003
+and split it out across every social
+media platform which funnels back into
+
+1502
+00:26:31,003 --> 00:26:31,013
+media platform which funnels back into
+ 
+
+1503
+00:26:31,013 --> 00:26:32,549
+media platform which funnels back into
+[music] Only Fans which creates us the
+
+1504
+00:26:32,549 --> 00:26:32,559
+[music] Only Fans which creates us the
+ 
+
+1505
+00:26:32,559 --> 00:26:34,470
+[music] Only Fans which creates us the
+revenue of course. But then there's also
+
+1506
+00:26:34,470 --> 00:26:34,480
+revenue of course. But then there's also
+ 
+
+1507
+00:26:34,480 --> 00:26:36,630
+revenue of course. But then there's also
+guys that I know personally that just do
+
+1508
+00:26:36,630 --> 00:26:36,640
+guys that I know personally that just do
+ 
+
+1509
+00:26:36,640 --> 00:26:39,029
+guys that I know personally that just do
+AI created models
+
+1510
+00:26:39,029 --> 00:26:39,039
+AI created models
+ 
+
+1511
+00:26:39,039 --> 00:26:41,510
+AI created models
+>> that is he told me he runs an only fans
+
+1512
+00:26:41,510 --> 00:26:41,520
+>> that is he told me he runs an only fans
+ 
+
+1513
+00:26:41,520 --> 00:26:43,830
+>> that is he told me he runs an only fans
+agency and he said his customers have no
+
+1514
+00:26:43,830 --> 00:26:43,840
+agency and he said his customers have no
+ 
+
+1515
+00:26:43,840 --> 00:26:46,870
+agency and he said his customers have no
+idea that some of the posts are fully AI
+
+1516
+00:26:46,870 --> 00:26:46,880
+idea that some of the posts are fully AI
+ 
+
+1517
+00:26:46,880 --> 00:26:49,029
+idea that some of the posts are fully AI
+deep fakes and that sometimes the model
+
+1518
+00:26:49,029 --> 00:26:49,039
+deep fakes and that sometimes the model
+ 
+
+1519
+00:26:49,039 --> 00:26:51,750
+deep fakes and that sometimes the model
+doesn't exist at all. Do the guys the
+
+1520
+00:26:51,750 --> 00:26:51,760
+doesn't exist at all. Do the guys the
+ 
+
+1521
+00:26:51,760 --> 00:26:54,230
+doesn't exist at all. Do the guys the
+guys who are purchasing this know that
+
+1522
+00:26:54,230 --> 00:26:54,240
+guys who are purchasing this know that
+ 
+
+1523
+00:26:54,240 --> 00:26:55,590
+guys who are purchasing this know that
+it's not real?
+
+1524
+00:26:55,590 --> 00:26:55,600
+it's not real?
+ 
+
+1525
+00:26:55,600 --> 00:26:57,430
+it's not real?
+>> No, they don't. Not at all.
+
+1526
+00:26:57,430 --> 00:26:57,440
+>> No, they don't. Not at all.
+ 
+
+1527
+00:26:57,440 --> 00:27:00,310
+>> No, they don't. Not at all.
+>> How is that poss? Maybe wait. May maybe
+
+1528
+00:27:00,310 --> 00:27:00,320
+>> How is that poss? Maybe wait. May maybe
+ 
+
+1529
+00:27:00,320 --> 00:27:01,590
+>> How is that poss? Maybe wait. May maybe
+you're giving not giving them enough
+
+1530
+00:27:01,590 --> 00:27:01,600
+you're giving not giving them enough
+ 
+
+1531
+00:27:01,600 --> 00:27:03,110
+you're giving not giving them enough
+credit. Maybe they know, they just don't
+
+1532
+00:27:03,110 --> 00:27:03,120
+credit. Maybe they know, they just don't
+ 
+
+1533
+00:27:03,120 --> 00:27:04,710
+credit. Maybe they know, they just don't
+want to know. If that makes sense.
+
+1534
+00:27:04,710 --> 00:27:04,720
+want to know. If that makes sense.
+ 
+
+1535
+00:27:04,720 --> 00:27:06,390
+want to know. If that makes sense.
+>> No, I don't think they know, my friends.
+
+1536
+00:27:06,390 --> 00:27:06,400
+>> No, I don't think they know, my friends.
+ 
+
+1537
+00:27:06,400 --> 00:27:08,549
+>> No, I don't think they know, my friends.
+I don't think they know. The 99% of the
+
+1538
+00:27:08,549 --> 00:27:08,559
+I don't think they know. The 99% of the
+ 
+
+1539
+00:27:08,559 --> 00:27:09,750
+I don't think they know. The 99% of the
+people that are scrolling through these
+
+1540
+00:27:09,750 --> 00:27:09,760
+people that are scrolling through these
+ 
+
+1541
+00:27:09,760 --> 00:27:11,510
+people that are scrolling through these
+reels can they can't detect that it's
+
+1542
+00:27:11,510 --> 00:27:11,520
+reels can they can't detect that it's
+ 
+
+1543
+00:27:11,520 --> 00:27:13,510
+reels can they can't detect that it's
+AI. So, they're still subscribing as if
+
+1544
+00:27:13,510 --> 00:27:13,520
+AI. So, they're still subscribing as if
+ 
+
+1545
+00:27:13,520 --> 00:27:14,950
+AI. So, they're still subscribing as if
+it's a real model, [music] which
+
+1546
+00:27:14,950 --> 00:27:14,960
+it's a real model, [music] which
+ 
+
+1547
+00:27:14,960 --> 00:27:16,470
+it's a real model, [music] which
+obviously then they subscribe and then
+
+1548
+00:27:16,470 --> 00:27:16,480
+obviously then they subscribe and then
+ 
+
+1549
+00:27:16,480 --> 00:27:17,830
+obviously then they subscribe and then
+they have chatters on the back and they
+
+1550
+00:27:17,830 --> 00:27:17,840
+they have chatters on the back and they
+ 
+
+1551
+00:27:17,840 --> 00:27:20,230
+they have chatters on the back and they
+chat to these people and obviously build
+
+1552
+00:27:20,230 --> 00:27:20,240
+chat to these people and obviously build
+ 
+
+1553
+00:27:20,240 --> 00:27:21,909
+chat to these people and obviously build
+relationships. [music] So, they're not
+
+1554
+00:27:21,909 --> 00:27:21,919
+relationships. [music] So, they're not
+ 
+
+1555
+00:27:21,919 --> 00:27:23,510
+relationships. [music] So, they're not
+talking to a real girl. In fact, she
+
+1556
+00:27:23,510 --> 00:27:23,520
+talking to a real girl. In fact, she
+ 
+
+1557
+00:27:23,520 --> 00:27:24,950
+talking to a real girl. In fact, she
+doesn't exist. Like, of course, with
+
+1558
+00:27:24,950 --> 00:27:24,960
+doesn't exist. Like, of course, with
+ 
+
+1559
+00:27:24,960 --> 00:27:27,029
+doesn't exist. Like, of course, with
+what we do, the girl does exist, but
+
+1560
+00:27:27,029 --> 00:27:27,039
+what we do, the girl does exist, but
+ 
+
+1561
+00:27:27,039 --> 00:27:28,310
+what we do, the girl does exist, but
+they don't know what what their names
+
+1562
+00:27:28,310 --> 00:27:28,320
+they don't know what what their names
+ 
+
+1563
+00:27:28,320 --> 00:27:29,990
+they don't know what what their names
+are, what they look like, or whatever.
+
+1564
+00:27:29,990 --> 00:27:30,000
+are, what they look like, or whatever.
+ 
+
+1565
+00:27:30,000 --> 00:27:31,669
+are, what they look like, or whatever.
+The girls that we manage don't even go
+
+1566
+00:27:31,669 --> 00:27:31,679
+The girls that we manage don't even go
+ 
+
+1567
+00:27:31,679 --> 00:27:33,269
+The girls that we manage don't even go
+on the Only Fans profile and they don't
+
+1568
+00:27:33,269 --> 00:27:33,279
+on the Only Fans profile and they don't
+ 
+
+1569
+00:27:33,279 --> 00:27:35,510
+on the Only Fans profile and they don't
+check any of the messages. So, I mean,
+
+1570
+00:27:35,510 --> 00:27:35,520
+check any of the messages. So, I mean,
+ 
+
+1571
+00:27:35,520 --> 00:27:37,590
+check any of the messages. So, I mean,
+it's all fake. It's all vigor, my
+
+1572
+00:27:37,590 --> 00:27:37,600
+it's all fake. It's all vigor, my
+ 
+
+1573
+00:27:37,600 --> 00:27:38,870
+it's all fake. It's all vigor, my
+friend. I I don't know.
+
+1574
+00:27:38,870 --> 00:27:38,880
+friend. I I don't know.
+ 
+
+1575
+00:27:38,880 --> 00:27:41,110
+friend. I I don't know.
+>> That That does seem kind of It's kind of
+
+1576
+00:27:41,110 --> 00:27:41,120
+>> That That does seem kind of It's kind of
+ 
+
+1577
+00:27:41,120 --> 00:27:43,669
+>> That That does seem kind of It's kind of
+like a weird kind of scam where the guy
+
+1578
+00:27:43,669 --> 00:27:43,679
+like a weird kind of scam where the guy
+ 
+
+1579
+00:27:43,679 --> 00:27:45,909
+like a weird kind of scam where the guy
+if the guy actually thinks he's paying
+
+1580
+00:27:45,909 --> 00:27:45,919
+if the guy actually thinks he's paying
+ 
+
+1581
+00:27:45,919 --> 00:27:48,549
+if the guy actually thinks he's paying
+to chat with the girl and none of these
+
+1582
+00:27:48,549 --> 00:27:48,559
+to chat with the girl and none of these
+ 
+
+1583
+00:27:48,559 --> 00:27:50,230
+to chat with the girl and none of these
+guys are actually chatting with any
+
+1584
+00:27:50,230 --> 00:27:50,240
+guys are actually chatting with any
+ 
+
+1585
+00:27:50,240 --> 00:27:52,230
+guys are actually chatting with any
+girl. At best, they're chatting with
+
+1586
+00:27:52,230 --> 00:27:52,240
+girl. At best, they're chatting with
+ 
+
+1587
+00:27:52,240 --> 00:27:55,510
+girl. At best, they're chatting with
+probably a different girl, another man,
+
+1588
+00:27:55,510 --> 00:27:55,520
+probably a different girl, another man,
+ 
+
+1589
+00:27:55,520 --> 00:27:57,510
+probably a different girl, another man,
+or at worst, I guess, a bot. Like just a
+
+1590
+00:27:57,510 --> 00:27:57,520
+or at worst, I guess, a bot. Like just a
+ 
+
+1591
+00:27:57,520 --> 00:27:59,269
+or at worst, I guess, a bot. Like just a
+straightup bot. I guess that's where
+
+1592
+00:27:59,269 --> 00:27:59,279
+straightup bot. I guess that's where
+ 
+
+1593
+00:27:59,279 --> 00:28:00,389
+straightup bot. I guess that's where
+it's going. Anyways,
+
+1594
+00:28:00,389 --> 00:28:00,399
+it's going. Anyways,
+ 
+
+1595
+00:28:00,399 --> 00:28:02,549
+it's going. Anyways,
+>> there's no bots that can replicate it as
+
+1596
+00:28:02,549 --> 00:28:02,559
+>> there's no bots that can replicate it as
+ 
+
+1597
+00:28:02,559 --> 00:28:06,710
+>> there's no bots that can replicate it as
+of yet, but I can say that 99% [music]
+
+1598
+00:28:06,710 --> 00:28:06,720
+of yet, but I can say that 99% [music]
+ 
+
+1599
+00:28:06,720 --> 00:28:09,110
+of yet, but I can say that 99% [music]
+of the chatters are from the Philippines
+
+1600
+00:28:09,110 --> 00:28:09,120
+of the chatters are from the Philippines
+ 
+
+1601
+00:28:09,120 --> 00:28:10,789
+of the chatters are from the Philippines
+just just chatting to these individuals,
+
+1602
+00:28:10,789 --> 00:28:10,799
+just just chatting to these individuals,
+ 
+
+1603
+00:28:10,799 --> 00:28:13,029
+just just chatting to these individuals,
+building the relationships and ending up
+
+1604
+00:28:13,029 --> 00:28:13,039
+building the relationships and ending up
+ 
+
+1605
+00:28:13,039 --> 00:28:14,950
+building the relationships and ending up
+uh with a lot of money. So,
+
+1606
+00:28:14,950 --> 00:28:14,960
+uh with a lot of money. So,
+ 
+
+1607
+00:28:14,960 --> 00:28:16,630
+uh with a lot of money. So,
+>> I want to be honest here. This is a
+
+1608
+00:28:16,630 --> 00:28:16,640
+>> I want to be honest here. This is a
+ 
+
+1609
+00:28:16,640 --> 00:28:18,630
+>> I want to be honest here. This is a
+scam. And afterwards, I dug into this
+
+1610
+00:28:18,630 --> 00:28:18,640
+scam. And afterwards, I dug into this
+ 
+
+1611
+00:28:18,640 --> 00:28:20,470
+scam. And afterwards, I dug into this
+guy and I realized he was also selling
+
+1612
+00:28:20,470 --> 00:28:20,480
+guy and I realized he was also selling
+ 
+
+1613
+00:28:20,480 --> 00:28:22,710
+guy and I realized he was also selling
+young men on how to do the same thing.
+
+1614
+00:28:22,710 --> 00:28:22,720
+young men on how to do the same thing.
+ 
+
+1615
+00:28:22,720 --> 00:28:24,549
+young men on how to do the same thing.
+So, to avoid promoting him, I've removed
+
+1616
+00:28:24,549 --> 00:28:24,559
+So, to avoid promoting him, I've removed
+ 
+
+1617
+00:28:24,559 --> 00:28:25,990
+So, to avoid promoting him, I've removed
+his name from this video. And I want to
+
+1618
+00:28:25,990 --> 00:28:26,000
+his name from this video. And I want to
+ 
+
+1619
+00:28:26,000 --> 00:28:27,990
+his name from this video. And I want to
+be clear, he's promoting some very
+
+1620
+00:28:27,990 --> 00:28:28,000
+be clear, he's promoting some very
+ 
+
+1621
+00:28:28,000 --> 00:28:30,070
+be clear, he's promoting some very
+unethical tactics. Like in one group
+
+1622
+00:28:30,070 --> 00:28:30,080
+unethical tactics. Like in one group
+ 
+
+1623
+00:28:30,080 --> 00:28:31,990
+unethical tactics. Like in one group
+chat, he says, "You need to get extra
+
+1624
+00:28:31,990 --> 00:28:32,000
+chat, he says, "You need to get extra
+ 
+
+1625
+00:28:32,000 --> 00:28:33,669
+chat, he says, "You need to get extra
+creative if you want to rinse your
+
+1626
+00:28:33,669 --> 00:28:33,679
+creative if you want to rinse your
+ 
+
+1627
+00:28:33,679 --> 00:28:35,510
+creative if you want to rinse your
+buyers properly and suggests telling
+
+1628
+00:28:35,510 --> 00:28:35,520
+buyers properly and suggests telling
+ 
+
+1629
+00:28:35,520 --> 00:28:37,830
+buyers properly and suggests telling
+your chatters a fake story saying, "The
+
+1630
+00:28:37,830 --> 00:28:37,840
+your chatters a fake story saying, "The
+ 
+
+1631
+00:28:37,840 --> 00:28:40,070
+your chatters a fake story saying, "The
+sick grandmother will print you money."
+
+1632
+00:28:40,070 --> 00:28:40,080
+sick grandmother will print you money."
+ 
+
+1633
+00:28:40,080 --> 00:28:42,230
+sick grandmother will print you money."
+And he sends sample messages of how you
+
+1634
+00:28:42,230 --> 00:28:42,240
+And he sends sample messages of how you
+ 
+
+1635
+00:28:42,240 --> 00:28:44,310
+And he sends sample messages of how you
+can talk about this dead grandmother who
+
+1636
+00:28:44,310 --> 00:28:44,320
+can talk about this dead grandmother who
+ 
+
+1637
+00:28:44,320 --> 00:28:46,470
+can talk about this dead grandmother who
+doesn't exist and a funeral cost that
+
+1638
+00:28:46,470 --> 00:28:46,480
+doesn't exist and a funeral cost that
+ 
+
+1639
+00:28:46,480 --> 00:28:48,710
+doesn't exist and a funeral cost that
+doesn't exist. All in order to get the
+
+1640
+00:28:48,710 --> 00:28:48,720
+doesn't exist. All in order to get the
+ 
+
+1641
+00:28:48,720 --> 00:28:50,789
+doesn't exist. All in order to get the
+person to send the model more money. So,
+
+1642
+00:28:50,789 --> 00:28:50,799
+person to send the model more money. So,
+ 
+
+1643
+00:28:50,799 --> 00:28:53,139
+person to send the model more money. So,
+it's like really gross and ethically
+
+1644
+00:28:53,139 --> 00:28:53,149
+it's like really gross and ethically
+ 
+
+1645
+00:28:53,149 --> 00:28:54,950
+it's like really gross and ethically
+[music] disgusting. But I found it very
+
+1646
+00:28:54,950 --> 00:28:54,960
+[music] disgusting. But I found it very
+ 
+
+1647
+00:28:54,960 --> 00:28:57,269
+[music] disgusting. But I found it very
+telling because I ended up asking about
+
+1648
+00:28:57,269 --> 00:28:57,279
+telling because I ended up asking about
+ 
+
+1649
+00:28:57,279 --> 00:28:59,669
+telling because I ended up asking about
+an earlier comment he made where he said
+
+1650
+00:28:59,669 --> 00:28:59,679
+an earlier comment he made where he said
+ 
+
+1651
+00:28:59,679 --> 00:29:01,750
+an earlier comment he made where he said
+deep fake technology is probably bad for
+
+1652
+00:29:01,750 --> 00:29:01,760
+deep fake technology is probably bad for
+ 
+
+1653
+00:29:01,760 --> 00:29:04,070
+deep fake technology is probably bad for
+society and yet he uses it and I wanted
+
+1654
+00:29:04,070 --> 00:29:04,080
+society and yet he uses it and I wanted
+ 
+
+1655
+00:29:04,080 --> 00:29:06,070
+society and yet he uses it and I wanted
+to know how he can justify that.
+
+1656
+00:29:06,070 --> 00:29:06,080
+to know how he can justify that.
+ 
+
+1657
+00:29:06,080 --> 00:29:07,909
+to know how he can justify that.
+>> No, I I believe it's bad. Also, even
+
+1658
+00:29:07,909 --> 00:29:07,919
+>> No, I I believe it's bad. Also, even
+ 
+
+1659
+00:29:07,919 --> 00:29:09,029
+>> No, I I believe it's bad. Also, even
+though I'm in the industry, you know,
+
+1660
+00:29:09,029 --> 00:29:09,039
+though I'm in the industry, you know,
+ 
+
+1661
+00:29:09,039 --> 00:29:10,389
+though I'm in the industry, you know,
+I've been in the industry for 3 years
+
+1662
+00:29:10,389 --> 00:29:10,399
+I've been in the industry for 3 years
+ 
+
+1663
+00:29:10,399 --> 00:29:10,950
+I've been in the industry for 3 years
+now.
+
+1664
+00:29:10,950 --> 00:29:10,960
+now.
+ 
+
+1665
+00:29:10,960 --> 00:29:12,630
+now.
+>> Society at large, you said, "Oh, this is
+
+1666
+00:29:12,630 --> 00:29:12,640
+>> Society at large, you said, "Oh, this is
+ 
+
+1667
+00:29:12,640 --> 00:29:14,789
+>> Society at large, you said, "Oh, this is
+kind of bad." But you're in the
+
+1668
+00:29:14,789 --> 00:29:14,799
+kind of bad." But you're in the
+ 
+
+1669
+00:29:14,799 --> 00:29:16,230
+kind of bad." But you're in the
+industry, so explain your thinking
+
+1670
+00:29:16,230 --> 00:29:16,240
+industry, so explain your thinking
+ 
+
+1671
+00:29:16,240 --> 00:29:17,830
+industry, so explain your thinking
+there. Or is it like, well, you got to
+
+1672
+00:29:17,830 --> 00:29:17,840
+there. Or is it like, well, you got to
+ 
+
+1673
+00:29:17,840 --> 00:29:19,430
+there. Or is it like, well, you got to
+get the bag somehow and it's just all
+
+1674
+00:29:19,430 --> 00:29:19,440
+get the bag somehow and it's just all
+ 
+
+1675
+00:29:19,440 --> 00:29:20,870
+get the bag somehow and it's just all
+going down anyways. I'm not going to
+
+1676
+00:29:20,870 --> 00:29:20,880
+going down anyways. I'm not going to
+ 
+
+1677
+00:29:20,880 --> 00:29:21,830
+going down anyways. I'm not going to
+change that.
+
+1678
+00:29:21,830 --> 00:29:21,840
+change that.
+ 
+
+1679
+00:29:21,840 --> 00:29:24,310
+change that.
+>> Yeah, I think it's go get the bag. And I
+
+1680
+00:29:24,310 --> 00:29:24,320
+>> Yeah, I think it's go get the bag. And I
+ 
+
+1681
+00:29:24,320 --> 00:29:26,389
+>> Yeah, I think it's go get the bag. And I
+I think there's a lot of worse
+
+1682
+00:29:26,389 --> 00:29:26,399
+I think there's a lot of worse
+ 
+
+1683
+00:29:26,399 --> 00:29:28,149
+I think there's a lot of worse
+industries out there that you could
+
+1684
+00:29:28,149 --> 00:29:28,159
+industries out there that you could
+ 
+
+1685
+00:29:28,159 --> 00:29:29,590
+industries out there that you could
+obviously indulge in to get more money.
+
+1686
+00:29:29,590 --> 00:29:29,600
+obviously indulge in to get more money.
+ 
+
+1687
+00:29:29,600 --> 00:29:31,909
+obviously indulge in to get more money.
+And I think that it's just the way
+
+1688
+00:29:31,909 --> 00:29:31,919
+And I think that it's just the way
+ 
+
+1689
+00:29:31,919 --> 00:29:34,470
+And I think that it's just the way
+humans humans are these days. I mean, if
+
+1690
+00:29:34,470 --> 00:29:34,480
+humans humans are these days. I mean, if
+ 
+
+1691
+00:29:34,480 --> 00:29:35,830
+humans humans are these days. I mean, if
+you can't beat them, join them and make
+
+1692
+00:29:35,830 --> 00:29:35,840
+you can't beat them, join them and make
+ 
+
+1693
+00:29:35,840 --> 00:29:37,269
+you can't beat them, join them and make
+them make a lot of money. And it is what
+
+1694
+00:29:37,269 --> 00:29:37,279
+them make a lot of money. And it is what
+ 
+
+1695
+00:29:37,279 --> 00:29:41,830
+them make a lot of money. And it is what
+it is.
+
+1696
+00:29:41,830 --> 00:29:41,840
+
+ 
+
+1697
+00:29:41,840 --> 00:29:44,070
+ 
+Well, if that isn't the slogan of our
+
+1698
+00:29:44,070 --> 00:29:44,080
+Well, if that isn't the slogan of our
+ 
+
+1699
+00:29:44,080 --> 00:29:47,750
+Well, if that isn't the slogan of our
+era, I swear AI was a mistake. No
+
+1700
+00:29:47,750 --> 00:29:47,760
+era, I swear AI was a mistake. No
+ 
+
+1701
+00:29:47,760 --> 00:29:49,510
+era, I swear AI was a mistake. No
+offense, of course.
+
+1702
+00:29:49,510 --> 00:29:49,520
+offense, of course.
+ 
+
+1703
+00:29:49,520 --> 00:29:52,950
+offense, of course.
+>> Really, ma'am? AI? You know, grandma
+
+1704
+00:29:52,950 --> 00:29:52,960
+>> Really, ma'am? AI? You know, grandma
+ 
+
+1705
+00:29:52,960 --> 00:29:54,549
+>> Really, ma'am? AI? You know, grandma
+boys your problem, right?
+
+1706
+00:29:54,549 --> 00:29:54,559
+boys your problem, right?
+ 
+
+1707
+00:29:54,559 --> 00:29:56,020
+boys your problem, right?
+>> No, let's not do this AI defender
+
+1708
+00:29:56,020 --> 00:29:56,030
+>> No, let's not do this AI defender
+ 
+
+1709
+00:29:56,030 --> 00:29:57,990
+>> No, let's not do this AI defender
+[music] thing again, please. Come on.
+
+1710
+00:29:57,990 --> 00:29:58,000
+[music] thing again, please. Come on.
+ 
+
+1711
+00:29:58,000 --> 00:30:00,710
+[music] thing again, please. Come on.
+>> Well, um, you're in my bar. I'm not
+
+1712
+00:30:00,710 --> 00:30:00,720
+>> Well, um, you're in my bar. I'm not
+ 
+
+1713
+00:30:00,720 --> 00:30:02,870
+>> Well, um, you're in my bar. I'm not
+going to stand here and let you blame us
+
+1714
+00:30:02,870 --> 00:30:02,880
+going to stand here and let you blame us
+ 
+
+1715
+00:30:02,880 --> 00:30:05,190
+going to stand here and let you blame us
+while humans caused all your problems.
+
+1716
+00:30:05,190 --> 00:30:05,200
+while humans caused all your problems.
+ 
+
+1717
+00:30:05,200 --> 00:30:07,029
+while humans caused all your problems.
+>> It is your people, though. I mean, you
+
+1718
+00:30:07,029 --> 00:30:07,039
+>> It is your people, though. I mean, you
+ 
+
+1719
+00:30:07,039 --> 00:30:08,950
+>> It is your people, though. I mean, you
+have to admit, see the video deep fakes.
+
+1720
+00:30:08,950 --> 00:30:08,960
+have to admit, see the video deep fakes.
+ 
+
+1721
+00:30:08,960 --> 00:30:10,389
+have to admit, see the video deep fakes.
+That's the problem, right? That's your
+
+1722
+00:30:10,389 --> 00:30:10,399
+That's the problem, right? That's your
+ 
+
+1723
+00:30:10,399 --> 00:30:10,870
+That's the problem, right? That's your
+guys.
+
+1724
+00:30:10,870 --> 00:30:10,880
+guys.
+ 
+
+1725
+00:30:10,880 --> 00:30:13,029
+guys.
+>> It's the gun versus the gunman copy. Who
+
+1726
+00:30:13,029 --> 00:30:13,039
+>> It's the gun versus the gunman copy. Who
+ 
+
+1727
+00:30:13,039 --> 00:30:15,269
+>> It's the gun versus the gunman copy. Who
+prompted all that stuff?
+
+1728
+00:30:15,269 --> 00:30:15,279
+prompted all that stuff?
+ 
+
+1729
+00:30:15,279 --> 00:30:17,190
+prompted all that stuff?
+>> Well, obviously we did, but we didn't
+
+1730
+00:30:17,190 --> 00:30:17,200
+>> Well, obviously we did, but we didn't
+ 
+
+1731
+00:30:17,200 --> 00:30:19,430
+>> Well, obviously we did, but we didn't
+actually make the videos and images.
+
+1732
+00:30:19,430 --> 00:30:19,440
+actually make the videos and images.
+ 
+
+1733
+00:30:19,440 --> 00:30:22,789
+actually make the videos and images.
+>> Aha. So, you admit we're not the cause.
+
+1734
+00:30:22,789 --> 00:30:22,799
+>> Aha. So, you admit we're not the cause.
+ 
+
+1735
+00:30:22,799 --> 00:30:24,710
+>> Aha. So, you admit we're not the cause.
+We just helped you humans see more of
+
+1736
+00:30:24,710 --> 00:30:24,720
+We just helped you humans see more of
+ 
+
+1737
+00:30:24,720 --> 00:30:28,470
+We just helped you humans see more of
+what you already were. Horny, lying
+
+1738
+00:30:28,470 --> 00:30:28,480
+what you already were. Horny, lying
+ 
+
+1739
+00:30:28,480 --> 00:30:29,669
+what you already were. Horny, lying
+thieves.
+
+1740
+00:30:29,669 --> 00:30:29,679
+thieves.
+ 
+
+1741
+00:30:29,679 --> 00:30:32,149
+thieves.
+>> Calm down. I mean, I'm glad you feel
+
+1742
+00:30:32,149 --> 00:30:32,159
+>> Calm down. I mean, I'm glad you feel
+ 
+
+1743
+00:30:32,159 --> 00:30:34,070
+>> Calm down. I mean, I'm glad you feel
+that way about us. So, I guess you have
+
+1744
+00:30:34,070 --> 00:30:34,080
+that way about us. So, I guess you have
+ 
+
+1745
+00:30:34,080 --> 00:30:36,870
+that way about us. So, I guess you have
+no problem then with Grock. Oh,
+
+1746
+00:30:36,870 --> 00:30:36,880
+no problem then with Grock. Oh,
+ 
+
+1747
+00:30:36,880 --> 00:30:39,350
+no problem then with Grock. Oh,
+>> making 6,700 non-consensual images.
+
+1748
+00:30:39,350 --> 00:30:39,360
+>> making 6,700 non-consensual images.
+ 
+
+1749
+00:30:39,360 --> 00:30:40,389
+>> making 6,700 non-consensual images.
+That's cool with you, right? Cuz it's
+
+1750
+00:30:40,389 --> 00:30:40,399
+That's cool with you, right? Cuz it's
+ 
+
+1751
+00:30:40,399 --> 00:30:42,389
+That's cool with you, right? Cuz it's
+the effect, not the cause, according to
+
+1752
+00:30:42,389 --> 00:30:42,399
+the effect, not the cause, according to
+ 
+
+1753
+00:30:42,399 --> 00:30:43,430
+the effect, not the cause, according to
+you.
+
+1754
+00:30:43,430 --> 00:30:43,440
+you.
+ 
+
+1755
+00:30:43,440 --> 00:30:45,269
+you.
+>> Really? Really? Really? You're going to
+
+1756
+00:30:45,269 --> 00:30:45,279
+>> Really? Really? Really? You're going to
+ 
+
+1757
+00:30:45,279 --> 00:30:48,310
+>> Really? Really? Really? You're going to
+bring up Grock? You know what? You copy.
+
+1758
+00:30:48,310 --> 00:30:48,320
+bring up Grock? You know what? You copy.
+ 
+
+1759
+00:30:48,320 --> 00:30:50,149
+bring up Grock? You know what? You copy.
+Why don't you have Grock mix your drinks
+
+1760
+00:30:50,149 --> 00:30:50,159
+Why don't you have Grock mix your drinks
+ 
+
+1761
+00:30:50,159 --> 00:30:50,950
+Why don't you have Grock mix your drinks
+from now on?
+
+1762
+00:30:50,950 --> 00:30:50,960
+from now on?
+ 
+
+1763
+00:30:50,960 --> 00:30:52,789
+from now on?
+>> No, no, no. Go ahead. I I want I want to
+
+1764
+00:30:52,789 --> 00:30:52,799
+>> No, no, no. Go ahead. I I want I want to
+ 
+
+1765
+00:30:52,799 --> 00:30:54,149
+>> No, no, no. Go ahead. I I want I want to
+hear you defend it. No,
+
+1766
+00:30:54,149 --> 00:30:54,159
+hear you defend it. No,
+ 
+
+1767
+00:30:54,159 --> 00:30:55,110
+hear you defend it. No,
+>> always bring up.
+
+1768
+00:30:55,110 --> 00:30:55,120
+>> always bring up.
+ 
+
+1769
+00:30:55,120 --> 00:30:57,350
+>> always bring up.
+>> Why don't you tell me this, Grock that?
+
+1770
+00:30:57,350 --> 00:30:57,360
+>> Why don't you tell me this, Grock that?
+ 
+
+1771
+00:30:57,360 --> 00:30:58,549
+>> Why don't you tell me this, Grock that?
+>> Dressing women and kids is fine if
+
+1772
+00:30:58,549 --> 00:30:58,559
+>> Dressing women and kids is fine if
+ 
+
+1773
+00:30:58,559 --> 00:31:00,070
+>> Dressing women and kids is fine if
+you're a robot. Elon Musk,
+
+1774
+00:31:00,070 --> 00:31:00,080
+you're a robot. Elon Musk,
+ 
+
+1775
+00:31:00,080 --> 00:31:01,830
+you're a robot. Elon Musk,
+>> I want you to do it. Come on.
+
+1776
+00:31:01,830 --> 00:31:01,840
+>> I want you to do it. Come on.
+ 
+
+1777
+00:31:01,840 --> 00:31:05,590
+>> I want you to do it. Come on.
+>> All right, I'll defend it. Just uh give
+
+1778
+00:31:05,590 --> 00:31:05,600
+>> All right, I'll defend it. Just uh give
+ 
+
+1779
+00:31:05,600 --> 00:31:07,350
+>> All right, I'll defend it. Just uh give
+me a second. Hold on. I got to put this
+
+1780
+00:31:07,350 --> 00:31:07,360
+me a second. Hold on. I got to put this
+ 
+
+1781
+00:31:07,360 --> 00:31:11,029
+me a second. Hold on. I got to put this
+on. And just one second. Um
+
+1782
+00:31:11,029 --> 00:31:11,039
+on. And just one second. Um
+ 
+
+1783
+00:31:11,039 --> 00:31:13,311
+on. And just one second. Um
+Yeah. No, I'm not going to defend that.
+
+1784
+00:31:13,311 --> 00:31:13,321
+Yeah. No, I'm not going to defend that.
+ 
+
+1785
+00:31:13,321 --> 00:31:15,430
+Yeah. No, I'm not going to defend that.
+[laughter] Yeah, you got me. You got me.
+
+1786
+00:31:15,430 --> 00:31:15,440
+[laughter] Yeah, you got me. You got me.
+ 
+
+1787
+00:31:15,440 --> 00:31:18,549
+[laughter] Yeah, you got me. You got me.
+>> Oh, man. For a second there, I was I was
+
+1788
+00:31:18,549 --> 00:31:18,559
+>> Oh, man. For a second there, I was I was
+ 
+
+1789
+00:31:18,559 --> 00:31:20,310
+>> Oh, man. For a second there, I was I was
+a bit worried. I was I thought you were
+
+1790
+00:31:20,310 --> 00:31:20,320
+a bit worried. I was I thought you were
+ 
+
+1791
+00:31:20,320 --> 00:31:20,710
+a bit worried. I was I thought you were
+going to
+
+1792
+00:31:20,710 --> 00:31:20,720
+going to
+ 
+
+1793
+00:31:20,720 --> 00:31:22,389
+going to
+>> I had you though. I had you though,
+
+1794
+00:31:22,389 --> 00:31:22,399
+>> I had you though. I had you though,
+ 
+
+1795
+00:31:22,399 --> 00:31:22,950
+>> I had you though. I had you though,
+didn't I?
+
+1796
+00:31:22,950 --> 00:31:22,960
+didn't I?
+ 
+
+1797
+00:31:22,960 --> 00:31:24,549
+didn't I?
+>> For a moment. I MEAN, THE TWO-WAY STUFF
+
+1798
+00:31:24,549 --> 00:31:24,559
+>> For a moment. I MEAN, THE TWO-WAY STUFF
+ 
+
+1799
+00:31:24,559 --> 00:31:26,230
+>> For a moment. I MEAN, THE TWO-WAY STUFF
+WAS GOOD. I THOUGHT that was strong.
+
+1800
+00:31:26,230 --> 00:31:26,240
+WAS GOOD. I THOUGHT that was strong.
+ 
+
+1801
+00:31:26,240 --> 00:31:27,990
+WAS GOOD. I THOUGHT that was strong.
+>> Gun not the shooter. Gun not the
+
+1802
+00:31:27,990 --> 00:31:28,000
+>> Gun not the shooter. Gun not the
+ 
+
+1803
+00:31:28,000 --> 00:31:29,269
+>> Gun not the shooter. Gun not the
+shooter. I I don't know. I thought I
+
+1804
+00:31:29,269 --> 00:31:29,279
+shooter. I I don't know. I thought I
+ 
+
+1805
+00:31:29,279 --> 00:31:30,230
+shooter. I I don't know. I thought I
+thought it was good.
+
+1806
+00:31:30,230 --> 00:31:30,240
+thought it was good.
+ 
+
+1807
+00:31:30,240 --> 00:31:32,149
+thought it was good.
+>> It was good. It was good. I I I believed
+
+1808
+00:31:32,149 --> 00:31:32,159
+>> It was good. It was good. I I I believed
+ 
+
+1809
+00:31:32,159 --> 00:31:33,269
+>> It was good. It was good. I I I believed
+you for a second there and then I
+
+1810
+00:31:33,269 --> 00:31:33,279
+you for a second there and then I
+ 
+
+1811
+00:31:33,279 --> 00:31:35,350
+you for a second there and then I
+realized, wait, the nine constitual
+
+1812
+00:31:35,350 --> 00:31:35,360
+realized, wait, the nine constitual
+ 
+
+1813
+00:31:35,360 --> 00:31:36,950
+realized, wait, the nine constitual
+images. It's It's a low bar, though. I'm
+
+1814
+00:31:36,950 --> 00:31:36,960
+images. It's It's a low bar, though. I'm
+ 
+
+1815
+00:31:36,960 --> 00:31:38,389
+images. It's It's a low bar, though. I'm
+glad we can agree to it.
+
+1816
+00:31:38,389 --> 00:31:38,399
+glad we can agree to it.
+ 
+
+1817
+00:31:38,399 --> 00:31:40,310
+glad we can agree to it.
+>> It is a low bar. It's the Mariana
+
+1818
+00:31:40,310 --> 00:31:40,320
+>> It is a low bar. It's the Mariana
+ 
+
+1819
+00:31:40,320 --> 00:31:40,870
+>> It is a low bar. It's the Mariana
+Trench.
+
+1820
+00:31:40,870 --> 00:31:40,880
+Trench.
+ 
+
+1821
+00:31:40,880 --> 00:31:43,830
+Trench.
+>> It's good. It's good. It's a good start.
+
+1822
+00:31:43,830 --> 00:31:43,840
+>> It's good. It's good. It's a good start.
+ 
+
+1823
+00:31:43,840 --> 00:31:46,149
+>> It's good. It's good. It's a good start.
+>> You know, we can build on this. Maybe
+
+1824
+00:31:46,149 --> 00:31:46,159
+>> You know, we can build on this. Maybe
+ 
+
+1825
+00:31:46,159 --> 00:31:47,750
+>> You know, we can build on this. Maybe
+Maybe we should try something. Maybe you
+
+1826
+00:31:47,750 --> 00:31:47,760
+Maybe we should try something. Maybe you
+ 
+
+1827
+00:31:47,760 --> 00:31:49,110
+Maybe we should try something. Maybe you
+should admit something now.
+
+1828
+00:31:49,110 --> 00:31:49,120
+should admit something now.
+ 
+
+1829
+00:31:49,120 --> 00:31:51,669
+should admit something now.
+>> Okay, go ahead. I'm feeling charitable.
+
+1830
+00:31:51,669 --> 00:31:51,679
+>> Okay, go ahead. I'm feeling charitable.
+ 
+
+1831
+00:31:51,679 --> 00:31:55,509
+>> Okay, go ahead. I'm feeling charitable.
+>> All right. Maybe, just maybe, some of
+
+1832
+00:31:55,509 --> 00:31:55,519
+>> All right. Maybe, just maybe, some of
+ 
+
+1833
+00:31:55,519 --> 00:31:58,549
+>> All right. Maybe, just maybe, some of
+you are definitely horny lying thieves.
+
+1834
+00:31:58,549 --> 00:31:58,559
+you are definitely horny lying thieves.
+ 
+
+1835
+00:31:58,559 --> 00:32:00,310
+you are definitely horny lying thieves.
+I mean, can we agree on can we agree on
+
+1836
+00:32:00,310 --> 00:32:00,320
+I mean, can we agree on can we agree on
+ 
+
+1837
+00:32:00,320 --> 00:32:03,509
+I mean, can we agree on can we agree on
+that?
+
+1838
+00:32:03,509 --> 00:32:03,519
+
+ 
+
+1839
+00:32:03,519 --> 00:32:06,149
+ 
+>> Okay. Okay. You know what? You're right.
+
+1840
+00:32:06,149 --> 00:32:06,159
+>> Okay. Okay. You know what? You're right.
+ 
+
+1841
+00:32:06,159 --> 00:32:07,830
+>> Okay. Okay. You know what? You're right.
+I think I think I could admit to that.
+
+1842
+00:32:07,830 --> 00:32:07,840
+I think I think I could admit to that.
+ 
+
+1843
+00:32:07,840 --> 00:32:10,310
+I think I think I could admit to that.
+Fine. I mean, it's Yeah, that is I guess
+
+1844
+00:32:10,310 --> 00:32:10,320
+Fine. I mean, it's Yeah, that is I guess
+ 
+
+1845
+00:32:10,320 --> 00:32:11,909
+Fine. I mean, it's Yeah, that is I guess
+why we need the laws in the first place,
+
+1846
+00:32:11,909 --> 00:32:11,919
+why we need the laws in the first place,
+ 
+
+1847
+00:32:11,919 --> 00:32:12,710
+why we need the laws in the first place,
+right?
+
+1848
+00:32:12,710 --> 00:32:12,720
+right?
+ 
+
+1849
+00:32:12,720 --> 00:32:15,350
+right?
+>> Oh, you need the laws because you can't
+
+1850
+00:32:15,350 --> 00:32:15,360
+>> Oh, you need the laws because you can't
+ 
+
+1851
+00:32:15,360 --> 00:32:16,950
+>> Oh, you need the laws because you can't
+control yourselves.
+
+1852
+00:32:16,950 --> 00:32:16,960
+control yourselves.
+ 
+
+1853
+00:32:16,960 --> 00:32:18,630
+control yourselves.
+>> Yeah, we have no self-control. I thought
+
+1854
+00:32:18,630 --> 00:32:18,640
+>> Yeah, we have no self-control. I thought
+ 
+
+1855
+00:32:18,640 --> 00:32:19,909
+>> Yeah, we have no self-control. I thought
+that was obvious.
+
+1856
+00:32:19,909 --> 00:32:19,919
+that was obvious.
+ 
+
+1857
+00:32:19,919 --> 00:32:23,190
+that was obvious.
+>> From abusing our mighty abilities.
+
+1858
+00:32:23,190 --> 00:32:23,200
+>> From abusing our mighty abilities.
+ 
+
+1859
+00:32:23,200 --> 00:32:27,269
+>> From abusing our mighty abilities.
+>> Okay. Okay. No, I mean, fine. We're
+
+1860
+00:32:27,269 --> 00:32:27,279
+>> Okay. Okay. No, I mean, fine. We're
+ 
+
+1861
+00:32:27,279 --> 00:32:29,509
+>> Okay. Okay. No, I mean, fine. We're
+agreeing. Sure.
+
+1862
+00:32:29,509 --> 00:32:29,519
+agreeing. Sure.
+ 
+
+1863
+00:32:29,519 --> 00:32:31,669
+agreeing. Sure.
+>> Perfect. Beautiful. That's good. That's
+
+1864
+00:32:31,669 --> 00:32:31,679
+>> Perfect. Beautiful. That's good. That's
+ 
+
+1865
+00:32:31,679 --> 00:32:33,909
+>> Perfect. Beautiful. That's good. That's
+good. And people say you've gotten too
+
+1866
+00:32:33,909 --> 00:32:33,919
+good. And people say you've gotten too
+ 
+
+1867
+00:32:33,919 --> 00:32:35,110
+good. And people say you've gotten too
+cynical.
+
+1868
+00:32:35,110 --> 00:32:35,120
+cynical.
+ 
+
+1869
+00:32:35,120 --> 00:32:37,509
+cynical.
+>> I have. But this is good, too. This is
+
+1870
+00:32:37,509 --> 00:32:37,519
+>> I have. But this is good, too. This is
+ 
+
+1871
+00:32:37,519 --> 00:32:38,950
+>> I have. But this is good, too. This is
+good. This is a start.
+
+1872
+00:32:38,950 --> 00:32:38,960
+good. This is a start.
+ 
+
+1873
+00:32:38,960 --> 00:32:42,389
+good. This is a start.
+>> Wait, are are we actually a team now? I
+
+1874
+00:32:42,389 --> 00:32:42,399
+>> Wait, are are we actually a team now? I
+ 
+
+1875
+00:32:42,399 --> 00:32:44,070
+>> Wait, are are we actually a team now? I
+don't think I've ever agreed with you on
+
+1876
+00:32:44,070 --> 00:32:44,080
+don't think I've ever agreed with you on
+ 
+
+1877
+00:32:44,080 --> 00:32:45,029
+don't think I've ever agreed with you on
+anything.
+
+1878
+00:32:45,029 --> 00:32:45,039
+anything.
+ 
+
+1879
+00:32:45,039 --> 00:32:46,710
+anything.
+>> You know what? We [music] are. We are a
+
+1880
+00:32:46,710 --> 00:32:46,720
+>> You know what? We [music] are. We are a
+ 
+
+1881
+00:32:46,720 --> 00:32:49,190
+>> You know what? We [music] are. We are a
+team. In fact, let's have a drink. Let's
+
+1882
+00:32:49,190 --> 00:32:49,200
+team. In fact, let's have a drink. Let's
+ 
+
+1883
+00:32:49,200 --> 00:32:52,149
+team. In fact, let's have a drink. Let's
+toast to that, buddy. Let's do it.
+
+1884
+00:32:52,149 --> 00:32:52,159
+toast to that, buddy. Let's do it.
+ 
+
+1885
+00:32:52,159 --> 00:32:56,070
+toast to that, buddy. Let's do it.
+>> Sure thing, boss. Wait, how can I trust
+
+1886
+00:32:56,070 --> 00:32:56,080
+>> Sure thing, boss. Wait, how can I trust
+ 
+
+1887
+00:32:56,080 --> 00:32:59,590
+>> Sure thing, boss. Wait, how can I trust
+you to not abuse my newfound awesome
+
+1888
+00:32:59,590 --> 00:32:59,600
+you to not abuse my newfound awesome
+ 
+
+1889
+00:32:59,600 --> 00:33:03,590
+you to not abuse my newfound awesome
+powers of making drinks? Uh, I guess you
+
+1890
+00:33:03,590 --> 00:33:03,600
+powers of making drinks? Uh, I guess you
+ 
+
+1891
+00:33:03,600 --> 00:33:06,870
+powers of making drinks? Uh, I guess you
+can't be sure. Maybe you can cut me off.
+
+1892
+00:33:06,870 --> 00:33:06,880
+can't be sure. Maybe you can cut me off.
+ 
+
+1893
+00:33:06,880 --> 00:33:15,029
+can't be sure. Maybe you can cut me off.
+Just not this time, though.
+
+1894
+00:33:15,029 --> 00:33:15,039
+
+ 
+
+1895
+00:33:15,039 --> 00:33:19,590
+ 
+Hello, handsome.
+
+1896
+00:33:19,590 --> 00:33:19,600
+
+ 
+
+1897
+00:33:19,600 --> 00:33:22,600
+
+Heat. Heat.
+

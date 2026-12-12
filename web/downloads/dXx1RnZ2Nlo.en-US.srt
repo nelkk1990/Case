@@ -1,0 +1,1622 @@
+1
+00:00:00,000 --> 00:00:00,383
+WE GOT IT!
+
+2
+00:00:00,383 --> 00:00:01,233
+WE GOT IT!
+no way
+
+3
+00:00:01,233 --> 00:00:01,716
+WE GOT IT!
+
+4
+00:00:01,716 --> 00:00:02,666
+OH MY GOD!
+
+5
+00:00:02,666 --> 00:00:04,200
+$243 MILLION 
+
+6
+00:00:04,200 --> 00:00:05,133
+YOU KNOW…
+
+7
+00:00:05,133 --> 00:00:06,583
+HOW MUCH MONEY THAT IS?!
+
+8
+00:00:26,966 --> 00:00:31,083
+It's the 19th of August, 2024,
+the day a group of young adults
+
+9
+00:00:31,083 --> 00:00:33,983
+carried out one of the largest
+crypto heists ever recorded.
+
+10
+00:00:33,983 --> 00:00:35,916
+20 year old Malone Lam,
+
+11
+00:00:35,916 --> 00:00:37,966
+18 year old Veer Chetal,
+
+12
+00:00:37,966 --> 00:00:40,266
+21 year old Jeandiel Serrano,
+
+13
+00:00:40,266 --> 00:00:41,866
+Danish Khan, and Chen.
+
+14
+00:00:41,866 --> 00:00:44,333
+These kids targeted
+a single Genesis creditor
+
+15
+00:00:44,333 --> 00:00:46,116
+who had no idea
+they were about to lose
+
+16
+00:00:46,116 --> 00:00:49,466
+a staggering $230 million
+worth of Bitcoin.
+
+17
+00:00:49,466 --> 00:00:50,850
+But how did they pull it off?
+
+18
+00:00:50,850 --> 00:00:53,733
+Were they expert hackers
+with advanced coding skills?
+
+19
+00:00:53,733 --> 00:00:56,299
+Well... it was much simpler
+than it seems.
+
+20
+00:00:56,299 --> 00:00:58,683
+These scammers did
+something very clever,
+
+21
+00:00:58,683 --> 00:01:00,883
+they hacked into
+basic human nature.
+
+22
+00:01:06,433 --> 00:01:09,616
+It all began with a phone call,
+a seemingly harmless contact
+
+23
+00:01:09,616 --> 00:01:10,716
+from "Google Support".
+
+24
+00:01:10,716 --> 00:01:12,750
+But this call wasn't
+from Google at all.
+
+25
+00:01:12,750 --> 00:01:15,833
+Using a spoofed number,
+Veer Chetal, also known as "Wiz",
+
+26
+00:01:15,833 --> 00:01:18,000
+convinced the victim
+that their personal accounts
+
+27
+00:01:18,000 --> 00:01:19,166
+had been compromised.
+
+28
+00:01:19,166 --> 00:01:20,700
+With this false sense of urgency,
+
+29
+00:01:20,700 --> 00:01:23,266
+he gained access to
+the victim's Gmail and iCloud,
+
+30
+00:01:23,266 --> 00:01:25,466
+where he gathered
+key security information.
+
+31
+00:01:25,466 --> 00:01:28,599
+Another call followed,
+this time from Jeandiel Serrano,
+
+32
+00:01:28,599 --> 00:01:30,966
+a.k.a. "Box",
+claiming to be a representative
+
+33
+00:01:30,966 --> 00:01:33,516
+from Gemini,
+the crypto exchange the victim used.
+
+34
+00:01:33,516 --> 00:01:36,849
+The victim was tricked into believing
+their account was under attack.
+
+35
+00:01:36,849 --> 00:01:39,333
+Under pressure and convinced
+they needed to act fast,
+
+36
+00:01:39,333 --> 00:01:42,366
+the victim reset their
+two-factor authentication (2FA) settings,
+
+37
+00:01:42,366 --> 00:01:43,883
+giving the thieves
+the access they needed
+
+38
+00:01:43,883 --> 00:01:46,933
+to take control of the Gemini account,
+quickly sending funds
+
+39
+00:01:46,933 --> 00:01:48,266
+to a compromised wallet.
+
+40
+00:01:48,266 --> 00:01:51,616
+The situation was spiraling,
+but the victim had no idea.
+
+41
+00:01:51,616 --> 00:01:54,750
+When he was asked to use AnyDesk,
+a remote access software,
+
+42
+00:01:54,750 --> 00:01:57,250
+it seemed like just another step
+in securing their assets.
+
+43
+00:01:57,250 --> 00:01:59,383
+But in reality, it was the final blow.
+
+44
+00:01:59,383 --> 00:02:01,633
+As the victim unknowingly
+shared their screen,
+
+45
+00:02:01,633 --> 00:02:04,216
+the private keys to their
+Bitcoin wallet were exposed
+
+46
+00:02:04,216 --> 00:02:07,566
+and in just a few clicks,
+the digital fortune was transferred
+
+47
+00:02:07,566 --> 00:02:09,166
+into the hands of the thieves.
+
+48
+00:02:09,166 --> 00:02:10,216
+OMG!
+
+49
+00:02:10,216 --> 00:02:10,533
+WE GOT IT!
+
+50
+00:02:10,533 --> 00:02:11,333
+WE GOT IT!
+no way
+
+51
+00:02:11,333 --> 00:02:11,849
+WE GOT IT!
+
+52
+00:02:11,849 --> 00:02:13,300
+no f****** way
+
+53
+00:02:13,300 --> 00:02:13,783
+WE GOT IT!
+
+54
+00:02:13,783 --> 00:02:14,250
+WE GOT IT! x2
+
+55
+00:02:14,250 --> 00:02:15,333
+it's on the blockchain
+
+56
+00:02:15,333 --> 00:02:15,800
+it's on the blockchain bro
+
+57
+00:02:15,800 --> 00:02:16,599
+it's on the blockchain bro
+WE GOT IT!
+
+58
+00:02:16,599 --> 00:02:16,916
+OMG!
+
+59
+00:02:16,916 --> 00:02:18,750
+OMG!
+no f****** way *****
+
+60
+00:02:18,750 --> 00:02:19,483
+OMG!
+
+61
+00:02:19,966 --> 00:02:21,000
+OH MY GOD…
+
+62
+00:02:21,000 --> 00:02:23,199
+In a private video,
+they recorded their live reactions
+
+63
+00:02:23,199 --> 00:02:26,116
+to the successful transfer
+of 4,064 Bitcoins
+
+64
+00:02:26,116 --> 00:02:30,383
+valued at over $230 million at the time,
+clearly excited as they watched
+
+65
+00:02:30,383 --> 00:02:32,216
+the millions flow into their wallets.
+
+66
+00:02:32,216 --> 00:02:34,516
+How did they manage
+to pull off such a heist?
+
+67
+00:02:34,516 --> 00:02:37,833
+How could someone with that much wealth
+be deceived so easily?
+
+68
+00:02:37,833 --> 00:02:40,550
+And why would they record themselves
+in the act of committing
+
+69
+00:02:40,550 --> 00:02:41,699
+such a massive crime?
+
+70
+00:02:41,699 --> 00:02:44,183
+These are questions
+that might never be fully answered.
+
+71
+00:02:44,183 --> 00:02:46,900
+But one thing was clear:
+the money was now in the hands
+
+72
+00:02:46,900 --> 00:02:48,833
+of the criminals,
+and they knew their work
+
+73
+00:02:48,833 --> 00:02:49,766
+wasn't done yet.
+
+74
+00:02:49,766 --> 00:02:52,800
+Exactly seventeen minutes after,
+they quickly set about
+
+75
+00:02:52,800 --> 00:02:53,766
+laundering the money.
+
+76
+00:02:53,766 --> 00:02:56,449
+To make it harder for authorities
+to track the stolen crypto,
+
+77
+00:02:56,449 --> 00:02:58,766
+they split the Bitcoin
+into smaller amounts
+
+78
+00:02:58,766 --> 00:03:01,283
+and transferred it across
+15 different exchanges,
+
+79
+00:03:01,283 --> 00:03:03,516
+a common tactic
+known as "peel chains".
+
+80
+00:03:03,516 --> 00:03:07,033
+The idea was to break
+the large transactions into smaller ones,
+
+81
+00:03:07,033 --> 00:03:08,716
+making them harder to trace.
+
+82
+00:03:08,716 --> 00:03:12,633
+Bitcoin was swapped for Litecoin,
+Litecoin was swapped for Ethereum,
+
+83
+00:03:12,633 --> 00:03:14,683
+and Ethereum was swapped for Monero.
+
+84
+00:03:14,683 --> 00:03:18,099
+The process took several days,
+with constant swapping between
+
+85
+00:03:18,099 --> 00:03:21,400
+different currencies and exchanges,
+further obscuring the trail.
+
+86
+00:03:21,400 --> 00:03:23,216
+"Do the top right,
+the settings bar
+
+87
+00:03:24,500 --> 00:03:26,050
+settings
+No! Not that
+
+88
+00:03:26,050 --> 00:03:27,599
+Like the swap, swap settings
+
+89
+00:03:28,366 --> 00:03:28,816
+oh…
+
+90
+00:03:29,366 --> 00:03:30,349
+set custom recipient
+
+91
+00:03:31,683 --> 00:03:33,199
+No bro! What the hell?!
+
+92
+00:03:33,199 --> 00:03:34,083
+Do 998 (49.98 BTC)
+
+93
+00:03:34,083 --> 00:03:35,383
+Alright bro you're so horrible.
+
+94
+00:03:35,383 --> 00:03:36,216
+Alright bro you're so horrible.
+You can't.
+
+95
+00:03:36,216 --> 00:03:38,133
+Bro I'm clearly f****** busy Kalob
+
+96
+00:03:38,783 --> 00:03:39,933
+I'm planting a heist"
+
+97
+00:03:39,933 --> 00:03:43,583
+Soon enough, all the stolen money
+was now clean money ready to be spent
+
+98
+00:03:43,583 --> 00:03:45,400
+and the criminals didn't hold back.
+
+99
+00:03:45,400 --> 00:03:48,666
+The day before the heist even took place,
+they were already planning
+
+100
+00:03:48,666 --> 00:03:52,316
+on how to spend their fortune,
+sharing links with each other on Telegram
+
+101
+00:03:52,316 --> 00:03:55,050
+of expensive luxury clothes
+they wanted to purchase,
+
+102
+00:03:55,050 --> 00:03:58,116
+from brands like Louis Vuitton,
+Givenchy and Philipp Plein.
+
+103
+00:03:58,116 --> 00:04:00,199
+While most of the crew
+chose to play it safe,
+
+104
+00:04:00,199 --> 00:04:03,383
+keeping a low profile
+and resisting the temptation to splurge,
+
+105
+00:04:03,383 --> 00:04:05,716
+one man couldn't help but stand out.
+
+106
+00:04:05,716 --> 00:04:06,583
+His name?
+
+107
+00:04:06,583 --> 00:04:07,783
+Malone Lam…
+
+108
+00:04:14,533 --> 00:04:17,216
+Malone was based in LA,
+and the moment he got his hands
+
+109
+00:04:17,216 --> 00:04:19,533
+on the money,
+he wasted no time diving headfirst
+
+110
+00:04:19,533 --> 00:04:20,783
+into a luxurious lifestyle.
+
+111
+00:04:20,783 --> 00:04:23,233
+Everything he'd once watched
+wealthy people enjoy
+
+112
+00:04:23,233 --> 00:04:26,100
+was now within his reach,
+ready to become his new reality.
+
+113
+00:04:26,100 --> 00:04:27,800
+Nightclubs became his second home.
+
+114
+00:04:27,800 --> 00:04:31,050
+Almost every night, he hit the clubs,
+spending ridiculous amounts of money
+
+115
+00:04:31,050 --> 00:04:32,949
+on VIP sections and bottle services.
+
+116
+00:04:32,949 --> 00:04:37,416
+His bar tabs were unbelievable,
+some nights costing $265,000,
+
+117
+00:04:37,416 --> 00:04:40,683
+$300,000
+and even more than $500,000
+
+118
+00:04:40,683 --> 00:04:41,533
+in a single night!
+
+119
+00:04:41,533 --> 00:04:43,833
+If you were in one of those clubs,
+you couldn't miss him.
+
+120
+00:04:43,833 --> 00:04:45,116
+"Who the fuck is Malone ya'll
+
+121
+00:04:45,116 --> 00:04:46,933
+"Who the fuck is Malone ya'll
+Ay yo, Malone you're going real crazy
+
+122
+00:04:46,933 --> 00:04:48,000
+like is your birthday"
+
+123
+00:04:48,000 --> 00:04:51,033
+His name would be flashing on signs
+and DJs would shout his name,
+
+124
+00:04:51,033 --> 00:04:52,283
+giving him all the attention.
+
+125
+00:04:52,283 --> 00:04:53,316
+"Malone! Malone!
+
+126
+00:04:54,699 --> 00:04:57,716
+Malone! Send me bottles Malone!
+
+127
+00:04:57,716 --> 00:04:58,916
+Welcome home Malone
+
+128
+00:04:58,916 --> 00:05:00,750
+They just did $100,000
+
+129
+00:05:00,750 --> 00:05:02,866
+in bottles right now,
+pay attention!
+
+130
+00:05:02,866 --> 00:05:06,250
+Jesus f****** Malone
+this is next level s***
+
+131
+00:05:06,250 --> 00:05:08,149
+Malone we not stopping tonight?"
+
+132
+00:05:08,149 --> 00:05:11,533
+He quickly became everyone's favorite,
+because whenever he was around,
+
+133
+00:05:11,533 --> 00:05:13,033
+everyone got to drink for free.
+
+134
+00:05:13,033 --> 00:05:14,866
+He threw around cash like it was nothing.
+
+135
+00:05:14,866 --> 00:05:18,083
+One time, he even handed a DJ
+a massive 6-liter bottle
+
+136
+00:05:18,083 --> 00:05:20,833
+of Golden Ace of Spades champagne,
+which could cost anywhere
+
+137
+00:05:20,833 --> 00:05:23,183
+from $25,000 to $60,000.
+
+138
+00:05:23,183 --> 00:05:27,083
+Another time, he tipped a DJ $2,000
+and had all the unopened bottles
+
+139
+00:05:27,083 --> 00:05:29,016
+in the club sent straight to his house.
+
+140
+00:05:29,016 --> 00:05:32,216
+"He even tipped me $2,000
+when I tell you the amount
+
+141
+00:05:32,216 --> 00:05:35,416
+of bottles he sent me
+that I took home, brand new
+
+142
+00:05:35,416 --> 00:05:37,566
+everything's sealed, brand new"
+
+143
+00:05:37,566 --> 00:05:40,916
+But as fun as LA was,
+it still didn't feel like enough.
+
+144
+00:05:40,916 --> 00:05:44,850
+He craved more, more attention,
+more luxury, more extravagance.
+
+145
+00:05:44,850 --> 00:05:45,783
+So, what did he do?
+
+146
+00:05:45,783 --> 00:05:47,683
+He chartered a private jet to Miami.
+
+147
+00:05:47,683 --> 00:05:50,133
+There, he took his spending
+to a whole new level.
+
+148
+00:05:50,133 --> 00:05:52,949
+In Miami, Malone settled
+in a waterfront mansion.
+
+149
+00:05:52,949 --> 00:05:57,283
+This place wasn't just any house,
+it was a $10.5 million estate
+
+150
+00:05:57,283 --> 00:06:00,133
+with a $62,000 a month
+rental price tag.
+
+151
+00:06:00,133 --> 00:06:01,633
+This mansion was massive!
+
+152
+00:06:01,633 --> 00:06:06,216
+Covering over 8,500 square feet,
+with 25ft ceilings, 10 bedrooms
+
+153
+00:06:06,216 --> 00:06:07,800
+and a huge pool with a jacuzzi.
+
+154
+00:06:07,800 --> 00:06:11,050
+It had two big front gates
+and a garage with a spacious driveway
+
+155
+00:06:11,050 --> 00:06:13,350
+that was later filled
+with expensive super cars
+
+156
+00:06:13,350 --> 00:06:14,416
+and luxury vehicles.
+
+157
+00:06:14,416 --> 00:06:16,250
+Malone bought
+a black Mansory Ferrari SF90,
+
+158
+00:06:16,250 --> 00:06:18,383
+a white Lamborghini Urus,
+a fully kitted-out white
+
+159
+00:06:18,383 --> 00:06:20,516
+Mansory Lamborghini Urus
+with baby blue interior,
+
+160
+00:06:20,516 --> 00:06:23,800
+a matte black Lamborghini Revuelto,
+the new Porsche 911 GT3 RS,
+
+161
+00:06:23,800 --> 00:06:26,600
+the new Ferrari SUV in black,
+two Mercedes Benz G-Class,
+
+162
+00:06:26,600 --> 00:06:28,699
+one in Grey and one wrapped
+with matte black Camo,
+
+163
+00:06:28,699 --> 00:06:30,916
+a convertible matte black
+and pink Rolls-Royce Dawn,
+
+164
+00:06:30,916 --> 00:06:33,533
+a blue BMW *M3,
+another Lamborghini Revuelto
+
+165
+00:06:33,533 --> 00:06:35,516
+in matte gray,
+a blue Lamborghini Urus,
+
+166
+00:06:35,516 --> 00:06:37,933
+an all white wide-body kit
+Lamborghini Aventador SVJ
+
+167
+00:06:37,933 --> 00:06:39,966
+with Malone's name written
+on the bottom of the door,
+
+168
+00:06:39,966 --> 00:06:43,133
+a matte black Ferrari 812 Superfast,
+another Lamborghini Aventador SVJ
+
+169
+00:06:43,133 --> 00:06:43,666
+in blue,
+
+170
+00:06:43,666 --> 00:06:45,000
+A Pink Urus…
+
+171
+00:06:46,216 --> 00:06:49,416
+Which Malone originally bought
+as a gift for his ex girlfriend
+
+172
+00:06:49,416 --> 00:06:50,800
+to try to get her back…
+
+173
+00:06:51,333 --> 00:06:52,666
+But got rejected again…
+
+174
+00:06:55,083 --> 00:06:57,516
+a fully black carbon fiber
+McLaren 765LT,
+
+175
+00:06:57,516 --> 00:06:59,250
+a Blue Pagani Huayra,
+and many…
+
+176
+00:06:59,250 --> 00:06:59,966
+Many…
+
+177
+00:06:59,966 --> 00:07:01,183
+MANY MORE CARS…
+
+178
+00:07:01,183 --> 00:07:04,566
+If you didn't realize it by now,
+Malone was always rolling with fashion.
+
+179
+00:07:04,566 --> 00:07:07,783
+He rocked high-end designer pieces
+like Louis Vuitton and Givenchy.
+
+180
+00:07:07,783 --> 00:07:10,949
+His style was expensive,
+with the most expensive piece of clothing
+
+181
+00:07:10,949 --> 00:07:13,866
+being the Moncler Maya 70
+by Palm Angels Jacket
+
+182
+00:07:13,866 --> 00:07:16,333
+which alone costs $15,000 or more.
+
+183
+00:07:16,333 --> 00:07:18,633
+But after all this wasted money
+on clubs and cars,
+
+184
+00:07:18,633 --> 00:07:21,783
+Malone finally decided to invest
+his money in timeless pieces
+
+185
+00:07:21,783 --> 00:07:23,516
+that would hold their value over time.
+
+186
+00:07:23,516 --> 00:07:26,483
+Like these Cuban link chain bracelets
+filled with diamonds,
+
+187
+00:07:26,483 --> 00:07:29,149
+a Richard Mille covered in diamonds
+and a diamond ring
+
+188
+00:07:29,149 --> 00:07:30,433
+for each one of his fingers.
+
+189
+00:07:30,433 --> 00:07:32,183
+One Richard Mille
+wasn't enough of course,
+
+190
+00:07:32,183 --> 00:07:33,166
+so he bought multiple.
+
+191
+00:07:33,166 --> 00:07:34,850
+Even his glasses had diamonds…
+
+192
+00:07:34,850 --> 00:07:36,100
+"yo, don't take no video"
+
+193
+00:07:36,100 --> 00:07:38,883
+Malone wasn't just a millionaire
+obsessed with himself.
+
+194
+00:07:38,883 --> 00:07:41,366
+He had a generous side,
+often using his wealth
+
+195
+00:07:41,366 --> 00:07:42,850
+to give back to others in need…
+
+196
+00:07:42,850 --> 00:07:44,833
+He bought 5 Birkin Bags
+and gave them away
+
+197
+00:07:44,833 --> 00:07:46,033
+to random girls at the club.
+
+198
+00:07:46,033 --> 00:07:48,850
+One of these lucky ladies
+was a model named Olivia Allan.
+
+199
+00:07:48,850 --> 00:07:52,033
+"Guys, I can't even make this s*** up
+when I say that I just woke up
+
+200
+00:07:52,033 --> 00:07:53,250
+to a Birkin in my bedroom
+
+201
+00:07:54,066 --> 00:07:56,516
+because a man gave it to me
+in the club last night
+
+202
+00:07:57,583 --> 00:07:59,216
+this is your sign to go clubbing"
+
+203
+00:07:59,216 --> 00:08:01,300
+Another lucky lady,
+who got a Birkin Bag,
+
+204
+00:08:01,300 --> 00:08:03,266
+was famous TikTok Star Sky Bri…
+
+205
+00:08:03,266 --> 00:08:05,566
+"Me and my 2 girlfriends
+walk over to the section
+
+206
+00:08:05,566 --> 00:08:08,533
+and... this kid,
+I'm gonna refer to him as like a kid
+
+207
+00:08:08,533 --> 00:08:10,333
+I mean he was definitely
+over the age of 18
+
+208
+00:08:10,333 --> 00:08:14,116
+He looked pretty young, he...
+comes towards me and he's like,
+
+209
+00:08:14,116 --> 00:08:16,399
+I got this for you
+Um…"
+
+210
+00:08:16,399 --> 00:08:17,916
+She ended up saying
+she didn't like it.
+
+211
+00:08:17,916 --> 00:08:21,716
+"It's beautiful, but to be honest
+It's not really my style"
+
+212
+00:08:21,716 --> 00:08:24,183
+While Malone was busy
+making his name known,
+
+213
+00:08:24,183 --> 00:08:26,916
+flaunting his wealth at every turn,
+he was also drawing
+
+214
+00:08:26,916 --> 00:08:28,333
+the wrong kind of attention.
+
+215
+00:08:28,333 --> 00:08:31,233
+His outrageous spending,
+paired with his desire to be noticed,
+
+216
+00:08:31,233 --> 00:08:33,566
+made it easier for authorities
+and blockchain experts
+
+217
+00:08:33,566 --> 00:08:34,500
+to track him down.
+
+218
+00:08:34,500 --> 00:08:36,516
+Investigators,
+including prominent figures
+
+219
+00:08:36,516 --> 00:08:38,883
+like ZachXBT,
+were closely watching the flow
+
+220
+00:08:38,883 --> 00:08:41,549
+of the stolen funds,
+tracing each move as he splurged
+
+221
+00:08:41,549 --> 00:08:43,700
+on cars, clubs, and luxury items.
+
+222
+00:08:43,700 --> 00:08:45,683
+The more he spent,
+the more obvious it became
+
+223
+00:08:45,683 --> 00:08:48,033
+that his newfound fortune
+was linked to the heist,
+
+224
+00:08:48,033 --> 00:08:50,783
+and soon enough,
+the walls started closing in…
+
+225
+00:08:56,733 --> 00:08:59,600
+Malone thought he was untouchable,
+but behind the scenes,
+
+226
+00:08:59,600 --> 00:09:02,083
+law enforcement and experts
+like ZachXBT
+
+227
+00:09:02,083 --> 00:09:03,766
+were already connecting the dots.
+
+228
+00:09:03,766 --> 00:09:06,366
+Through his flashy spending,
+investigators tracked
+
+229
+00:09:06,366 --> 00:09:08,666
+large transactions linked
+to the stolen Bitcoin,
+
+230
+00:09:08,666 --> 00:09:11,633
+using blockchain analysis
+to map out the movement of funds.
+
+231
+00:09:11,633 --> 00:09:14,816
+What's more, both "Box" and "Wiz"
+slipped up during the process
+
+232
+00:09:14,816 --> 00:09:16,000
+of laundering the funds.
+
+233
+00:09:16,000 --> 00:09:19,266
+On several occasions,
+they accidentally linked the stolen funds
+
+234
+00:09:19,266 --> 00:09:20,649
+with their personal assets.
+
+235
+00:09:20,649 --> 00:09:22,883
+Wiz, for example,
+also leaked his full name
+
+236
+00:09:22,883 --> 00:09:26,233
+during a screen-recording,
+while Box reused deposit addresses,
+
+237
+00:09:26,233 --> 00:09:28,700
+making it easier to trace
+the funds back to them.
+
+238
+00:09:28,700 --> 00:09:31,183
+These mistakes, combined with
+recorded conversations
+
+239
+00:09:31,183 --> 00:09:33,450
+and digital footprints,
+painted a clear picture
+
+240
+00:09:33,450 --> 00:09:34,850
+of the criminals' activities.
+
+241
+00:09:34,850 --> 00:09:38,600
+By mid-September 2024,
+the FBI and other authorities
+
+242
+00:09:38,600 --> 00:09:40,350
+had gathered enough evidence to act.
+
+243
+00:09:40,350 --> 00:09:43,133
+On the 19th of September,
+federal agents raided
+
+244
+00:09:43,133 --> 00:09:44,483
+Malone's Miami mansion,
+
+245
+00:09:45,816 --> 00:09:48,250
+where he was arrested
+surrounded by all the luxuries
+
+246
+00:09:48,250 --> 00:09:49,833
+he had bought with the stolen fortune.
+
+247
+00:09:49,833 --> 00:09:52,916
+"We heard BOOM!
+and.. you know, we thought that
+
+248
+00:09:52,916 --> 00:09:55,100
+what's the shooting
+in the neighborhood?
+
+249
+00:09:55,100 --> 00:09:58,916
+and we saw a lot of police
+this was something
+
+250
+00:09:58,916 --> 00:10:00,866
+that never happened
+in the neighborhood.
+
+251
+00:10:00,866 --> 00:10:04,250
+Most of the time was a lot of party
+it was party
+
+252
+00:10:04,250 --> 00:10:06,366
+because I can hear it
+from my house, the music"
+
+253
+00:10:06,366 --> 00:10:07,716
+It was a stark contrast.
+
+254
+00:10:07,716 --> 00:10:10,283
+Malone, who had lived like a king
+for just a short while,
+
+255
+00:10:10,283 --> 00:10:12,450
+was now being led away in handcuffs.
+
+256
+00:10:12,450 --> 00:10:15,666
+Authorities were able to freeze
+over $9 million in stolen funds,
+
+257
+00:10:15,666 --> 00:10:18,466
+with $500,000 already
+returned to the victim.
+
+258
+00:10:18,466 --> 00:10:20,883
+However, a significant portion
+of the stolen money
+
+259
+00:10:20,883 --> 00:10:22,733
+remains in cryptocurrency wallets.
+
+260
+00:10:22,733 --> 00:10:26,100
+At the time of making this video,
+$21 million linked to Box
+
+261
+00:10:26,100 --> 00:10:29,583
+is still sitting in one wallet,
+while Veer Chetal, also known as Wiz,
+
+262
+00:10:29,583 --> 00:10:32,399
+has around $39 million
+tied up in his account.
+
+263
+00:10:32,399 --> 00:10:35,133
+Additionally, $4 million
+of Malone's funds
+
+264
+00:10:35,133 --> 00:10:36,966
+remain untouched in another wallet.
+
+265
+00:10:36,966 --> 00:10:38,700
+But what happened
+to everything else he bought?
+
+266
+00:10:38,700 --> 00:10:41,966
+The cars, the clubs, the private jets,
+and all that flashy stuff?
+
+267
+00:10:41,966 --> 00:10:45,750
+See, when a criminal buys luxury items,
+like cars, with stolen money
+
+268
+00:10:45,750 --> 00:10:48,000
+and later gets arrested,
+the government steps in
+
+269
+00:10:48,000 --> 00:10:49,683
+and seizes those assets
+through a process
+
+270
+00:10:49,683 --> 00:10:50,883
+called asset forfeiture.
+
+271
+00:10:50,883 --> 00:10:53,833
+This allows law enforcement
+to take control of anything purchased
+
+272
+00:10:53,833 --> 00:10:56,799
+with illegally obtained funds,
+such as cars, houses,
+
+273
+00:10:56,799 --> 00:10:58,000
+or expensive jewelry.
+
+274
+00:10:58,000 --> 00:11:01,216
+Once these assets are seized,
+they are usually put up for auction.
+
+275
+00:11:01,216 --> 00:11:03,299
+In many cases,
+dealerships or buyers,
+
+276
+00:11:03,299 --> 00:11:05,700
+including the same dealer
+who originally sold the cars,
+
+277
+00:11:05,700 --> 00:11:07,883
+can purchase them again,
+often at a lower price
+
+278
+00:11:07,883 --> 00:11:09,316
+than what they were initially sold for.
+
+279
+00:11:09,316 --> 00:11:11,100
+The money made
+from these auctions then,
+
+280
+00:11:11,100 --> 00:11:14,116
+is used in a couple of ways:
+a portion of it will go toward
+
+281
+00:11:14,116 --> 00:11:16,899
+compensating the victims of the crime,
+helping to recover
+
+282
+00:11:16,899 --> 00:11:19,850
+some of the stolen funds,
+while another portion could be used
+
+283
+00:11:19,850 --> 00:11:21,716
+to cover the costs
+of the investigation
+
+284
+00:11:21,716 --> 00:11:22,850
+and legal proceedings.
+
+285
+00:11:22,850 --> 00:11:26,216
+If the victim is lucky,
+he can get 50-65% back
+
+286
+00:11:26,216 --> 00:11:28,483
+after the auction
+and administrative fees,
+
+287
+00:11:28,483 --> 00:11:30,033
+the cut the investigators will get.
+
+288
+00:11:30,033 --> 00:11:32,916
+However, in Malone's case,
+three of the cars he purchased,
+
+289
+00:11:32,916 --> 00:11:35,666
+the Mansory Lamborghini Urus,
+the Lamborghini Revuelto
+
+290
+00:11:35,666 --> 00:11:39,216
+and the Porsche 911 GT3 RS,
+were later transported to LA
+
+291
+00:11:39,216 --> 00:11:40,083
+following his arrest.
+
+292
+00:11:40,083 --> 00:11:43,383
+These cars were spotted by Effspot,
+a popular YouTuber who is known
+
+293
+00:11:43,383 --> 00:11:45,483
+for his rare and expensive
+car spotting videos.
+
+294
+00:11:45,483 --> 00:11:48,066
+In this particular video,
+both the Revuelto and the Porsche
+
+295
+00:11:48,066 --> 00:11:51,133
+appeared with noticeable damage,
+the Revuelto had significant
+
+296
+00:11:51,133 --> 00:11:52,750
+front-end damage,
+while the Porsche
+
+297
+00:11:52,750 --> 00:11:55,166
+was dented in the rear,
+suggesting that the Revuelto
+
+298
+00:11:55,166 --> 00:11:56,783
+had likely rear-ended the Porsche.
+
+299
+00:11:56,783 --> 00:11:59,033
+This kind of damage
+would undoubtedly decrease the value
+
+300
+00:11:59,033 --> 00:12:00,649
+of these cars
+when they go to auction,
+
+301
+00:12:00,649 --> 00:12:03,383
+significantly reducing the amount
+the victim could recover.
+
+302
+00:12:03,383 --> 00:12:06,250
+The same process will apply
+to the clothes, jewelry, watches,
+
+303
+00:12:06,250 --> 00:12:08,233
+and designer glasses
+that Malone purchased.
+
+304
+00:12:08,233 --> 00:12:10,899
+These luxury items are likely
+to be seized by authorities
+
+305
+00:12:10,899 --> 00:12:13,366
+and auctioned off
+as part of the asset recovery process.
+
+306
+00:12:13,366 --> 00:12:15,683
+High-end watches,
+such as his Richard Mille pieces,
+
+307
+00:12:15,683 --> 00:12:17,649
+are particularly valuable
+and could bring in
+
+308
+00:12:17,649 --> 00:12:19,166
+significant amounts at auction.
+
+309
+00:12:19,166 --> 00:12:21,633
+While designer clothes
+typically depreciate in value,
+
+310
+00:12:21,633 --> 00:12:24,366
+Malone's expensive pieces
+will still hold enough worth
+
+311
+00:12:24,366 --> 00:12:26,233
+to help recover funds for the victim.
+
+312
+00:12:26,233 --> 00:12:29,366
+As for the wild spending in clubs,
+that money is pretty much gone.
+
+313
+00:12:29,366 --> 00:12:31,750
+When you blow $500,000
+in a single night
+
+314
+00:12:31,750 --> 00:12:35,649
+on bottle service and VIP sections,
+the clubs aren't held responsible
+
+315
+00:12:35,649 --> 00:12:38,049
+for giving it back,
+especially if they had no clue
+
+316
+00:12:38,049 --> 00:12:38,983
+the money was stolen.
+
+317
+00:12:38,983 --> 00:12:40,433
+Same goes for the private jets.
+
+318
+00:12:40,433 --> 00:12:43,066
+Those jet companies
+provided a legitimate service,
+
+319
+00:12:43,066 --> 00:12:45,816
+so the money Malone spent
+on his flights is long gone.
+
+320
+00:12:45,816 --> 00:12:48,333
+In conclusion, while some of the
+big-ticket items
+
+321
+00:12:48,333 --> 00:12:51,683
+can be seized and auctioned,
+much of what Malone spent on services,
+
+322
+00:12:51,683 --> 00:12:54,083
+like clubs and private jets,
+is lost for good.
+
+323
+00:12:54,083 --> 00:12:56,183
+This story isn't just about
+a major heist
+
+324
+00:12:56,183 --> 00:12:59,133
+or the luxurious lifestyle
+Malone enjoyed for a brief moment.
+
+325
+00:12:59,133 --> 00:13:01,850
+It's a lesson in greed,
+the dangers of showing off wealth
+
+326
+00:13:01,850 --> 00:13:03,866
+that wasn't earned,
+and how quickly everything
+
+327
+00:13:03,866 --> 00:13:05,066
+can come crashing down.
+
+328
+00:13:05,066 --> 00:13:07,250
+Despite all the money spent,
+the nights out,
+
+329
+00:13:07,250 --> 00:13:09,433
+and the flashy purchases,
+Malone's dream life
+
+330
+00:13:09,433 --> 00:13:12,316
+was built on stolen funds,
+and it was only a matter of time
+
+331
+00:13:12,316 --> 00:13:13,350
+before it fell apart.
+
+332
+00:13:13,350 --> 00:13:15,600
+Authorities might recover
+some of the stolen money,
+
+333
+00:13:15,600 --> 00:13:17,916
+but the damage done to the victim
+and the recklessness
+
+334
+00:13:17,916 --> 00:13:20,366
+of Malone's spending spree
+are a reminder of how easily
+
+335
+00:13:20,366 --> 00:13:21,516
+things can slip away.
+
+336
+00:13:21,516 --> 00:13:24,100
+For Malone and his friends,
+what started as a wild ride
+
+337
+00:13:24,100 --> 00:13:26,066
+of lavishness
+ended in arrests
+
+338
+00:13:26,066 --> 00:13:29,133
+and their names tied to one of
+the biggest crypto crimes in history.
+
+339
+00:13:29,133 --> 00:13:32,299
+In the end, this heist shows us
+that no matter how clever the crime
+
+340
+00:13:32,299 --> 00:13:34,950
+or how big the payout,
+the law always catches up,
+
+341
+00:13:34,950 --> 00:13:36,916
+and the price they paid
+was far greater
+
+342
+00:13:36,916 --> 00:13:38,966
+than the short-lived luxury
+they enjoyed.
+
+343
+00:13:51,833 --> 00:13:54,783
+Oh btw, remember Olivia,
+the model who got a Birkin bag?
+
+344
+00:13:54,783 --> 00:13:56,733
+Yeah, she made a TikTok
+after Malone's arrest
+
+345
+00:13:56,733 --> 00:13:58,483
+styling the Birkin
+with a police uniform.
+
+346
+00:13:58,483 --> 00:14:00,733
+And also another TikTok
+in the same club saying
+
+347
+00:14:00,733 --> 00:14:02,966
+"no free bags tonight,
+just free drinks"
+

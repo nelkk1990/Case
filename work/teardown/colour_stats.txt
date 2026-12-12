@@ -1,0 +1,17 @@
+video                        meanLuma medLuma %dark(<50) meanSat% %frames-changed(10s) n
+LEMMiNO Kryptos                   38      31       84       11       26 298
+Blackfiles UFO hacker             51      42       61       51       80 172
+Nexpo Rabbit Hole                 57      41       57       30       67 311
+Caser $230M                       67      59       40       24       69 174
+fern dark web                     67      36       54       32       63 170
+Cold Brew Crundwell               69      64       35       23       89 124
+fern China scammer                70      53       47       33       79 190
+Magnates OpenAI                   70      52       44       34       85 247
+Blackfiles bank heist             71      67       25       39       91 172
+Barely Sociable Informant         73      57       45       43       60 1198
+Hadalogy Challenger               79      84       33       29       93 98
+ColdFusion NVIDIA                 85      73       28       29       88 174
+Coffeezilla UFC                   99      87       11       31       80 99
+Moon Civilisations               100      77       32       24       92 121
+Wendover Chunnel                 101     101        8       31       90 147
+Fortune&Fall Labubu              120     101       20       19       88 99

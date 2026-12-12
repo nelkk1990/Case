@@ -1,0 +1,987 @@
+1
+00:00:05,780 --> 00:00:11,500
+On the 4th of January, 2012, a user on 4chan
+posted this image
+
+2
+00:00:11,500 --> 00:00:14,940
+to the site's infamous /b/ or random board.
+
+3
+00:00:14,940 --> 00:00:20,600
+The anonymous author, who went by the four-digit
+pseudonym 3301, challenged users to uncover
+
+4
+00:00:20,600 --> 00:00:23,700
+a message hidden within the image.
+
+5
+00:00:23,700 --> 00:00:28,040
+Unbeknownst to those who stumbled across it,
+someone had just set in motion one of the
+
+6
+00:00:28,040 --> 00:00:31,680
+most elaborate scavenger hunts the internet
+has ever seen.
+
+7
+00:00:38,680 --> 00:00:43,399
+Within minutes of the image being posted someone
+discovered that by opening the file using
+
+8
+00:00:43,399 --> 00:00:47,719
+a text editor an appended string of readable
+text could be found.
+
+9
+00:00:47,720 --> 00:00:52,880
+The string contained a cipher that, once deciphered,
+formed a link to yet another image.
+
+10
+00:00:52,880 --> 00:00:57,960
+At first this appeared to be a dead end but
+using an application known as OutGuess
+
+11
+00:00:57,960 --> 00:01:02,900
+users were able to extract hidden information embedded
+within the first image.
+
+12
+00:01:02,900 --> 00:01:07,820
+The extracted information lead to a subreddit
+which in turn contained information about a book.
+
+13
+00:01:07,820 --> 00:01:10,760
+The book along with a code could
+then be used to uncover a
+
+14
+00:01:10,760 --> 00:01:14,900
+phone number that, when called,
+played this prerecorded message.
+
+15
+00:01:42,900 --> 00:01:48,260
+By the following day, the initial image had
+been reposed all over the internet.
+
+16
+00:01:55,380 --> 00:02:01,480
+A growing community of armchair detectives
+sought to unravel this elaborate puzzle but
+
+17
+00:02:01,480 --> 00:02:03,980
+no one was quite sure what to make off it.
+
+18
+00:02:03,980 --> 00:02:05,620
+What was the puzzle for?
+
+19
+00:02:05,620 --> 00:02:07,100
+Who was behind it?
+
+20
+00:02:07,100 --> 00:02:09,460
+What happens when you reach the end?
+
+21
+00:02:09,460 --> 00:02:14,540
+Some naturally dismissed it as an elaborate
+joke while others perceived its complexity
+
+22
+00:02:14,540 --> 00:02:17,200
+as evidence against it being the work of a
+mere troll.
+
+23
+00:02:17,200 --> 00:02:21,560
+Before long, rumors began to circulate that
+this could be the work of some secret society
+
+24
+00:02:21,560 --> 00:02:25,840
+or intelligence agency with the intent of
+recruiting individuals proficient in
+
+25
+00:02:25,840 --> 00:02:28,880
+cryptography, steganography,
+and other related fields.
+
+26
+00:02:30,860 --> 00:02:33,600
+Of course, it was nothing but a rumor.
+
+27
+00:02:35,200 --> 00:02:41,100
+The two missing numbers mentioned in the recording
+proved to be the dimensions of the original image.
+
+28
+00:02:41,100 --> 00:02:46,220
+After multiplying the width and height with
+3301 and using the product as a web address,
+
+29
+00:02:46,220 --> 00:02:48,920
+users were taken to a website.
+
+30
+00:02:48,920 --> 00:02:53,290
+The website consisted of a countdown as well
+as an image of a cicada.
+
+31
+00:02:53,290 --> 00:02:57,709
+When the countdown reached zero, the page
+was updated with a list of coordinates.
+
+32
+00:02:57,709 --> 00:03:00,849
+The coordinates pointed to locations around
+the globe.
+
+33
+00:03:00,849 --> 00:03:03,800
+14 locations in 5 different countries.
+
+34
+00:03:03,800 --> 00:03:07,879
+It was now up to participants living near
+the specified coordinates to rise from their
+
+35
+00:03:07,880 --> 00:03:10,600
+comfortable armchairs and venture outside.
+
+36
+00:03:11,600 --> 00:03:17,020
+Those who believed Cicada to be the work of an
+organization now felt their beliefs had been justified.
+
+37
+00:03:17,020 --> 00:03:21,879
+In their opinion, only some international
+collective possessed the means and resources
+
+38
+00:03:21,880 --> 00:03:24,500
+to create a scavenger hunt of this magnitude.
+
+39
+00:03:24,500 --> 00:03:26,960
+This was not the work of your average troll.
+
+40
+00:03:26,960 --> 00:03:29,560
+No, this had to be something else.
+
+41
+00:03:29,560 --> 00:03:34,280
+At each location was a poster with the cicada
+symbol and a QR code.
+
+42
+00:03:35,380 --> 00:03:37,800
+...on the bike shelter over here.
+
+43
+00:03:37,800 --> 00:03:40,500
+See I got it... I got it right there.
+
+44
+00:03:40,500 --> 00:03:43,960
+You can see the corners, I just kinda ripped it off.
+
+45
+00:03:44,500 --> 00:03:49,420
+The codes linked to an image, the image contained
+a riddle, the riddle lead to a book,
+
+46
+00:03:49,420 --> 00:03:51,900
+and the book lead to a website.
+
+47
+00:03:51,900 --> 00:03:54,880
+But here, the puzzle took an unexpected turn.
+
+48
+00:03:54,880 --> 00:04:01,640
+Only a select group of first arrivals to this website
+were accepted into the final stage of the puzzle.
+
+49
+00:04:01,640 --> 00:04:04,060
+The site eventually closed down with the message:
+
+50
+00:04:04,060 --> 00:04:06,680
+"We want the best, not the followers."
+
+51
+00:04:06,680 --> 00:04:12,260
+The finalists were also warned not to collaborate
+with others nor to share the details of this
+
+52
+00:04:12,260 --> 00:04:14,620
+private stage of the puzzle.
+
+53
+00:04:14,620 --> 00:04:20,239
+Well, given that we know this, it's safe to
+say that not everyone heeded that warning.
+
+54
+00:04:20,239 --> 00:04:25,660
+But those who did presumably advanced through
+the final stages before reaching the very
+
+55
+00:04:25,660 --> 00:04:27,240
+end of the puzzle.
+
+56
+00:04:33,580 --> 00:04:39,039
+After nearly a month of silence an image appeared
+on the subreddit announcing the conclusion
+
+57
+00:04:39,040 --> 00:04:43,360
+of the puzzle and, just like that, the hunt
+was over.
+
+58
+00:04:43,360 --> 00:04:48,700
+Cicada had supposedly found the
+"highly intelligent individuals" they were looking for
+
+59
+00:04:48,700 --> 00:04:53,220
+and whatever happened to them is a bit of a
+mystery but more on that in a moment.
+
+60
+00:04:53,740 --> 00:04:59,160
+The lack of an explanation was perceived by
+many as confirmation that the puzzle had been
+
+61
+00:04:59,160 --> 00:05:03,440
+nothing but a wild-goose chase intent on wasting
+everyones time.
+
+62
+00:05:03,440 --> 00:05:08,660
+After all, questions raised by the original
+image remained unanswered.
+
+63
+00:05:08,660 --> 00:05:10,580
+What was the puzzle for?
+
+64
+00:05:10,580 --> 00:05:11,880
+Who was behind it?
+
+65
+00:05:11,880 --> 00:05:14,060
+What happens when you reach the end?
+
+66
+00:05:15,040 --> 00:05:19,480
+However, as it later turned out, this was
+only the beginning.
+
+67
+00:05:25,600 --> 00:05:31,200
+Whomever was behind this intricate game had
+the foresight to include an authentication
+
+68
+00:05:31,210 --> 00:05:35,229
+code known as a PGP signature
+along with every clue.
+
+69
+00:05:35,229 --> 00:05:40,389
+This allowed users to verify that an image
+or message was actually from Cicada as opposed
+
+70
+00:05:40,389 --> 00:05:44,520
+to some impostor seeking to derail or hijack
+the puzzle.
+
+71
+00:05:44,520 --> 00:05:49,620
+Cicada had repeatedly warned of such "false paths"
+and insisted that any message lacking
+
+72
+00:05:49,620 --> 00:05:53,440
+a valid PGP signature should promptly be disregarded.
+
+73
+00:05:54,160 --> 00:06:02,020
+That's why this image, posted exactly a year
+and a day after the first, provoked such a frenzy.
+
+74
+00:06:02,020 --> 00:06:09,680
+After a year of lackluster imitations, this
+image finally matched the official PGP signature.
+
+75
+00:06:09,680 --> 00:06:13,300
+Cicada was back and it was time for round two.
+
+76
+00:06:13,300 --> 00:06:16,920
+The second puzzle was not too dissimilar from
+the first.
+
+77
+00:06:16,920 --> 00:06:21,580
+The image enclosed a message, the message
+lead to a book, the book produced a link,
+
+78
+00:06:21,580 --> 00:06:23,599
+and gradually the puzzle unfolded.
+
+79
+00:06:23,620 --> 00:06:27,700
+At one point, a recording titled
+The Instar Emergence was uncovered.
+
+80
+00:06:47,660 --> 00:06:52,800
+Another clue lead to a cryptic Twitter account
+which then lead to an image.
+
+81
+00:06:52,800 --> 00:06:58,220
+The image proved vital to the progression
+of the puzzle but the inclusion of this runic
+
+82
+00:06:58,220 --> 00:07:02,240
+alphabet would remain a mystery for quite
+some time.
+
+83
+00:07:02,240 --> 00:07:06,960
+Much like the first puzzle the second swelled
+into the physical world when a list coordinates
+
+84
+00:07:06,960 --> 00:07:12,220
+compelled participants to, once again, take
+to the streets in search of enigmatic posters.
+
+85
+00:07:12,220 --> 00:07:16,760
+This time it was
+8 locations in 4 different countries.
+
+86
+00:07:16,760 --> 00:07:20,280
+But eventually the trail went cold once again.
+
+87
+00:07:20,280 --> 00:07:26,820
+Another select group of first arrivals had
+been accepted into a final private stage of the puzzle.
+
+88
+00:07:26,820 --> 00:07:32,960
+Unlike the first puzzle the second did not
+conclude with an official message from Cicada.
+
+89
+00:07:32,960 --> 00:07:39,480
+The trail merely went cold and Cicada vanished
+once more leaving us no closer to an explanation.
+
+90
+00:07:40,140 --> 00:07:42,820
+However, this was still not the end.
+
+91
+00:07:49,760 --> 00:07:54,040
+At the beginning of 2014
+it was time for round three.
+
+92
+00:07:54,040 --> 00:07:59,320
+Once again the image enclosed a message, the
+message lead to a book, the book produced a link,
+
+93
+00:07:59,320 --> 00:08:02,550
+and suffice it to say, it was more
+of the same.
+
+94
+00:08:02,550 --> 00:08:07,790
+Except, this time, the puzzle seemed to revolve
+around a strange book.
+
+95
+00:08:07,790 --> 00:08:15,320
+The book was titled Liber Primus, meaning
+First Book in Latin, and was evidently written by Cicada.
+
+96
+00:08:15,320 --> 00:08:22,960
+The runic alphabet uncovered in 2013 finally made
+sense as the book was primarily written in runes.
+
+97
+00:08:22,960 --> 00:08:28,160
+Even so, the meaning of the translated pages
+were cryptic at best.
+
+98
+00:08:28,160 --> 00:08:34,400
+The book consisted of various philosophical and
+idealogical ideas and appeared to be their manifesto.
+
+99
+00:08:34,400 --> 00:08:38,440
+Many have since compared the strange writings
+to that of a cult.
+
+100
+00:08:38,440 --> 00:08:43,000
+Nevertheless, the book also comprised a myriad
+of clues and codes.
+
+101
+00:08:43,000 --> 00:08:48,140
+For example, this page advised participants
+to seek out a website on the deep web
+
+102
+00:08:48,140 --> 00:08:50,540
+but the site remains undiscovered.
+
+103
+00:08:50,540 --> 00:08:56,360
+Another page lead to a website containing
+yet another recording titled Interconnectedness.
+
+104
+00:09:21,320 --> 00:09:26,840
+However, a significant portion of the book
+has yet to be translated.
+
+105
+00:09:26,840 --> 00:09:32,440
+The runic text on some of the pages appear
+to be obfuscated by layers of encryption
+
+106
+00:09:32,440 --> 00:09:34,300
+that has yet to be decrypted.
+
+107
+00:09:34,300 --> 00:09:40,360
+Of the 74 pages featuring runes, only 19 have
+been successfully translated.
+
+108
+00:09:42,720 --> 00:09:49,960
+As 2015 came and went without the launch of
+a new puzzle, many came to suspect the Liber Primus
+
+109
+00:09:49,960 --> 00:09:53,300
+had to be completed if Cicada was to return.
+
+110
+00:09:53,300 --> 00:09:56,520
+This was more or less confirmed
+at the beginning of 2016
+
+111
+00:09:56,520 --> 00:10:00,400
+when Cicada encouraged
+a reexamination of the book.
+
+112
+00:10:00,400 --> 00:10:06,880
+More than four years have now gone by with minimal
+progress and near complete silence from Cicada.
+
+113
+00:10:06,880 --> 00:10:11,380
+Questions raised by the original image have
+gone ignored.
+
+114
+00:10:11,380 --> 00:10:13,420
+What is the purpose of these puzzles?
+
+115
+00:10:13,420 --> 00:10:14,840
+Who's behind them?
+
+116
+00:10:14,840 --> 00:10:17,920
+What happens when you reach the end?
+
+117
+00:10:27,900 --> 00:10:34,480
+When the initial image appeared on 4chan back
+in 2012 many assumed Cicada 3301 to be an
+
+118
+00:10:34,500 --> 00:10:40,000
+alternate reality game designed by a corporation
+to promote a new service or product.
+
+119
+00:10:40,000 --> 00:10:45,280
+For example, Microsoft developed an elaborate
+ARG back in 2001 to promote the film
+
+120
+00:10:45,280 --> 00:10:51,580
+Artificial Intelligence and a similar viral marketing
+campaign was used to promote the release of Halo 2.
+
+121
+00:10:51,580 --> 00:10:56,180
+But the release of subsequent puzzles and
+the complete lack of commercialization
+
+122
+00:10:56,180 --> 00:10:58,420
+has more or less eliminated that possibility.
+
+123
+00:10:59,060 --> 00:11:03,700
+If we choose to believe some of the leaked
+information from the private end-stage of
+
+124
+00:11:03,700 --> 00:11:08,360
+each puzzle than we do gain some insight into
+who this group might be.
+
+125
+00:11:08,360 --> 00:11:14,040
+For example, at the end of the first puzzle,
+finalists supposedly received this email.
+
+126
+00:11:14,040 --> 00:11:21,340
+In it, Cicada describe themselves as an international
+group who believe that privacy is an inalienable right.
+
+127
+00:11:21,340 --> 00:11:24,880
+The aim of each puzzle is to recruit
+like-minded individuals
+
+128
+00:11:24,880 --> 00:11:28,220
+in an effort to develop
+privacy-conscious solutions.
+
+129
+00:11:28,230 --> 00:11:31,490
+The email then concludes with three questions.
+
+130
+00:11:31,490 --> 00:11:36,410
+The PGP signature, which would have confirmed
+the authenticity of the email, was conveniently
+
+131
+00:11:36,410 --> 00:11:38,200
+removed by the leaker.
+
+132
+00:11:38,200 --> 00:11:43,100
+If a version with a valid signature does exists
+online I was unable to find it.
+
+133
+00:11:43,100 --> 00:11:47,980
+But regardless of it's legitimacy, I find
+this question a bit odd.
+
+134
+00:11:47,980 --> 00:11:51,620
+It reads:
+"Do you believe that information should be free?"
+
+135
+00:11:51,620 --> 00:11:56,120
+Assuming the expected answer is yes then the
+very first sentence...
+
+136
+00:11:56,120 --> 00:11:58,720
+"DO NOT SHARE THIS INFORMATION!"
+
+137
+00:11:58,720 --> 00:12:00,560
+...seems a bit hypocritical.
+
+138
+00:12:01,200 --> 00:12:06,500
+While the idea of a secret society recruiting
+individuals by means of elaborate cryptographic
+
+139
+00:12:06,500 --> 00:12:12,720
+puzzles may seem a bit absurd or even conspiratorial,
+it's not entirely unfounded.
+
+140
+00:12:12,720 --> 00:12:17,080
+Corporations and governments alike have employed
+similar recruitment techniques since at least
+
+141
+00:12:17,080 --> 00:12:18,720
+the second World War.
+
+142
+00:12:18,720 --> 00:12:24,400
+In 2013, the British intelligence agency GCHQ
+launched a recruitment program known as
+
+143
+00:12:24,400 --> 00:12:25,780
+"Can You Find It?".
+
+144
+00:12:25,780 --> 00:12:29,980
+Participants had to decrypt a number of cryptograms
+hidden across the internet and those who managed
+
+145
+00:12:29,990 --> 00:12:35,680
+to solve the entire puzzle were offered a
+prize or a position at the agency.
+
+146
+00:12:35,680 --> 00:12:41,690
+Google did something similar with enigmatic
+billboards back in 2004 and the US Navy launched
+
+147
+00:12:41,690 --> 00:12:45,100
+a near-identical project in 2014.
+
+148
+00:12:45,100 --> 00:12:47,840
+Okay, but then, what about the recruits?
+
+149
+00:12:47,840 --> 00:12:51,480
+Why have we not heard from these chosen few?
+
+150
+00:12:51,480 --> 00:12:53,200
+Well, we have.
+
+151
+00:12:53,200 --> 00:12:58,660
+It's just that separating a legitimate finalist
+from an impostor is virtually impossible.
+
+152
+00:12:58,660 --> 00:13:03,860
+In a 2015 interview with Rolling Stone, two
+alleged winners of the first puzzle chronicled
+
+153
+00:13:03,860 --> 00:13:06,180
+the events beyond the final stage.
+
+154
+00:13:06,180 --> 00:13:10,940
+After receiving an email from Cicada they
+were taken to a forum on the dark web.
+
+155
+00:13:10,950 --> 00:13:14,970
+Here, they could communicate with some twenty
+some odd recruits as well as a handful of
+
+156
+00:13:14,970 --> 00:13:16,940
+established members of Cicada.
+
+157
+00:13:16,940 --> 00:13:22,900
+They were told that Cicada 3301 had been founded
+by a group of friends who shared common ideals
+
+158
+00:13:22,900 --> 00:13:25,940
+about security, privacy, and censorship.
+
+159
+00:13:25,940 --> 00:13:31,700
+The goal was to work as a collective to develop
+software applications in line with that ideology.
+
+160
+00:13:31,700 --> 00:13:37,070
+As friends recruited friends, this secret
+society quickly expanded into a decentralized
+
+161
+00:13:37,070 --> 00:13:39,470
+international organization.
+
+162
+00:13:39,470 --> 00:13:43,700
+The recruits were then tasked with developing
+software that fit the ideology of the group
+
+163
+00:13:43,700 --> 00:13:46,740
+and members of Cicada would oversee their
+progress.
+
+164
+00:13:46,740 --> 00:13:52,580
+But without the allure of a puzzle to be solved,
+the recruits quickly lost interest.
+
+165
+00:13:52,580 --> 00:13:58,940
+By the end of 2012 all but one had left and
+a few months later the site was gone.
+
+166
+00:13:58,940 --> 00:14:01,460
+They never heard from Cicada again.
+
+167
+00:14:04,940 --> 00:14:12,040
+One of the two winners, named Marcus Wanner, later
+elaborated further in a video by YouTuber Nox Populi.
+
+168
+00:14:12,040 --> 00:14:18,060
+Furthermore, Nox Populi himself claims to
+be a winner of the second puzzle so I reached
+
+169
+00:14:18,060 --> 00:14:21,600
+out to him and this is some of what he had
+to say.
+
+170
+00:14:21,600 --> 00:14:26,880
+After completing the final stages of the second
+puzzle Nox Populi received an invitation to
+
+171
+00:14:26,880 --> 00:14:29,120
+join Cicada 3301.
+
+172
+00:14:29,120 --> 00:14:34,680
+However, he was not invited to a website but
+was instead merely told to be patient.
+
+173
+00:14:34,680 --> 00:14:40,220
+Then, around May of 2013, all communication
+with Cicada abruptly ceased.
+
+174
+00:14:40,230 --> 00:14:44,110
+This was around the same time as when the
+website dedicated to the winners of the first
+
+175
+00:14:44,110 --> 00:14:46,520
+puzzle was suddenly taken down.
+
+176
+00:14:46,520 --> 00:14:51,610
+Nox Populi later contacted other winners of
+the second puzzle to compare notes and their
+
+177
+00:14:51,610 --> 00:14:53,760
+experiences were identical.
+
+178
+00:14:53,760 --> 00:14:55,000
+In his own words:
+
+179
+00:14:55,000 --> 00:15:00,940
+"All the stories were the same, we were invited
+to join 3301, then something happened and
+
+180
+00:15:00,950 --> 00:15:04,350
+silence followed a request for patience."
+
+181
+00:15:04,350 --> 00:15:09,220
+Nox Populi suppose that roughly five others
+completed the second puzzle in contrast to
+
+182
+00:15:09,220 --> 00:15:11,540
+the twenty-odd winners of the first.
+
+183
+00:15:11,540 --> 00:15:17,660
+In regards to who or what Cicada is, Nox Populi
+believes they could be a remnant of the cypherpunk
+
+184
+00:15:17,660 --> 00:15:20,430
+movement of the late 80s and 90s.
+
+185
+00:15:20,430 --> 00:15:25,860
+Essentially a small group of activists advocating
+widespread use of strong cryptography and
+
+186
+00:15:25,860 --> 00:15:31,040
+privacy-enhancing technologies but he admits
+that there is no way to know for certain.
+
+187
+00:15:31,040 --> 00:15:36,400
+If you want a far more comprehensive walkthrough
+of these puzzles as opposed to my brief overview,
+
+188
+00:15:36,400 --> 00:15:40,920
+Nox Populi has produced a number of videos
+on his channel which I highly recommend.
+
+189
+00:15:42,060 --> 00:15:47,500
+While these accounts cannot be verified they
+do make for a very compelling argument as
+
+190
+00:15:47,500 --> 00:15:49,080
+to what Cicada is.
+
+191
+00:15:49,080 --> 00:15:54,330
+A group of anonymous developers seeking to
+develop privacy-conscious applications by
+
+192
+00:15:54,330 --> 00:15:58,540
+recruiting talented individuals via cryptographic
+puzzles.
+
+193
+00:15:58,540 --> 00:16:03,730
+Sure, it is not nearly as exciting as a shadow
+government seeking world domination or any
+
+194
+00:16:03,730 --> 00:16:08,180
+of the more fantastical theories but it is
+certainly more plausible.
+
+195
+00:16:08,180 --> 00:16:14,140
+You have to keep in mind that no part of these
+puzzles would have required more than one person.
+
+196
+00:16:14,140 --> 00:16:19,020
+The posters are often pointed to as evidence
+that this must be the work of some international
+
+197
+00:16:19,020 --> 00:16:21,700
+organization but I beg to differ.
+
+198
+00:16:21,700 --> 00:16:27,280
+I mean, right now, I could use any number
+of services to hire random persons around
+
+199
+00:16:27,290 --> 00:16:30,060
+the globe to install posters for me.
+
+200
+00:16:30,060 --> 00:16:35,430
+Although, given that no poster was located
+more than an hour away from an airport leads
+
+201
+00:16:35,430 --> 00:16:40,620
+me to believe that one or multiple persons
+actually traveled to these locations.
+
+202
+00:16:40,620 --> 00:16:45,440
+I mean, some of the posters were found within
+walking distance of an international airport.
+
+203
+00:16:45,440 --> 00:16:50,020
+The fact is that anyone with a disposable
+income and enough time on their hands would
+
+204
+00:16:50,020 --> 00:16:56,480
+be able to create the illusion of a vast secret
+network spanning the globe.
+
+205
+00:16:56,480 --> 00:17:04,060
+Not saying that is the case with Cicada 3301 but it is
+nonetheless a possibility that cannot be discounted.
+
+206
+00:17:04,860 --> 00:17:10,820
+With all of that being said, I personally
+think a loose-knit group of privacy-minded
+
+207
+00:17:10,820 --> 00:17:14,900
+hobby-cryptographers to be the most plausible
+explanation.
+
+208
+00:17:15,540 --> 00:17:22,700
+Cicada made their last public statement in
+April of 2017, merely warning against disinformation,
+
+209
+00:17:22,700 --> 00:17:27,120
+but the current status of the third puzzle
+and the possibility of a fourth
+
+210
+00:17:27,120 --> 00:17:29,340
+remains clouded in mystery.
+

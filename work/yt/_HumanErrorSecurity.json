@@ -1,0 +1,259 @@
+{
+ "handle": "@HumanErrorSecurity",
+ "name": "Human Error",
+ "channelId": "UCFsnpnwQf94VGfCp5wwIGOw",
+ "desc": "Security explained for people who don't work in security.\n\nEvery video follows one small company, Northgate Supplies, as it runs into the attacks that actually hit businesses like it. What goes wrong, why it works, and what to do instead. No jargon, no fear, three minutes.",
+ "latest": [
+  {
+   "id": "d-VkmdvnF1Q",
+   "title": "What Actually Happens When A Company Pays A Ransom",
+   "meta": [
+    "29",
+    "3mo ago"
+   ],
+   "dur": [
+    "7:58"
+   ]
+  },
+  {
+   "id": "QnDqg9SPmDQ",
+   "title": "Why Security Awareness Training Doesn't Work",
+   "meta": [
+    "8",
+    "3mo ago"
+   ],
+   "dur": [
+    "8:27"
+   ]
+  },
+  {
+   "id": "oVwJSQGnvV4",
+   "title": "The Security Questionnaire Your Biggest Client Will Send You",
+   "meta": [
+    "3",
+    "3mo ago"
+   ],
+   "dur": [
+    "8:29"
+   ]
+  },
+  {
+   "id": "0aoBHf6E7qk",
+   "title": "What A Data Breach Notification Actually Means",
+   "meta": [
+    "12",
+    "3mo ago"
+   ],
+   "dur": [
+    "8:20"
+   ]
+  },
+  {
+   "id": "khcnUDSDAjE",
+   "title": "Is A Password Manager Really Safe? The Honest Answer",
+   "meta": [
+    "29",
+    "3mo ago"
+   ],
+   "dur": [
+    "8:49"
+   ]
+  },
+  {
+   "id": "9eBB14F10jw",
+   "title": "Why Your Two-Factor Might Not Stop A Phishing Call",
+   "meta": [
+    "11",
+    "3mo ago"
+   ],
+   "dur": [
+    "9:00"
+   ]
+  },
+  {
+   "id": "sB_0PLZkRao",
+   "title": "Why Your Backups Probably Won't Restore When You Need Them",
+   "meta": [
+    "18",
+    "3mo ago"
+   ],
+   "dur": [
+    "8:19"
+   ]
+  },
+  {
+   "id": "9VH0km5rhAg",
+   "title": "Invoice Fraud: How Suppliers Get Impersonated By Email",
+   "meta": [
+    "31",
+    "3mo ago"
+   ],
+   "dur": [
+    "8:21"
+   ]
+  },
+  {
+   "id": "Ap_g58yGWLA",
+   "title": "What Happens When Nobody Closes A Former Employee's Account",
+   "meta": [
+    "3",
+    "3mo ago"
+   ],
+   "dur": [
+    "9:39"
+   ]
+  },
+  {
+   "id": "yjxfaJp8eFE",
+   "title": "The Fake IT Support Call: How Voice Phishing Works",
+   "meta": [
+    "17",
+    "3mo ago"
+   ],
+   "dur": [
+    "8:07"
+   ]
+  },
+  {
+   "id": "9G26qEqLMl0",
+   "title": "How A Ransomware Attack Actually Happens To A Small Business",
+   "meta": [
+    "9",
+    "4mo ago"
+   ],
+   "dur": [
+    "2:40"
+   ]
+  },
+  {
+   "id": "2753eYD2mEM",
+   "title": "Why Checking The Sender Address Doesn't Stop Phishing",
+   "meta": [
+    "5",
+    "4mo ago"
+   ],
+   "dur": [
+    "3:07"
+   ]
+  }
+ ],
+ "popular": [
+  {
+   "id": "9VH0km5rhAg",
+   "title": "Invoice Fraud: How Suppliers Get Impersonated By Email",
+   "meta": [
+    "31 views",
+    "3 months ago"
+   ],
+   "dur": [
+    "8:21"
+   ]
+  },
+  {
+   "id": "khcnUDSDAjE",
+   "title": "Is A Password Manager Really Safe? The Honest Answer",
+   "meta": [
+    "29 views",
+    "3 months ago"
+   ],
+   "dur": [
+    "8:49"
+   ]
+  },
+  {
+   "id": "d-VkmdvnF1Q",
+   "title": "What Actually Happens When A Company Pays A Ransom",
+   "meta": [
+    "29 views",
+    "3 months ago"
+   ],
+   "dur": [
+    "7:58"
+   ]
+  },
+  {
+   "id": "sB_0PLZkRao",
+   "title": "Why Your Backups Probably Won't Restore When You Need Them",
+   "meta": [
+    "18 views",
+    "3 months ago"
+   ],
+   "dur": [
+    "8:19"
+   ]
+  },
+  {
+   "id": "yjxfaJp8eFE",
+   "title": "The Fake IT Support Call: How Voice Phishing Works",
+   "meta": [
+    "17 views",
+    "3 months ago"
+   ],
+   "dur": [
+    "8:07"
+   ]
+  },
+  {
+   "id": "0aoBHf6E7qk",
+   "title": "What A Data Breach Notification Actually Means",
+   "meta": [
+    "12 views",
+    "3 months ago"
+   ],
+   "dur": [
+    "8:20"
+   ]
+  },
+  {
+   "id": "9eBB14F10jw",
+   "title": "Why Your Two-Factor Might Not Stop A Phishing Call",
+   "meta": [
+    "11 views",
+    "3 months ago"
+   ],
+   "dur": [
+    "9:00"
+   ]
+  },
+  {
+   "id": "9G26qEqLMl0",
+   "title": "How A Ransomware Attack Actually Happens To A Small Business",
+   "meta": [
+    "9 views",
+    "4 months ago"
+   ],
+   "dur": [
+    "2:40"
+   ]
+  },
+  {
+   "id": "QnDqg9SPmDQ",
+   "title": "Why Security Awareness Training Doesn't Work",
+   "meta": [
+    "8 views",
+    "3 months ago"
+   ],
+   "dur": [
+    "8:27"
+   ]
+  },
+  {
+   "id": "2753eYD2mEM",
+   "title": "Why Checking The Sender Address Doesn't Stop Phishing",
+   "meta": [
+    "5 views",
+    "4 months ago"
+   ],
+   "dur": [
+    "3:07"
+   ]
+  }
+ ],
+ "about": {
+  "subscriberCountText": null,
+  "viewCountText": "1,633 views",
+  "videoCountText": "24 videos",
+  "joinedDateText": "Joined Aug 3, 2026",
+  "country": "Germany"
+ }
+}

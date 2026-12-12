@@ -1,0 +1,39 @@
+{
+ "chapter": "15:55 ECHO",
+ "duration_s": 17.94,
+ "speech_s": 15.82,
+ "words": 50,
+ "speech_wpm": 189.7,
+ "marks": [
+  {
+   "seg": 0,
+   "start": 0.0,
+   "end": 4.716,
+   "text": "In twenty twenty, strangers asked her to be the U S face of their company."
+  },
+  {
+   "seg": 1,
+   "start": 5.056,
+   "end": 8.102,
+   "text": "Prosecutors say she never met a single one of them."
+  },
+  {
+   "seg": 2,
+   "start": 8.442,
+   "end": 13.46,
+   "text": "Three years later, a company switched on a camera, and hers was the face it found."
+  },
+  {
+   "seg": 3,
+   "start": 13.8,
+   "end": 15.081,
+   "text": "For her, case closed."
+  },
+  {
+   "seg": 4,
+   "start": 15.381,
+   "end": 17.136,
+   "text": "For the network, case still open."
+  }
+ ]
+}

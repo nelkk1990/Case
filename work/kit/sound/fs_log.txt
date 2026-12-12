@@ -1,0 +1,36 @@
+server_hum 429188 Electrical server room 32.0 1180 4.9
+rain_glass 158692 Distant Thunder and Rain from Half Open Window 1.aif 88.0 1699 4.7
+rain_glass 243781 rain against window 2 65.0329 1518 4.8
+city_night 427841 Ambience City Quiet Night Air Tone 139.456 4945 4.9
+city_night 473718 Kitchen Ambience At Night .wav 31.1738 3489 4.4
+paper 46631 sliding paper on table.wav 19.4032 14047 4.7
+paper 464302 PaperSlide.wav 1.6434 4761 4.9
+paper 578712 Moving and Handling Cardboard.wav 19.7627 513 4.4
+paper 459446 15 Cardboard Box Handling.mp3 3.98474 328 4.2
+stamp 470710 traditional stamp.wav 1.59016 10803 4.9
+stamp 683031 Thump.mp3 0.708979 1725 4.8
+shutter 376205 Camera shutter.wav 2.43606 8952 4.6
+shutter 520684 Contarex camera shutter.wav 2.30365 8165 4.8
+whoosh 486234 Whoosh For Whip Zoom 2.13065 11846 4.7
+whoosh 423799 Little Whoosh 2 3.31209 8882 4.7
+whoosh 449996 whoosh_short_mid.wav 2.67857 4501 4.7
+riser 685256 Riser sound effect short.wav 3.04689 8669 4.7
+riser 789101 Long tension riser 15.0 1513 4.6
+riser 795292 FX - Riser for 5 hours - 140 13.7143 1372 4.4
+boom 255111 Cinematic_Boom_Rhapsodize.wav 7.73467 19970 4.8
+boom 165109 Low Movie Boom.mp3 11.8737 7584 4.5
+boom 182424 EXPLOSIVE TRANSITION.flac 9.12156 1619 4.5
+impact 408141 Cinematic Low Pitch Impact 6.9776 5628 4.7
+impact 523783 Boom Explosion 2.15086 3443 4.6
+glitch 371603 Odd glitch .wav 2.68324 3109 4.8
+glitch 369145 Glitch Noise 1 - (Electrical, Transmission, Perturbation...) 1.57082 2978 4.5
+glitch 424374 glitched sound 2.wav 0.840703 2075 4.6
+heartbeat 688735 Heartbeat 97 BPM 9.89692 5801 4.6
+heartbeat 332820 heartbeat-80bpm.wav 30.0 5482 4.8
+tape 151446 Ripping/unravelling packaging tape 5.29256 1287 4.7
+tape 119094 Packing tape; quick_1-2.aif 1.83517 156 5.0
+cardboard 465451 foley_Cardboard Box Drop.wav 13.9863 2397 4.9
+cardboard 364932 hit-tap-strike-cardboard-box-13-times.wav 5.62501 2056 4.3
+laptop_fan 184565 Computer Fan 23.7786 978 4.9
+laptop_fan 496750 Computer Fan, Loopable Background Noise 13.3747 286 5.0
+counter 209578 Cash Register Purchase 2.75449 52054 4.8

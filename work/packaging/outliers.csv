@@ -1,0 +1,66 @@
+tag,id,channel,title,views,subs,x_channel_median,x_subs,age,title_words,title_chars,has_number,has_money,question,face,thumb_text_words,real_evidence_in_thumb,accent,title_frame,median_luma,sat_pct,red_px_pct,dark_px_pct
+W,kIFbYPYo4kY,Hadalogy,Challenger Disaster: What Navy Divers Found Inside the Crew Cabin,2200000,5890.0,2679.7,373.5,3w ago,10,65,False,False,False,real,6,y,yellow/red,forensic detail (what X found),121.0,38.6,2.6,35.3
+W,F-dcFpbgZKY,Hadalogy,Challenger Disaster: What the Crew Did After Their Last Recorded Words,733000,5890.0,892.8,124.4,3w ago,11,70,False,False,False,real,5,y,yellow/red,forensic detail,81.0,38.1,3.3,37.3
+W,V6-3wqQoxT0,Fortune & Fall,WTF Happened to Labubu?,2400000,7400.0,1846.2,324.3,1mo ago,4,23,False,False,True,illus,2,n,red,what happened to [brand],155.0,34.7,21.7,11.7
+W,ktZkBA3VNKI,Fortune & Fall,The Fall of PRIME (Well Deserved),208000,7400.0,160.0,28.1,1mo ago,6,33,False,False,False,real,2,n,red,fall of [brand],78.0,53.4,14.7,35.5
+W,IbRizya_h1w,Fortune & Fall,"Why Everyone Bought a Stanley, and Why They Stopped",176000,7400.0,135.4,23.8,1mo ago,9,51,False,False,False,none,3,n,pink/red,"why everyone X, and why they stopped",41.0,56.4,12.0,53.4
+W,q0tC0w3h4qo,Cold Brew Files,City Treasurer Stole $53.7 Million While Her Town Cut Jobs | Rita Crundwell,1200000,4520.0,444.4,265.5,4d ago,10,75,True,True,False,real,4,y,red,role + stole $N + contrast,93.0,18.2,7.8,29.4
+W,-HmwmXAfxnc,Cold Brew Files,"The Kentucky Lawyer Who Paid a Judge $10,000 a Month in Cash | Eric Conn",127000,4520.0,47.0,28.1,12d ago,12,72,True,True,False,real,3,y,red,role + paid $N + detail,40.0,37.9,6.1,54.1
+W,dXx1RnZ2Nlo,Caser,"The Kid Who Stole $230,000,000",5100000,38200.0,2.3,133.5,2y ago,5,30,True,True,False,real,0,y,none,the [person] who stole $N,74.0,26.8,5.2,31.2
+W,L-n4ZvCJTd8,Caser,"The 15 Year Old Kid Who Stole $60,000",4200000,38200.0,1.9,109.9,1y ago,8,37,True,True,False,real,0,y,none,the [person] who stole $N,131.0,19.4,2.2,20.8
+W,JpH7k7iVbNc,File X,The Hacker Who Chased the Illuminati and Was Found Burned in a Forest,1900000,9330.0,39.2,203.6,4d ago,13,69,False,False,False,real,4,y,red,the [role] who + shock end,34.0,58.0,14.4,63.6
+W,5eZj1OnC1C4,Gloam,"How Binance Lost $6,300,000,000 in One Night",2500000,8640.0,370.4,289.4,1mo ago,7,44,True,True,False,mannequin,3,n,red/blue/gold,how X lost $N in [time],56.0,49.0,4.8,41.0
+W,rtLViB2ggP0,Folio,The Heist So Perfect It Fooled the FBI for 6 Years,445000,1490.0,563.6,298.7,4mo ago,11,50,True,False,False,mannequin,2,n,yellow,the [X] so perfect it fooled [authority] for [time],91.0,14.0,0.2,19.3
+W,f5D_FWgyF3Y,The Empty Chair,The FBI Found 90 Laptops in Her House. Every One Had a Job.,627000,2120.0,87.1,295.8,3w ago,13,59,True,False,False,none,3,y,red,authority found N things. twist sentence,56.0,33.7,8.0,47.3
+W,QAn-mhN2K5Y,The Empty Chair,Police Found Her in Bed. She Was Sitting on $5 Billion in Bitcoin,154000,2120.0,21.4,72.6,2w ago,13,65,True,True,False,real,7,y,red/yellow,authority found her. sitting on $N,58.0,32.2,5.5,43.3
+W,OyMzW1NYB84,Falsum,The Fall of Psychology’s Biggest Fraud,958000,4090.0,1.8,234.2,10mo ago,6,38,False,False,False,real,1,y,red,the fall of [field]'s biggest fraud,44.0,53.7,6.5,55.2
+W,WGtFVeoU7lI,Roche,The Worst Scam I've Ever Uncovered,831000,6900.0,281.7,120.4,4mo ago,6,34,False,False,False,real,3,n,red,the worst scam I've ever uncovered,43.0,41.9,15.1,52.8
+W,ucMy401nn1Y,VANTAGE,How the FBI Caught the Boston Bombers,988000,4360.0,7.6,226.6,2w ago,7,37,False,False,False,none,2,n,green,how [authority] caught [famous],51.0,27.9,0.0,48.7
+W,VCCnnD3oHSQ,VANTAGE,The FBI Threw a Fake Wedding to Arrest the Guests,322000,4360.0,2.5,73.9,13d ago,10,49,False,False,False,mannequin,2,n,green,authority did absurd thing to catch X,123.0,24.1,0.0,4.5
+W,oKKgCJa7Qo4,VANTAGE,The FBI's Most Wanted Man Worked for the FBI,250000,4360.0,1.9,57.3,1mo ago,9,44,False,False,False,real,2,y,red,paradox: most wanted worked for FBI,183.0,23.7,4.8,5.1
+W,XgIo6SrSxS4,Econ in a Nutshell,Every Money Laundering Technique Explained,1800000,8170.0,2007.8,220.3,1mo ago,5,42,False,False,False,illus,3,n,yellow/blue,every X explained,129.0,58.0,0.0,13.2
+W,zQVroZez7Oc,Proxy,What Happened to Nerf?,3200000,3830.0,1066.7,835.5,1mo ago,4,22,False,False,True,none,0,n,red,what happened to [brand],12.0,77.9,6.8,63.9
+W,VVhiiHbdBO8,Parke Jones,The Turkey Leg Hut: The Rise & Fall of a Houston Empire,1500000,10900.0,508.5,137.6,1mo ago,12,55,False,False,False,real,6,y,red/fire,rise & fall of [place/brand],51.0,33.8,7.5,49.3
+W,KPZnnpFmaF8,FAULT LINES,DUBAI: The World's Biggest Scam,353000,8100.0,207.6,43.6,5mo ago,5,31,False,False,False,none,3,n,sepia,[place]: the world's biggest scam,122.0,35.8,1.6,21.6
+W,NphGAZhzt9k,Fireball,The CEO Who Built a Fake NASCAR Empire,315000,8780.0,3.5,35.9,9mo ago,8,38,False,False,False,real,0,y,none,the CEO who built a fake [X],91.0,29.1,2.8,20.1
+W,8Zb15QlCiFs,Pandemonium,The Secret Bunker Running The Entire Dark Web,1300000,29700.0,113.5,43.8,3mo ago,8,45,False,False,False,none,0,n,red,the secret [object] running [whole thing],141.0,22.9,11.0,6.5
+W,osu8-WGsCLc,Pandemonium,The Teenager The FBI Can't Catch,678000,29700.0,59.2,22.8,5mo ago,6,32,False,False,False,censored,3,y,red,the [person] the FBI can't catch,63.0,46.2,11.6,34.2
+W,w7Feo2f-O98,Blackfiles,The Most Genius Bank Heist EVER,2300000,469000.0,29.7,4.9,1 year ago,6,31,False,False,False,mannequin,3,n,red/green,the most genius X ever,150.0,25.7,10.2,12.0
+W,pnrjTjuX9Hk,Blackfiles,The Hacker Who Took Down North Korea,2000000,469000.0,25.8,4.3,1 year ago,7,36,False,False,False,mannequin,1,n,red,the hacker who took down [country],23.0,42.7,11.0,63.6
+W,EQfRO09j_3E,Blackfiles,The Man Who Outsmarted EVERY Agency,2100000,469000.0,27.1,4.5,1 year ago,6,35,False,False,False,mannequin,5,n,red,the man who outsmarted every [authority],214.0,10.3,5.5,9.3
+W,zQfOUUxJvJM,Lume,He Outsmarted Europe's Best Bank Engineers and Stole $10 Million Using a $5 Tool,4500000,387000.0,18.1,11.6,6 months ago,14,80,True,True,False,mannequin,0,n,red/green,he outsmarted X and stole $N using a $5 tool,80.0,42.9,10.6,32.3
+W,28-HpaX0wv0,Lume,North Korea Printed Better Dollars Than America. So How Did They Get Caught?,2000000,387000.0,8.1,5.2,1mo ago,13,76,False,False,True,illus,0,n,none,paradox + so how did they get caught?,97.0,40.2,0.0,31.7
+W,jyyZR4H8N6g,Lume,The Russian Hacker Who Stole $20 Million From Casinos Using Math,2000000,387000.0,8.1,5.2,9 months ago,11,64,True,True,False,mannequin,1,n,red/green,the [nationality] hacker who stole $N using math,98.0,45.6,11.8,27.0
+W,vc4yL3YTwWk,MegaLag,Exposing the Honey Influencer Scam,19000000,990000.0,19.0,19.2,1y ago,5,34,False,False,False,real,2,n,red,exposing the X scam,84.0,65.1,25.4,33.7
+W,PmtFtWVrxFE,fern,The Kids Who Hacked The CIA,20000000,5770000.0,4.2,3.5,2 years ago,6,27,False,False,False,censored,1,y,red,the kids who hacked [agency],122.0,49.7,7.2,15.2
+W,gq01C2kjMiM,fern,The Hunt for the King of the Dark Web,17000000,5770000.0,3.6,2.9,3 years ago,9,37,False,False,False,censored,1,y,red,the hunt for the king of X,98.0,33.1,6.4,19.7
+W,oc8G53Tbsvs,fern,"How the Internet Exposed a $10,000,000 Scam",7000000,5770000.0,1.5,1.2,1mo ago,7,43,True,True,False,none,5,y,red,how the internet exposed a $N scam,37.0,46.0,4.5,56.8
+W,a4EcjsnM6ro,fern,The Insane Hunt for China's Biggest Scammer,3500000,5770000.0,0.7,0.6,3mo ago,7,43,False,False,False,real,1,y,red,the insane hunt for [country]'s biggest scammer,144.0,22.9,5.7,3.4
+W,PSHQ_MuxxNw,fern,The Bank Heist of the Century,6776417,5770000.0,1.4,1.2,8 months ago,6,29,False,False,False,none,9,y,red,the X of the century,159.0,13.7,2.5,0.3
+W,cMIgyS34MxA,Coffeezilla,Youtuber Accidentally Exposes the Scam He's Promoting,12000000,4790000.0,2.2,2.5,4 years ago,7,53,False,False,False,real,4,y,none,[person] accidentally exposes the scam,58.0,29.7,11.0,46.5
+W,srr0rRgF2Fw,Coffeezilla,Investigating AI Deepfakes,2900000,4790000.0,0.5,0.6,8mo ago,3,26,False,False,False,real,0,n,red,investigating X,75.0,48.3,24.7,40.1
+W,04FRAsU0za0,Coffeezilla,"Exposing a $300,000,000 Scam",4800000,4790000.0,0.9,1.0,6mo ago,4,28,True,True,False,real,0,n,yellow,exposing a $N scam,115.0,25.0,2.4,24.5
+W,LgDQG-ZKRFg,MagnatesMedia,Ponzi: The Financial Idiot Who Scammed the World,4600000,1860000.0,5.6,2.5,3 years ago,8,48,False,False,False,illus,3,n,green/purple,[name]: the financial idiot who scammed the world,104.0,52.7,2.9,35.8
+W,51fWzJ-A5w4,MagnatesMedia,The Secret Chinese Company That Owns Everything,12000000,1860000.0,14.6,6.5,3 years ago,7,47,False,False,False,illus,0,n,red/green,the secret [nationality] company that owns everything,65.0,85.9,30.0,38.9
+W,fsfoqdqyykI,MagnatesMedia,The Most Illegal Business In The World: Silk Road,6000000,1860000.0,7.3,3.2,4 years ago,9,49,False,False,False,none,2,n,green/magenta,the most illegal business in the world: X,71.0,73.0,0.0,40.8
+W,0fC1uf1vYuA,Moon,Why Dying Civilisations Always Turn To Degeneracy,3400000,1820000.0,3.8,1.9,1mo ago,7,49,False,False,False,real,0,n,red,why X always turn to Y,85.0,61.4,19.5,31.7
+W,t7STD2ESmWg,Moon,TikTok Is Worse Than You Thought,7900000,1820000.0,8.9,4.3,5 years ago,6,32,False,False,False,real,0,n,red,X is worse than you thought,129.0,46.7,29.3,16.9
+W,I2O7blSSzpI,LEMMiNO,Cicada 3301: An Internet Mystery,43000000,5930000.0,6.7,7.3,8y ago,5,32,True,False,False,none,2,n,red,X: an internet mystery,17.0,9.6,4.8,87.4
+W,kd2KEHvK-q8,LEMMiNO,The Vanishing of Flight 370,30000000,5930000.0,4.7,5.1,7y ago,5,27,True,False,False,none,0,n,none,the vanishing of X,113.0,49.1,0.2,0.0
+W,GpMP6Nh3FvU,Barely Sociable,The Dark Side Of The Silk Road,13000000,1380000.0,6.2,9.4,7y ago,7,30,False,False,False,none,0,n,none,the dark side of X,127.0,0.0,0.0,39.5
+W,6zLCZ_Ic1hI,Nexpo,The Internet's Deepest Rabbit Hole,11000000,4010000.0,2.9,2.7,4mo ago,5,34,False,False,False,real,0,n,red,the internet's deepest X,19.0,52.7,16.7,69.9
+W,RUhdmIFpb-w,The Wall Street Journal,The North Korean Operatives Hiding Inside U.S. Companies | WSJ Documentary,10504499,,,,3 months ago,8,74,False,False,False,censored,2,n,red,the [enemy] hiding inside [familiar],127.0,42.9,36.4,7.3
+W,88fWUZhYb04,ColdFusion,How to Lie Your Way to $34 Billion [Nikola Motors Fraud],6400000,5270000.0,6.4,1.2,5 years ago,11,56,True,True,False,real,3,n,none,how to lie your way to $N [name],32.0,12.1,6.0,65.8
+W,64xcgvEJ3Ys,ColdFusion,"'Fake Bitcoin' - How this Woman Scammed the World, then Vanished",6900000,5270000.0,6.9,1.3,6 years ago,11,64,False,False,False,real,6,n,yellow,"'fake X' - how this woman scammed the world, then vanished",173.0,51.5,1.4,33.3
+W,uVPoq1Svz7g,Cybernews,The Most Mysterious File On The Internet,2500000,971000.0,877.2,2.6,8 months ago,7,40,False,False,False,none,0,n,red,the most mysterious file on the internet,11.0,49.6,4.8,73.0
+W,w3EYKuFGJ5c,James Jani,The Fake Genius: a $30 BILLION Fraud.,11000000,2220000.0,6.5,5.0,3y ago,7,37,True,True,False,real,0,n,red,the fake genius: a $N fraud,24.0,26.9,5.9,69.5
+L,nBSEottfIik,Folio,The Bank Heist That Fooled an Entire City,2900,1490.0,3.7,1.9,4mo ago,8,41,False,False,False,?,?,?,?,?,67.0,32.4,0.1,37.0
+L,UrDnobzyUXw,Folio,Two 14-Year-Olds Hacked a Bank ATM With the Password 123456,859,1490.0,1.1,0.6,1mo ago,10,59,True,False,False,?,?,?,?,?,214.0,19.4,0.0,7.5
+L,3yBPumXyd2E,The Empty Chair,They Stole $22M From Moving Trains. The Boss Was 21,25000,2120.0,3.5,11.8,11d ago,10,51,True,True,False,?,?,?,?,?,54.0,41.5,7.5,47.1
+L,Vpugwqp0fNA,The Empty Chair,He Helped the Feds Catch 80 People. Then He Ran,7600,2120.0,1.1,3.6,2w ago,10,47,True,False,False,?,?,?,?,?,45.0,36.2,5.5,51.5
+L,hS7yCBHKlXE,Cold Brew Files,They Chose Christmas Orders Over Their Workers' Lives? | Mayfield Candle Factory,2700,4520.0,1.0,0.6,7d ago,8,80,False,False,True,?,?,?,?,?,30.0,23.8,6.9,63.1
+L,YDll0R-6IBA,Cold Brew Files,The Funeral Home That Gave Families Concrete Instead of Ashes | Return to Nature Documentary,6300,4520.0,2.3,1.4,4w ago,10,92,False,False,False,?,?,?,?,?,73.0,34.8,8.0,36.6
+L,IlU-TezZNpQ,File X,Rockstar's Most Wanted Man,2000,9330.0,0.0,0.2,3w ago,4,26,False,False,False,?,?,?,?,?,21.0,27.0,8.2,74.2
+L,xdMjF0-Nma0,Hadalogy,Apollo 1 Fire: The Disaster 19 Years Before Challenger,11000,5890.0,13.4,1.9,2w ago,9,54,True,False,False,?,?,?,?,?,92.0,23.1,2.9,29.7
+L,svt0pnkjG0M,Gloam,Why Canada Let Him Cross 16 Times on a Fake Passport,5300,8640.0,0.8,0.6,3d ago,11,52,True,False,False,?,?,?,?,?,36.0,24.5,4.8,66.0
+L,IbHIJaF81XM,Fortune & Fall,The $1 Trillion AI Boom Is Starting to Crack,16000,7400.0,12.3,2.2,1mo ago,9,44,True,True,False,?,?,?,?,?,67.0,50.7,5.6,38.7

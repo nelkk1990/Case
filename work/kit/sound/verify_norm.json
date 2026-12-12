@@ -1,0 +1,1055 @@
+[
+{
+"file": "norm/boom/boom_fr165109_low_movie_boom_mp3.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -18.2,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/boom/boom_fr255111_cinematic_boom_rhapsodize_wav.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -16.1,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/boom/boom_mi2297_bass_rumble_hum.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -13.0,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/cardboard/cardboard_fr364932_hit_tap_strike_cardboard_box_13_times_wa.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -17.9,
+"SP": -1.6,
+"TP": -1.1
+},
+{
+"file": "norm/cardboard/cardboard_fr465451_foley_cardboard_box_drop_wav.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -22.8,
+"SP": -2.0,
+"TP": -2.0
+},
+{
+"file": "norm/city_night/city_night_fr427841_ambience_city_quiet_night_air_tone.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -22.9,
+"SP": -3.1,
+"TP": -3.1
+},
+{
+"file": "norm/city_night/city_night_fr473718_kitchen_ambience_at_night_wav.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -23.0,
+"SP": -11.5,
+"TP": -11.4
+},
+{
+"file": "norm/city_night/city_night_mi2678_urban_city_ambience_at_night.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -22.9,
+"SP": -3.6,
+"TP": -2.9
+},
+{
+"file": "norm/city_night/city_night_mi2926_future_city_urban_ambience.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -23.0,
+"SP": -6.9,
+"TP": -6.9
+},
+{
+"file": "norm/counter/counter_fr209578_cash_register_purchase.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -17.3,
+"SP": -2.3,
+"TP": -1.1
+},
+{
+"file": "norm/counter/counter_mi1119_hard_typewriter_click.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -70.0,
+"SP": -1.2,
+"TP": -1.1
+},
+{
+"file": "norm/counter/counter_mi1131_mechanical_tool_click.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -20.0,
+"SP": -1.7,
+"TP": -1.1
+},
+{
+"file": "norm/counter/counter_mi2857_gear_fast_lock_tap.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -23.5,
+"SP": -1.2,
+"TP": -1.1
+},
+{
+"file": "norm/counter/counter_mi2858_gear_metallic_lock_sound.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -20.9,
+"SP": -1.2,
+"TP": -1.1
+},
+{
+"file": "norm/drone/drone_mi1177_deep_cinematic_wind_hum.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -22.9,
+"SP": -5.3,
+"TP": -5.3
+},
+{
+"file": "norm/glitch/glitch_fr369145_glitch_noise_1_electrical_transmission_p.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -21.0,
+"SP": -3.4,
+"TP": -1.1
+},
+{
+"file": "norm/glitch/glitch_fr371603_odd_glitch_wav.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -18.7,
+"SP": -1.7,
+"TP": -1.1
+},
+{
+"file": "norm/glitch/glitch_fr424374_glitched_sound_2_wav.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -18.6,
+"SP": -1.3,
+"TP": -1.1
+},
+{
+"file": "norm/glitch/glitch_mi1022_cinematic_sci_fi_glitch.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -8.7,
+"SP": -1.6,
+"TP": -1.1
+},
+{
+"file": "norm/glitch/glitch_mi1457_glitch_static.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -18.2,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/glitch/glitch_mi2548_digital_signal_interference.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -19.1,
+"SP": -1.2,
+"TP": -1.1
+},
+{
+"file": "norm/glitch/glitch_mi2563_broken_radio_frequency_signal.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -11.2,
+"SP": -1.2,
+"TP": -1.1
+},
+{
+"file": "norm/glitch/glitch_mi2595_small_electric_glitch.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -12.7,
+"SP": -2.2,
+"TP": -1.1
+},
+{
+"file": "norm/glitch/glitch_mi2946_virtual_quick_glitch.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -14.2,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/glitch/glitch_mi2951_digital_glitch_break.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -22.2,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/heartbeat/heartbeat_fr332820_heartbeat_80bpm_wav.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -23.2,
+"SP": -2.0,
+"TP": -2.0
+},
+{
+"file": "norm/heartbeat/heartbeat_fr688735_heartbeat_97_bpm.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -12.5,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/heartbeat/heartbeat_mi494_slow_heartbeat.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -22.9,
+"SP": -7.0,
+"TP": -7.0
+},
+{
+"file": "norm/heartbeat/heartbeat_mi498_deep_heartbeat_impact.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -16.5,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/heartbeat/heartbeat_mi559_horror_deep_drum_heartbeat.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -20.3,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/impact/impact_fr408141_cinematic_low_pitch_impact.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -17.5,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/impact/impact_fr523783_boom_explosion.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -15.7,
+"SP": -1.2,
+"TP": -1.1
+},
+{
+"file": "norm/impact/impact_mi1143_cinematic_whoosh_deep_impact.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -13.4,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/impact/impact_mi2299_short_bass_hit.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -16.4,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/impact/impact_mi2300_knocking_sub_bass.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -15.8,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/impact/impact_mi563_drum_deep_impact.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -21.3,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/impact/impact_mi677_cinematic_glass_hit_suspense.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -16.2,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/impact/impact_mi784_reverse_cinematic_impact_trailer.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -13.4,
+"SP": -1.3,
+"TP": -1.1
+},
+{
+"file": "norm/impact/impact_mi788_big_cinematic_impact.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -16.4,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/laptop_fan/laptop_fan_fr184565_computer_fan.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -22.9,
+"SP": -13.7,
+"TP": -13.6
+},
+{
+"file": "norm/laptop_fan/laptop_fan_fr496750_computer_fan_loopable_background_noise.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -22.9,
+"SP": -11.7,
+"TP": -10.9
+},
+{
+"file": "norm/mouse/mouse_fr213004_mouse_click_wav.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -28.9,
+"SP": -1.9,
+"TP": -1.1
+},
+{
+"file": "norm/mouse/mouse_fr678248_mouse_click_sound_mp3.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -24.6,
+"SP": -1.2,
+"TP": -1.1
+},
+{
+"file": "norm/mouse/mouse_mi275_fast_double_click_on_mouse.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -70.0,
+"SP": -2.7,
+"TP": -1.1
+},
+{
+"file": "norm/mouse/mouse_mi2997_clear_mouse_clicks.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -25.2,
+"SP": -1.2,
+"TP": -1.1
+},
+{
+"file": "norm/music/music_fr_creepy_piano_1.wav",
+"kind": "music",
+"fixed": false,
+"ok": true,
+"I": -16.0,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/music/music_fr_creepy_piano_3.wav",
+"kind": "music",
+"fixed": false,
+"ok": true,
+"I": -15.9,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/music/music_fr_dangerous_voyage.wav",
+"kind": "music",
+"fixed": false,
+"ok": true,
+"I": -16.0,
+"SP": -1.1,
+"TP": -1.0
+},
+{
+"file": "norm/music/music_fr_somethings_out_there.wav",
+"kind": "music",
+"fixed": false,
+"ok": true,
+"I": -16.4,
+"SP": -3.1,
+"TP": -3.1
+},
+{
+"file": "norm/music/music_fr_somewhere_in_the_dark.wav",
+"kind": "music",
+"fixed": false,
+"ok": true,
+"I": -16.0,
+"SP": -5.4,
+"TP": -5.1
+},
+{
+"file": "norm/music/music_op_ancient_grudge.wav",
+"kind": "music",
+"fixed": false,
+"ok": true,
+"I": -16.0,
+"SP": -6.6,
+"TP": -6.5
+},
+{
+"file": "norm/music/music_op_approach.wav",
+"kind": "music",
+"fixed": false,
+"ok": true,
+"I": -16.0,
+"SP": -5.2,
+"TP": -5.0
+},
+{
+"file": "norm/music/music_op_bleak_terminal.wav",
+"kind": "music",
+"fixed": false,
+"ok": true,
+"I": -15.9,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/music/music_op_ghosts_in_the_machine.wav",
+"kind": "music",
+"fixed": false,
+"ok": true,
+"I": -15.9,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/music/music_op_menacing_otherworld.wav",
+"kind": "music",
+"fixed": false,
+"ok": true,
+"I": -16.0,
+"SP": -4.1,
+"TP": -4.1
+},
+{
+"file": "norm/music/music_op_omen.wav",
+"kind": "music",
+"fixed": false,
+"ok": true,
+"I": -16.0,
+"SP": -6.4,
+"TP": -6.4
+},
+{
+"file": "norm/music/music_op_pondering_the_cosmos.wav",
+"kind": "music",
+"fixed": false,
+"ok": true,
+"I": -16.0,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/music/music_op_the_creep.wav",
+"kind": "music",
+"fixed": false,
+"ok": true,
+"I": -16.0,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/music/music_op_the_stalker.wav",
+"kind": "music",
+"fixed": false,
+"ok": true,
+"I": -16.5,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/music/music_op_we_re_lost.wav",
+"kind": "music",
+"fixed": false,
+"ok": true,
+"I": -16.1,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/notify/notify_fr242855_friend_request.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -7.4,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/notify/notify_fr415762_notification_correct.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -13.5,
+"SP": -1.4,
+"TP": -1.1
+},
+{
+"file": "norm/notify/notify_mi2354_message_pop_alert.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -22.5,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/notify/notify_mi2356_dry_pop_up_notification_alert.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -70.0,
+"SP": -1.6,
+"TP": -1.1
+},
+{
+"file": "norm/paper/paper_fr459446_15_cardboard_box_handling_mp3.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -29.2,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/paper/paper_fr464302_paperslide_wav.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -14.6,
+"SP": -2.3,
+"TP": -1.1
+},
+{
+"file": "norm/paper/paper_fr46631_sliding_paper_on_table_wav.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -22.6,
+"SP": -2.3,
+"TP": -2.3
+},
+{
+"file": "norm/paper/paper_fr578712_moving_and_handling_cardboard_wav.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -23.3,
+"SP": -2.0,
+"TP": -2.0
+},
+{
+"file": "norm/paper/paper_mi1530_paper_slide.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -24.9,
+"SP": -1.2,
+"TP": -1.1
+},
+{
+"file": "norm/paper/paper_mi2368_signing_on_a_paper.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -13.9,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/paper/paper_mi2379_papers_being_moved_or_wrinkling.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -29.0,
+"SP": -1.2,
+"TP": -1.1
+},
+{
+"file": "norm/paper/paper_mi2380_paper_quick_movement.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -20.7,
+"SP": -1.7,
+"TP": -1.1
+},
+{
+"file": "norm/paper/paper_mi2386_pages_of_paper_moving.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -24.6,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/paper/paper_mi2995_stapling_paper.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -22.9,
+"SP": -2.5,
+"TP": -1.1
+},
+{
+"file": "norm/phone_buzz/phone_buzz_fr346711_phone_vibrate_long_wav.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -9.8,
+"SP": -1.3,
+"TP": -1.1
+},
+{
+"file": "norm/phone_buzz/phone_buzz_fr529979_phone_vibrate_wav.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -10.7,
+"SP": -1.3,
+"TP": -1.1
+},
+{
+"file": "norm/rain_glass/rain_glass_fr158692_distant_thunder_and_rain_from_half_open_.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -23.0,
+"SP": -2.0,
+"TP": -2.0
+},
+{
+"file": "norm/rain_glass/rain_glass_fr243781_rain_against_window_2.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -23.0,
+"SP": -2.0,
+"TP": -2.0
+},
+{
+"file": "norm/rain_glass/rain_glass_mi1247_long_rain_ambience.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -23.0,
+"SP": -3.6,
+"TP": -3.6
+},
+{
+"file": "norm/rain_glass/rain_glass_mi1248_heavy_rain_on_car_glass_interior.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -22.9,
+"SP": -7.9,
+"TP": -7.9
+},
+{
+"file": "norm/riser/riser_fr685256_riser_sound_effect_short_wav.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -12.5,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/riser/riser_fr789101_long_tension_riser.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -23.0,
+"SP": -15.7,
+"TP": -15.7
+},
+{
+"file": "norm/riser/riser_mi1144_short_space_stutter_intro_riser.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -17.1,
+"SP": -1.3,
+"TP": -1.1
+},
+{
+"file": "norm/riser/riser_mi632_cinematic_drama_riser.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -23.0,
+"SP": -10.4,
+"TP": -10.4
+},
+{
+"file": "norm/riser/riser_mi786_cinematic_suspense_swell.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -13.9,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/riser/riser_mi790_cinematic_trailer_riser.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -16.9,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/roomtone_office/roomtone_office_fr135097_room_tone_office_quiet_distant_traffic_w.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -23.0,
+"SP": -9.5,
+"TP": -9.5
+},
+{
+"file": "norm/roomtone_office/roomtone_office_fr203306_room_tone_office_13.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -23.0,
+"SP": -2.0,
+"TP": -2.0
+},
+{
+"file": "norm/roomtone_office/roomtone_office_mi447_office_ambience.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -23.4,
+"SP": -2.3,
+"TP": -2.0
+},
+{
+"file": "norm/server_hum/server_hum_fr353159_room_tone_sci_fi_large_hall.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -23.0,
+"SP": -9.9,
+"TP": -9.9
+},
+{
+"file": "norm/server_hum/server_hum_fr429188_electrical_server_room.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -23.0,
+"SP": -8.6,
+"TP": -8.6
+},
+{
+"file": "norm/shutter/shutter_fr376205_camera_shutter_wav.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -25.9,
+"SP": -1.9,
+"TP": -1.1
+},
+{
+"file": "norm/shutter/shutter_fr520684_contarex_camera_shutter_wav.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -24.3,
+"SP": -2.6,
+"TP": -1.1
+},
+{
+"file": "norm/shutter/shutter_mi1133_camera_shutter_click.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -70.0,
+"SP": -1.4,
+"TP": -1.1
+},
+{
+"file": "norm/shutter/shutter_mi1430_camera_shutter_hard_click.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -21.1,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/shutter/shutter_mi1432_camera_digital_shutter.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -23.3,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/stamp/stamp_fr470710_traditional_stamp_wav.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -16.4,
+"SP": -1.4,
+"TP": -1.1
+},
+{
+"file": "norm/stamp/stamp_fr683031_thump_mp3.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -15.0,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/tape/tape_fr119094_packing_tape_quick_1_2_aif.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -15.4,
+"SP": -3.2,
+"TP": -1.1
+},
+{
+"file": "norm/tape/tape_fr151446_ripping_unravelling_packaging_tape.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -17.4,
+"SP": -3.6,
+"TP": -1.1
+},
+{
+"file": "norm/typing/typing_fr346589_laptop_keyboard.wav",
+"kind": "bed",
+"fixed": false,
+"ok": false,
+"I": -25.0,
+"SP": -2.4,
+"TP": -2.4
+},
+{
+"file": "norm/typing/typing_fr466466_typing_on_keyboard.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -23.3,
+"SP": -2.0,
+"TP": -2.0
+},
+{
+"file": "norm/typing/typing_fr489424_typing_on_a_keyboard.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -23.0,
+"SP": -2.0,
+"TP": -2.0
+},
+{
+"file": "norm/typing/typing_fr685984_keyboard_typing_sounds_modded_omnikey_10.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -21.1,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/typing/typing_mi1386_keyboard_typing.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -23.3,
+"SP": -2.4,
+"TP": -2.4
+},
+{
+"file": "norm/typing/typing_mi2531_typing_on_a_laptop_keyboard.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -22.9,
+"SP": -4.1,
+"TP": -4.1
+},
+{
+"file": "norm/typing/typing_mi2533_single_key_type.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -23.9,
+"SP": -1.2,
+"TP": -1.1
+},
+{
+"file": "norm/typing/typing_mi2537_laptop_keyboard_typing_sequence.wav",
+"kind": "bed",
+"fixed": false,
+"ok": true,
+"I": -23.4,
+"SP": -2.3,
+"TP": -2.0
+},
+{
+"file": "norm/whoosh/whoosh_fr423799_little_whoosh_2.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -16.5,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/whoosh/whoosh_fr449996_whoosh_short_mid_wav.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -19.3,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/whoosh/whoosh_fr486234_whoosh_for_whip_zoom.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -15.8,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/whoosh/whoosh_mi1474_transition_windy_swoosh.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -11.8,
+"SP": -1.3,
+"TP": -1.1
+},
+{
+"file": "norm/whoosh/whoosh_mi1486_cinematic_tunnel_reverb_woosh.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -13.5,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/whoosh/whoosh_mi1490_fast_whoosh_transition.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -15.6,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/whoosh/whoosh_mi1492_cinematic_whoosh_fast_transition.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -13.5,
+"SP": -1.0,
+"TP": -1.0
+},
+{
+"file": "norm/whoosh/whoosh_mi2630_terror_sweep_of_darkness.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -15.4,
+"SP": -1.2,
+"TP": -1.1
+},
+{
+"file": "norm/whoosh/whoosh_mi787_cinematic_whoosh_stutter.wav",
+"kind": "oneshot",
+"fixed": false,
+"ok": true,
+"I": -12.0,
+"SP": -1.2,
+"TP": -1.1
+}
+]

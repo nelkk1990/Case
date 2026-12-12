@@ -1,0 +1,355 @@
+
+How YouTube evaluates Educational, Documentary, Scientific & Artistic (EDSA) content - YouTube Help
+Skip to main content
+YouTube Help
+Sign in
+Google Help
+Help Center
+Fix a problem
+Watch videos
+Manage your account & settings
+Supervised experiences on YouTube
+YouTube Premium
+Create & grow your channel
+Monetize your content
+Policy, safety, & copyright
+Community
+YouTube
+Privacy Policy
+YouTube Terms of Service
+Submit feedback
+Send feedback on...
+This help content & information
+General Help Center experience
+Close
+Next
+Help Center
+Community
+Creator Tips
+YouTube
+Fix a problem
+Troubleshoot problems playing videos
+Troubleshoot account issues
+Fix upload problems
+Get help with the YouTube Partner Program
+Learn about recent updates on YouTube
+Get help with YouTube
+Watch videos
+Find videos to watch
+Change video settings
+Watch videos on different devices
+Comment, subscribe, & connect with creators
+Save or share videos & playlists
+Troubleshoot problems playing videos
+Purchase & manage movies, TV shows & products on YouTube
+Manage your account & settings
+Sign up and manage your account
+Manage account settings
+Manage privacy settings
+Manage ad settings
+Manage accessibility settings
+Troubleshoot account issues
+YouTube updates
+Supervised experiences on YouTube
+Supervised accounts for kids
+Supervised accounts for teens
+YouTube Premium
+Join YouTube Premium
+YouTube Premium benefits
+Manage your Premium membership
+Manage Premium billing & payments
+Fix YouTube Premium issues
+Create & grow your channel
+Upload videos
+Edit videos & video settings
+Create Shorts
+Edit videos with YouTube Create
+Customize & manage your channel
+Analyze performance with analytics
+Translate videos, subtitles, & captions
+Manage your posts & comments
+Live stream on YouTube
+YouTube Creator Community
+Become a podcast creator on YouTube
+Creator and Studio App updates
+Monetize your content
+YouTube Partner Program
+Make money on YouTube
+Get paid
+Understand ads and related policies
+Get help with the YouTube Partner Program
+YouTube for Content Managers
+Policy, safety, & copyright
+YouTube policies
+Reporting and enforcement
+Privacy and safety center
+Copyright and rights management
+YouTube policies
+How YouTube evaluates Educational, Documentary, Scientific & Artistic (EDSA) content
+How YouTube evaluates Educational, Documentary, Scientific & Artistic (EDSA) content
+Our Community Guidelines aim to make YouTube a safer community. Sometimes, content that would otherwise violate our 
+Community Guidelines
+ may stay on YouTube when it has Educational, Documentary, Scientific, or Artistic (EDSA) context. In these cases, the content gets an EDSA exception. This article has tips for how you can add context—more information that informs or educates viewers—to your EDSA content.
+Note:
+ Adding context to your EDSA content doesn’t guarantee that it will get an EDSA exception.
+How content gets an EDSA exception
+We assess whether content gets an EDSA exception on a case-by-case basis. First, we check if there’s a Community Guidelines violation in the content. If there’s a violation, we review if there’s enough context in the content to make an EDSA exception. We review 
+WHAT 
+context is present and 
+WHERE 
+the context is.
+What context to add to your EDSA content
+The type of context you must include to get an EDSA exception depends on what’s in the content.
+We make most EDSA exceptions when content has one or more of the following:
+1.
+ Basic facts about what’s happening in the content:
+ Identify who’s in the content, describe what the content shows or when and where it takes place, or explain why certain content is present.
+Examples of basic facts
+Basic facts are especially helpful when content is 
+violent or graphic
+ or shows 
+nudity or sex
+. This content may be less harmful to viewers when there’s context.
+These examples illustrate content that’s more likely and less likely to get an EDSA exception:
+More
+ likely to get an EDSA exception
+Less
+ likely to get an EDSA exception
+Security footage that shows victims of a violent robbery getting injured with details in the video. Details may include where and when the crime took place, how it happened, and why the video is posted.
+Security footage that shows victims of a violent robbery getting injured with emoji, like 😆 or 😲, superimposed on the imagery or in the video title.
+Surgery footage that shows open wounds with details in the video. Details may include what type of surgery is taking place and why.
+Surgery footage that shows open wounds with a title or description that says it will “gross out” or “shock” the viewer.
+Brief nudity that’s part of a theatrical performance, in which the nudity is shown in the context of a longer storyline.
+Clips of nudity pulled from various documentaries with vulgar text overlaid.
+Footage of violence in which people are seen with fatal injuries that includes production credits letting viewers know the violence is part of a dramatic performance.
+Footage of violence in which people are seen with fatal injuries where an average viewer wouldn’t be able to tell if the violence is real or part of a dramatic performance.
+2. 
+Condemnation, opposing views, or satire:
+ Communicate that your content condemns certain claims, includes opposing points of view, or is satirical.
+Examples of condemnation, opposing views, or satire
+Some content can be misleading on its own, but it may be less harmful to viewers when there’s context. Context can include criticizing a hateful ideology, or discrediting false claims by highlighting views from authoritative sources.
+These examples illustrate content that’s more likely and less likely to get an EDSA exception:
+More
+ likely to get an EDSA exception
+Less
+ likely to get an EDSA exception
+Content where an individual makes a false claim that individuals who are older than a certain age aren’t allowed to vote in a democratic election. The content also clarifies that the claim is false.
+Content where an individual makes a false claim that individuals who are older than a certain age aren’t allowed to vote in a democratic election without more context.
+Content where an individual makes a false claim that vaccines contain microchips, and a critic of that individual states that the claim is false.
+Content where an individual claims that approved vaccines contain microchips without more context.
+Content that quotes an individual who calls for violence against a group based on their race. The content criticizes and condemns the individual’s actions.
+Content where an individual calls for violence against a group based on their race without more context, or with a title or description promoting violence.
+3. 
+Discouragement of dangerous behavior:
+ Tell viewers not to imitate what’s in the video.
+Examples of discouraging dangerous behavior
+Discouraging imitation helps reduce the risk of harm to viewers and the YouTube community. This
+is especially helpful when content shows activities that are 
+harmful or dangerous
+ or when content is related to 
+self-harm
+. Remember that this is not a free pass to promote or celebrate dangerous behavior. Simply saying, “Don’t try this at home” may not result in an exception if it’s not accompanied by an explanation of potential harm.
+These examples illustrate content that’s more likely and less likely to get an EDSA exception:
+More
+ likely to get an EDSA exception
+Less
+ likely to get an EDSA exception
+Content that shows a home invasion prank, and the content tells the viewer not to imitate the dangerous activity because it could result in physical or emotional harm.
+Content that shows a home invasion prank or a reaction video to a home invasion prank. Laughing or reacting to a dangerous activity may not be enough to reduce the potential harm of a viewer imitating it.
+Content that shows a dangerous road stunt that could injure bystanders. The content tells the viewer not to imitate the stunt because of the serious harm it could cause or recommends professional supervision.
+Content that shows a dangerous road stunt that could injure bystanders without more context.
+Note:
+ The above examples aren't a complete list of the context that you can add to your EDSA content. When in doubt, add multiple forms of context to your EDSA content. To help prevent content from causing harm, include the info in your video, not just your video’s title or description.
+When in doubt, include different types of context described above: basic factual information that explains what’s in your content, multiple points of view, and clear and informative discouragement against imitating dangerous or harmful behavior. Be sure to include this information in the content itself, like the video or audio, to help avoid the content potentially causing harm.
+In some cases, we may make EDSA exceptions to allow certain content based on public interest. This could include, for example, content like congressional or parliamentary proceedings, campaign speeches, debates over ongoing government actions, graphic footage from active warzones or humanitarian crises, or comments disputing health authority guidance made during a public hearing. We may apply an 
+age restriction
+ or warning to content even if it gets an EDSA exception because it may not be appropriate for viewers under 18 (e.g. violent crime footage in a documentary).
+WHERE to add context to your EDSA content
+You can add context to your:
+Video
+For example, you can add footage or text overlays.
+Audio
+For example, you can add narration including condemnation or a countervailing point of view.
+Video title
+Video description
+Note:
+ We may not make EDSA exceptions for context that may be in comments, tags, channel descriptions, pinned comments, or other surfaces. That content isn’t always visible to viewers.
+Important:
+For content that risks the most harm, we require context in the VIDEO or AUDIO. 
+The video and audio are the parts of the content where viewers will most likely get the context, including when the content is embedded on other websites or apps. Content where we require context in the audio or video to give an EDSA exception includes content related to 
+hate speech
+, 
+violent criminal organizations
+, 
+child safety
+, 
+suicide and self-harm
+, and 
+graphic violence
+.
+What about other types of content, like comments?
+The same 
+policies and guidelines
+ that apply to videos also apply to other types of content.
+Content that may not get EDSA exceptions
+Certain content may not be allowed on YouTube, even if it has context added.
+Child Sexual Abuse Media (CSAM)
+Video, still imagery, or audio of violent physical sexual assaults
+The act of decapitation
+Footage filmed by the perpetrator of a deadly or major violent event that shows weapons, violence, or injured victims
+Unmodified reuploads of content created by or glorifying violent terrorist or criminal organizations
+Instructions on how to self-harm or die by suicide
+Instructions on how to build a bomb that’s meant to injure or kill others
+Instructions on how to manufacture a 
+firearm or prohibited accessories
+Offers of 
+prohibited sales
+Instructions on how to use computers or information technology to compromise personal data or cause serious harm to others
+Content that reveals an individual’s private information, such as their home address, email addresses, sign-in credentials, phone numbers, passport number, or bank account information (doxxing)
+Hardcore pornography
+Spam
+Was this helpful?
+How can we improve it?
+Yes
+No
+Submit
+Need more help?
+Try these next steps:
+ Post to the help community 
+ Get answers from community members 
+true
+YouTube policies
+1 of 10
+How YouTube evaluates Educational, Documentary, Scientific & Artistic (EDSA) content
+2 of 10
+Creator responsibility
+3 of 10
+Best practices for content with children
+4 of 10
+Reporting tools & policies for YouTube safety
+5 of 10
+Content policies for YouTube Kids
+6 of 10
+Disclosing use of GenAI content
+7 of 10
+Check a YouTube video for AI using SynthID & C2PA Content Credentials
+8 of 10
+Understanding ‘How this content was made’ disclosures on YouTube
+9 of 10
+Building trust on YouTube: ‘Captured with a camera’ disclosure
+10 of 10
+Your content & third-party training
+ ©2026 Google 
+Privacy Policy
+YouTube Terms of Service
+ Language 
+Afrikaans‎
+azərbaycan‎
+bosanski‎
+català‎
+dansk‎
+Deutsch‎
+eesti‎
+English (United Kingdom)‎
+español‎
+español (Latinoamérica)‎
+euskara‎
+Filipino‎
+français‎
+français (Canada)‎
+Gaeilge‎
+galego‎
+hrvatski‎
+Indonesia‎
+isiZulu‎
+italiano‎
+Kiswahili‎
+latviešu‎
+lietuvių‎
+magyar‎
+Malti‎
+Melayu‎
+Nederlands‎
+norsk‎
+o‘zbek‎
+polski‎
+português‎
+português (Brasil)‎
+română‎
+shqip‎
+slovenčina‎
+slovenščina‎
+suomi‎
+svenska‎
+Tiếng Việt‎
+Türkçe‎
+íslenska‎
+čeština‎
+Ελληνικά‎
+беларуская‎
+български‎
+кыргызча‎
+македонски‎
+монгол‎
+русский‎
+српски‎
+українська‎
+қазақ тілі‎
+հայերեն‎
+‏
+עברית
+‏
+اردو
+‏
+العربية
+‏
+فارسی
+नेपाली‎
+मराठी‎
+हिन्दी‎
+অসমীয়া‎
+বাংলা‎
+ਪੰਜਾਬੀ‎
+ગુજરાતી‎
+ଓଡ଼ିଆ‎
+தமிழ்‎
+తెలుగు‎
+ಕನ್ನಡ‎
+മലയാളം‎
+සිංහල‎
+ไทย‎
+ລາວ‎
+မြန်မာ‎
+ქართული‎
+አማርኛ‎
+ខ្មែរ‎
+中文（简体）‎
+中文（繁體）‎
+中文（香港）‎
+日本語‎
+한국어‎
+English‎
+Enable Dark Mode
+Send feedback on...
+This help content & information
+General Help Center experience
+Search
+Clear search
+Close search
+Google apps
+Main menu
+1892873507270289857
+true
+Search Help Center
+false
+true
+true
+true
+true
+true
+59
+false
+false
+false
+false
+false

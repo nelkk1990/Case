@@ -1,0 +1,37 @@
+{
+ "handle": "@Neo",
+ "name": "neo",
+ "channelId": "UCRN5iGdeymwClFuVIQB10tQ",
+ "desc": "",
+ "latest": [
+  {
+   "id": "PL788F4D6EBC4A4E2E",
+   "title": "1111",
+   "meta": [
+    "Playlist",
+    "View full playlist"
+   ],
+   "dur": [
+    "1 video"
+   ]
+  },
+  {
+   "id": "FLRN5iGdeymwClFuVIQB10tQ",
+   "title": "Favorites",
+   "meta": [
+    "Playlist",
+    "View full playlist"
+   ],
+   "dur": [
+    "3 videos"
+   ]
+  }
+ ],
+ "about": {
+  "subscriberCountText": "321 subscribers",
+  "viewCountText": null,
+  "videoCountText": null,
+  "joinedDateText": "Joined Aug 29, 2005",
+  "country": null
+ }
+}

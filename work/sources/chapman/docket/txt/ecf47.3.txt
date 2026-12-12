@@ -1,0 +1,186 @@
+       Case 1:24-cr-00220-RDM           Document 47-3        Filed 08/14/25      Page 1 of 6
+
+
+
+
+IMPACT STATEMENT
+CASE REFERENCE: U.S. Department of Justice - VNS - Investigative Case 223H-PX-
+3791464 - Court Case 24-CR-00220
+COMPANY NAME: Jeenie, Inc.
+SUBMITTED BY: Chris Ceresini
+DATE: [Date of Submission]
+
+Introduction
+I am submitting this impact statement on behalf of Jeenie, Inc. regarding the fraudulent
+employment of Christine Chapman during the period of 4/1/23 to 11/22/23. Our company was
+deliberately misled into hiring this individual based on falsified credentials, qualifications, and
+identity.
+
+Financial Impact
+1. Direct Monetary Losses
+
+a) Compensation Fraudulently Obtained
+
+   භ   Base Salary/Wages: $92,613.64
+   භ   Benefits: (health insurance, retirement contributions): $9,283.05
+   භ   Expense Reimbursements: $0
+   භ   Total Compensation Fraudulently Obtained: $101,896.69
+
+b) Recruitment and Onboarding Costs
+
+   භ   Equipment/Technology Provided: $3,960.16
+   භ   Total Recruitment and Onboarding Costs: $3,960.16
+
+c) Additional Financial Damages
+
+   භ   Cost of Internal Investigation: $50,000
+   භ   Legal Fees: $6,244
+   භ   Total Additional Costs: $66,244
+
+TOTAL QUANTIFIABLE FINANCIAL IMPACT (MINUS COMPENSATION):
+$70,204.16
+       Case 1:24-cr-00220-RDM         Document 47-3        Filed 08/14/25     Page 2 of 6
+
+
+
+
+Operational Impact
+1. Productivity Losses
+
+   භ   Estimated hours of management time diverted to address the situation: 25 Hours
+   භ   Estimated productivity loss:
+           o Our Chief Technology Officer (CTO), who oversees all technological strategy
+              and operations for our company, was required to devote substantial time to this
+              investigation. During this period, working hours were diverted to
+                  ඵ Gathering and reviewing employment records and digital communications
+                  ඵ Participating in multiple interviews with DOJ investigators
+                  ඵ Reconstructing the timeline of the fraudulent worker's hiring and activities
+                  ඵ Identifying potentially compromised systems and intellectual property
+                  ඵ Coordinating internal technical forensic efforts
+
+2. Security and Compliance Concerns
+
+   ● Beyond these quantifiable losses, the organization also experienced severe intangible
+     impacts including:
+         ○ Potential compromise of intellectual property with lasting competitive
+             implications
+         ○ Risk of data exposure to unauthorized international entities
+         ○ Damage to our security reputation in the industry
+         ○ Team morale challenges and increased anxiety about security protocols
+         ○ Diversion of executive focus from core business objectives to crisis management
+   ● This critical security breach and subsequent investigation highlight the catastrophic
+     consequences of a single fraudulent hiring incident. The unauthorized overseas
+     outsourcing of sensitive work created vulnerabilities that required our CTO's direct
+     intervention at significant cost to our company's operational effectiveness, data security,
+     strategic positioning, and financial performance.
+
+3. Impact Statement
+
+   භ   The extensive time our CTO was forced to dedicate to this investigation and security
+       remediation represents an extraordinary but necessary allocation of our most valuable
+       technical leadership resource, without which the company would have faced even more
+       severe consequences.
+
+Requested Relief
+Based on the impacts outlined above, we respectfully request the court to consider:
+
+   1. Full restitution in the amount of $100,000 to cover our direct financial losses
+   2. Additional compensation for operational disruption in the amount of $50,000
+Case 1:24-cr-00220-RDM   Document 47-3   Filed 08/14/25   Page 3 of 6
+Case 1:24-cr-00220-RDM   Document 47-3   Filed 08/14/25   Page 4 of 6
+4/7/23, 9:09 AM       Case 1:24-cr-00220-RDM                       Document
+                                                                     Jeenie Mail -47-3      Filed
+                                                                                   Fwd: Thank you for08/14/25
+                                                                                                      your order.            Page 5 of 6
+
+
+                  Product / Description                                              Quantity                    Price                          Total
+
+
+                  14-inch MacBook Pro - Space Gray                                   1                           $3,499.00                $3,499.00
+                  Z17H
+                  Configuration
+                  • Apple M2 Max with 12‑core CPU, 30‑core GPU, 16‑core
+                  Neural Engine
+                  • 64GB unified memory
+                  • 96W USB-C Power Adapter
+                  • 1TB SSD storage
+                  • Three Thunderbolt 4 ports, HDMI port, SDXC card slot,
+                  headphone jack, MagSafe 3 port
+                  • INPUT 065-CDWP Touch ID
+                  • 14-inch Liquid Retina XDR display²
+                  • MOUSE AND TRACKPAD 065-CDWM Force Touch
+                  Trackpad
+                  • PRO APPS BUNDLE FOR EDU 065-CF1J NONE
+                  • SW FINAL CUT PRO 065-CF1L NONE
+                  • SW LOGIC PRO 065-CF1N NONE
+                  • Backlit Magic Keyboard with Touch ID - US English
+                  • Accessory Kit
+
+
+
+                  AC+ FOR MACBOOK PRO 14-INCH M2-PHX                                 1                           $237.00                     $237.00
+                  SGC12LL/A
+
+
+
+                                                                                   Subtotal                                               $3,736.00
+                                                                                   Tax                                                      $224.16
+                                                                                   Order Total                                            $3,960.16
+
+
+
+
+                  If you have any questions concerning your order, please contact your Business Team.
+                  Apple, Bethesda Row
+                  4860 Bethesda Avenue
+                  Bethesda Maryland 20814
+                  bethesdabusiness@apple.com
+                  1-301-6340883
+
+
+
+
+            This order is subject to the terms and conditions of your direct customer agreement with Apple. If you do not have a direct customer agreement,
+            please see our Sales and Refund Policies.
+
+            Copyright © 2023 Apple Inc. All rights reserved.
+
+            Terms of Use | Privacy Policy | Sales and Refunds
+
+
+
+
+https://mail.google.com/mail/u/0/?ik=73444e3321&view=pt&search=all&permthid=thread-f:1762466149689197671&simpl=msg-f:1762466149689197671                      2/2
+                                                                                                                                                                                                                                                                                                                                              Case 1:24-cr-00220-RDM               Document 47-3           Filed 08/14/25       Page 6 of 6
+
+
+
+
+                                                Payroll Register Excel with Employer Charges
+Company Code : 14BC                                             Page No : 1
+Company Name : Jeenie                                                                                 Run Date : 05/03/2024 11:08:34 AM
+Invoice Date Between 01/01/2023 -> 12/31/2023
+                                                                                                                                                                                                                                       Gross Wages                                                                                                              Taxes - EE                                                      Net Pay                                                 Taxes - ER                                                                        Employer Paid Benefits                                    Workers Comp Fee                      Returned Deductions                        Fees              Total Client Charges
+                                                                                                                                          Invoice   Pay End       Invoice                                 Regular           Overtime                         Holiday          Holiday       Gross Wages -        Federal FICA Med      Federal                  Federal                 State                                                FICA                                Federal                 State Unemployment       Taxes - ER -                      Long-Term             Employer Paid Benefits -        Workers                                  Return              Returned            Service                    Total Client
+Employee Name                                   Employee ID Department Long Descr Location Long Descr Pay Frequency Descr Long            Number    Date          Date         Regular Hours Regular Rate Earnings          Hours              Holiday       (hrs)            (rate)        Totals               Hospital Ins / EE     OASDI/Disability - EE    Withholding             Withholding       Taxes - EE - Totals Net Pay        Medicare       FICA OASDI FUTA Debt Unemployment            Taxes                    Totals              Life and AD&D Disability            Totals                          Comp           Workers Comp Fee - Totals Deduction           Deductions - Totals Fee          Fees - Totals Charges
+L       ,Scott M                                00010563015 Engineering           Arizona             Semimonthly                         8445813    04/15/2023   04/25/2023           80.00      $72.12        6,250.00                0 00                                                         6,250 00                 $90.63                  $387.50                 $521.71           $125.00          $1,124.84       $5,125.16         $90.63       $387.50    $0.00                $37.50                  $368.75             $884.38                                                                             $15.00                     $15.00              $0.00                $0.00      $88.18         $88.18            $7,237.56
+L       ,Scott M                                00010563015 Engineering           Arizona             Semimonthly                         8462891    04/30/2023   05/10/2023           80.00      $72.12        6,250.00                0 00                                                         6,250 00                 $90.62                  $387.50                 $521.71           $125.00          $1,124.83       $5,125.17         $90.62       $387.50    $0.00                 $4.50                  $103.25             $585.87                                                                             $15.00                     $15.00              $0.00                $0.00      $88.18         $88.18            $6,939.05
+L       ,Scott M                                00010563015 Engineering           Arizona             Semimonthly                         8479003    05/15/2023   05/25/2023           88.00      $72.12        6,250.00                0 00                                                         6,250 00                 $90.63                  $387.50                 $521.71           $125.00          $1,124.84       $5,125.16         $90.63       $387.50    $0.00                 $0.00                    $0.00             $478.13           $2 66               $5 63                           $8.29         $15.00                     $15.00              $0.00                $0.00      $88.18         $88.18            $6,839.60
+L       ,Scott M                                00010563015 Engineering           Arizona             Semimonthly                         8496222    05/31/2023   06/09/2023           88.00      $72.12        5,673.08                0 00       576.92              8.00        $72.12            6,250 00                 $90.62                  $387.50                 $521.71           $125.00          $1,124.83       $5,125.17         $90.62       $387.50    $0.00                 $0.00                    $0.00             $478.12           $2 66               $5 63                           $8.29         $15.00                     $15.00              $0.00                $0.00      $88.18         $88.18            $6,839.59
+L       ,Scott M                                00010563015 Engineering           Arizona             Semimonthly                         8512288    06/15/2023   06/23/2023           88.00      $72.12        6,250.00                0 00                                                         6,250 00                 $90.63                  $387.50                 $521.71           $125.00          $1,124.84       $5,125.16         $90.63       $387.50    $0.00                 $0.00                    $0.00             $478.13           $2 66               $5 63                           $8.29         $15.00                     $15.00              $0.00                $0.00      $88.18         $88.18            $6,839.60
+L       ,Scott M                                00010563015 Engineering           Arizona             Semimonthly                         8531352    06/30/2023   07/10/2023           80.00      $72.12        5,673.08                0 00       576.92              8.00        $72.12            6,250 00                 $90.62                  $387.50                 $521.71           $125.00          $1,124.83       $5,125.17         $90.62       $387.50    $0.00                 $0.00                    $0.00             $478.12           $2 66               $5 63                           $8.29         $15.00                     $15.00              $0.00                $0.00      $88.18         $88.18            $6,839.59
+L       ,Scott M                                00010563015 Engineering           Arizona             Semimonthly                         8547533    07/15/2023   07/25/2023           72.00      $72.12        5,673.08                0 00       576.92              8.00        $72.12            6,250 00                 $90.63                  $387.50                 $521.71           $125.00          $1,124.84       $5,125.16         $90.63       $387.50    $0.00                 $0.00                    $0.00             $478.13           $2 66               $5 63                           $8.29         $15.00                     $15.00              $0.00                $0.00      $88.18         $88.18            $6,839.60
+L       ,Scott M                                00010563015 Engineering           Arizona             Semimonthly                         8565511    07/31/2023   08/10/2023           88.00      $72.12        6,250.00                0 00                                                         6,250 00                 $90.62                  $387.50                 $521.71           $125.00          $1,124.83       $5,125.17         $90.62       $387.50    $0.00                 $0.00                    $0.00             $478.12           $2 66               $5 63                           $8.29         $15.00                     $15.00              $0.00                $0.00      $88.18         $88.18            $6,839.59
+L       ,Scott M                                00010563015 Engineering           Arizona             Semimonthly                         8582853    08/15/2023   08/25/2023           88.00      $72.12        6,250.00                0 00                                                         6,250 00                 $90.63                  $387.50                 $521.71           $125.00          $1,124.84       $5,125.16         $90.63       $387.50    $0.00                 $0.00                    $0.00             $478.13           $2 66               $5 63                           $8.29         $15.00                     $15.00              $0.00                $0.00      $88.18         $88.18            $6,839.60
+L       ,Scott M                                00010563015 Engineering           Arizona             Semimonthly                         8599069    08/31/2023   09/08/2023           96.00      $72.12        6,250.00                0 00                                                         6,250 00                 $90.62                  $387.50                 $521.71           $125.00          $1,124.83       $5,125.17         $90.62       $387.50    $0.00                 $0.00                    $0.00             $478.12           $2 66               $5 63                           $8.29         $15.00                     $15.00              $0.00                $0.00      $88.18         $88.18            $6,839.59
+L       ,Scott M                                00010563015 Engineering           Arizona             Semimonthly                         8616450    09/15/2023   09/25/2023           80.00      $72.12        5,673.08                0 00       576.92              8.00        $72.12            6,250 00                 $90.63                  $387.50                 $521.71           $125.00          $1,124.84       $5,125.16         $90.63       $387.50    $0.00                 $0.00                    $0.00             $478.13           $2 66               $5 63                           $8.29         $15.00                     $15.00              $0.00                $0.00      $88.18         $88.18            $6,839.60
+L       ,Scott M                                00010563015 Engineering           Arizona             Semimonthly                         8636048    09/30/2023   10/10/2023           80.00      $72.12        6,250.00                0 00                                                         6,250 00                 $90.62                  $387.50                 $521.71           $125.00          $1,124.83       $5,125.17         $90.62       $387.50    $0.00                 $0.00                    $0.00             $478.12           $2 66               $5 63                           $8.29         $15.63                     $15.63              $0.00                $0.00      $93.47         $93.47            $6,845.51
+L       ,Scott M                                00010563015 Engineering           Arizona             Semimonthly                         8652584    10/15/2023   10/25/2023           72.00      $72.12        5,673.08                0 00       576.92              8.00        $72.12            6,250 00                 $90.63                  $387.50                 $521.71           $125.00          $1,124.84       $5,125.16         $90.63       $387.50    $0.00                 $0.00                    $0.00             $478.13           $2 54               $5 63                           $8.17         $15.63                     $15.63              $0.00                $0.00      $93.47         $93.47            $6,845.40
+L       ,Scott M                                00010563015 Engineering           Arizona             Semimonthly                         8673692    10/31/2023   11/10/2023           96.00      $72.12        6,250.00                0 00                                                         6,250 00                 $90.62                  $387.50                 $521.71           $125.00          $1,124.83       $5,125.17         $90.62       $387.50    $0.00                 $0.00                    $0.00             $478.12           $2 54               $5 63                           $8.17         $15.63                     $15.63              $0.00                $0.00      $93.47         $93.47            $6,845.39
+L       ,Scott M                                00010563015 Engineering           Arizona             Semimonthly                         8687701    11/15/2023   11/22/2023           72.00      $72.12        5,113.64                0 00                                                         5,113 64                 $74.15                  $317.05                 $271.71           $102.27            $765.18       $4,348.46         $74.15       $317.05    $0.00                 $0.00                    $0.00             $391.20           $5 07              $11 26                          $16.33         $12.78                     $12.78              $0.00                $0.00      $93.47         $93.47            $5,627.42
+Grand Totals                                                                                                                                                                        1,248.00                    89,729.04               0.00      2,884.60         40.00           360.60            92,613.64              1,342.90                 5,742.05                7,575.65          1,852.27          16,512.87       76,100.77       1,342.90      5,742.05     0.00                 42.00                   472.00            7,598.95           36.75               78.82                          115.57         224.67                     224.67               0.00                 0.00    1,343.86       1,343.86           101,896.69
+
+                                                © 2009-2024 TriNet Group, Inc. All rights reserved.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          9,283.05                         $102,236.93
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       340.239999999991
+

@@ -1,0 +1,32 @@
+file,engine,licence,audio_s,gen_s,rtf,wpm,wer_numbers_normalised,said_Arup_correctly,f0_spread_semitones
+kitten2mini_diana.wav,kitten2mini,Apache-2.0,19.9,10.3,0.52,178,0.033,no,2.7
+kitten2mini_edith.wav,kitten2mini,Apache-2.0,21.4,10.7,0.5,166,0.033,no,2.17
+kitten2mini_eleanor.wav,kitten2mini,Apache-2.0,21.2,19.9,0.94,167,0.033,no,1.89
+kitten2mini_grace.wav,kitten2mini,Apache-2.0,19.9,10.0,0.5,178,0.033,no,2.22
+kitten2mini_iris.wav,kitten2mini,Apache-2.0,21.1,11.1,0.53,168,0.033,no,3.18
+kitten2mini_martha.wav,kitten2mini,Apache-2.0,20.5,10.5,0.51,173,0.033,no,3.18
+kitten2mini_otis.wav,kitten2mini,Apache-2.0,22.2,11.2,0.5,159,0.033,no,3.67
+kitten2mini_serena.wav,kitten2mini,Apache-2.0,20.2,10.2,0.5,175,0.033,no,2.9
+kitten2mini_vincent.wav,kitten2mini,Apache-2.0,21.1,10.5,0.5,168,0.033,no,4.22
+kokoro_af_heart.wav,kokoro,Apache-2.0,25.4,15.0,0.59,140,0.017,no,2.92
+kokoro_am_fenrir.wav,kokoro,Apache-2.0,24.8,14.8,0.6,143,0.017,no,4.83
+kokoro_am_michael.wav,kokoro,Apache-2.0,28.8,17.7,0.61,123,0.017,no,3.22
+kokoro_bm_fable.wav,kokoro,Apache-2.0,30.3,16.0,0.53,117,0.05,yes,6.81
+kokoro_bm_george.wav,kokoro,Apache-2.0,30.3,16.9,0.56,117,0.067,no,4.14
+piper_bryce.wav,piper,GPL-3 engine; voice data public domain/CC0,31.7,2.3,0.07,112,0.067,no,2.91
+piper_joe.wav,piper,GPL-3 engine; voice data public domain/CC0,26.9,1.9,0.07,131,0.1,no,2.77
+piper_john.wav,piper,GPL-3 engine; voice data public domain/CC0,28.2,2.2,0.08,126,0.067,no,2.5
+piper_norman.wav,piper,GPL-3 engine; voice data public domain/CC0,24.4,2.0,0.08,145,0.1,no,2.92
+pocket_alba.wav,pocket,"MIT code, CC-BY-4.0 weights; voice recording CC-BY-4.0 (VCTK, Alba) or CC0 (LibriVox voices)",19.9,7.1,0.36,178,0.017,no,4.9
+pocket_george.wav,pocket,"MIT code, CC-BY-4.0 weights; voice recording CC-BY-4.0 (VCTK, Alba) or CC0 (LibriVox voices)",20.9,7.1,0.34,170,0.017,no,2.78
+pocket_michael.wav,pocket,"MIT code, CC-BY-4.0 weights; voice recording CC-BY-4.0 (VCTK, Alba) or CC0 (LibriVox voices)",21.8,7.9,0.36,162,0.017,no,2.99
+pocket_paul.wav,pocket,"MIT code, CC-BY-4.0 weights; voice recording CC-BY-4.0 (VCTK, Alba) or CC0 (LibriVox voices)",25.3,8.6,0.34,140,0.017,no,5.75
+pocket_peter_yearsley.wav,pocket,"MIT code, CC-BY-4.0 weights; voice recording CC-BY-4.0 (VCTK, Alba) or CC0 (LibriVox voices)",25.2,8.4,0.33,140,0.017,no,8.78
+pocket_stuart_bell.wav,pocket,"MIT code, CC-BY-4.0 weights; voice recording CC-BY-4.0 (VCTK, Alba) or CC0 (LibriVox voices)",27.4,9.6,0.35,129,0.017,no,7.89
+soprano11.wav,soprano11,Apache-2.0,19.6,7.8,0.4,181,0.0,yes,3.88
+supertonic3_F1.wav,supertonic3,"MIT code, OpenRAIL-M weights (must disclose machine-generated)",27.0,10.9,0.4,131,0.033,no,4.7
+supertonic3_M1.wav,supertonic3,"MIT code, OpenRAIL-M weights (must disclose machine-generated)",27.0,10.5,0.39,131,0.0,yes,4.13
+supertonic3_M2.wav,supertonic3,"MIT code, OpenRAIL-M weights (must disclose machine-generated)",26.6,10.4,0.39,133,0.0,yes,2.79
+supertonic3_M3.wav,supertonic3,"MIT code, OpenRAIL-M weights (must disclose machine-generated)",22.7,8.8,0.39,156,0.033,no,2.37
+supertonic3_M4.wav,supertonic3,"MIT code, OpenRAIL-M weights (must disclose machine-generated)",25.6,9.8,0.38,138,0.0,yes,3.7
+supertonic3_M5.wav,supertonic3,"MIT code, OpenRAIL-M weights (must disclose machine-generated)",27.0,10.3,0.38,131,0.033,no,2.92

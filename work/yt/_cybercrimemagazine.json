@@ -1,0 +1,457 @@
+{
+ "handle": "@cybercrimemagazine",
+ "name": "Cybercrime Magazine",
+ "channelId": "UCRikWa5PGyQZw0yATk8iZWg",
+ "desc": "The Cybercrime Magazine YouTube channel earned a Gold Creator Award when we surpassed 1 million subscribers. Produced by Cybersecurity Ventures, we're the #1 destination for entertaining and informative videos covering AI and security, cyberattacks, cybercrime, cybercriminals, cryptocrime, cryptography, cybersecurity, blockchain security, consumer security, data breaches, the dark web, hackers, id",
+ "latest": [
+  {
+   "id": "IHb4cpS6wEQ",
+   "title": "COMPROMISES! Episode 2: Agents and Swarms | A Cylake Cybersecurity Comedy",
+   "meta": [
+    "492K",
+    "3d ago"
+   ],
+   "dur": [
+    "3:05"
+   ]
+  },
+  {
+   "id": "tNJnZI042Nc",
+   "title": "COMPROMISES! Episode 1: Puddles | A Cylake Cybersecurity Comedy",
+   "meta": [
+    "929K",
+    "10d ago"
+   ],
+   "dur": [
+    "3:22"
+   ]
+  },
+  {
+   "id": "pKn6xwkms5E",
+   "title": "Love Story: Mom's Keyboard Tattoo Helps Nonverbal Autistic Son Talk To Her",
+   "meta": [
+    "110K",
+    "2w ago"
+   ],
+   "dur": [
+    "2:16"
+   ]
+  },
+  {
+   "id": "TfHQMdwO4xc",
+   "title": "Women In Cybersecurity Report. Fall 2026. Suzy Pallett, President, Cyber & Gaming, Informa.",
+   "meta": [
+    "236K",
+    "3w ago"
+   ],
+   "dur": [
+    "7:59"
+   ]
+  },
+  {
+   "id": "QCbZQ5ZdTLI",
+   "title": "Stellar Cyber: Agentic AI SecOps Platform for MSSPs",
+   "meta": [
+    "105K",
+    "3w ago"
+   ],
+   "dur": [
+    "1:22"
+   ]
+  },
+  {
+   "id": "51FWB9SA3tU",
+   "title": "Black Hat Asia 2027 \u2013 Cybersecurity Conference Singapore. REGISTER! Discount Code \"CYBERCRIME\"",
+   "meta": [
+    "131K",
+    "1mo ago"
+   ],
+   "dur": [
+    "1:55"
+   ]
+  },
+  {
+   "id": "Km5pW3V16wc",
+   "title": "Security Nudge: When Push Comes To Shove, Stay Safe Online",
+   "meta": [
+    "384K",
+    "1mo ago"
+   ],
+   "dur": [
+    "0:37"
+   ]
+  },
+  {
+   "id": "CgeVhMEcUd8",
+   "title": "Everfox: Trusted Connectivity for AI-Powered Decision Dominance",
+   "meta": [
+    "1M",
+    "1mo ago"
+   ],
+   "dur": [
+    "2:06"
+   ]
+  },
+  {
+   "id": "kYRezzpxQUU",
+   "title": "Inside 'Super Scam Me' with Mariana van Zeller, Journalist Who Made Herself a Romance Scam Target",
+   "meta": [
+    "139K",
+    "1mo ago"
+   ],
+   "dur": [
+    "4:38"
+   ]
+  },
+  {
+   "id": "BvK626U8txc",
+   "title": "Cynomi's 2026 State of the vCISO Report: The Advisory Gap",
+   "meta": [
+    "519K",
+    "1mo ago"
+   ],
+   "dur": [
+    "1:33"
+   ]
+  },
+  {
+   "id": "yD-GWwhkZCA",
+   "title": "MythBusters\u2019 Kari Byron Takes on Cybersecurity | Into the Breach",
+   "meta": [
+    "1.2M",
+    "1mo ago"
+   ],
+   "dur": [
+    "1:24"
+   ]
+  },
+  {
+   "id": "BWuooIkAeBQ",
+   "title": "Black Hat Europe 2026  \u2013 Cybersecurity Conference London. REGISTER! Discount Code \"CYBERCRIME\"",
+   "meta": [
+    "519K",
+    "1mo ago"
+   ],
+   "dur": [
+    "2:06"
+   ]
+  },
+  {
+   "id": "DgBwFq5K5jI",
+   "title": "Quantapocalypse: A Q-Day Documentary. Sponsored by Keyfactor.",
+   "meta": [
+    "2.7M",
+    "1mo ago"
+   ],
+   "dur": [
+    "10:11"
+   ]
+  },
+  {
+   "id": "a-0aurEIUTI",
+   "title": "BreachLock 2026 Penetration Testing Intelligence Report",
+   "meta": [
+    "103K",
+    "2mo ago"
+   ],
+   "dur": [
+    "2:18"
+   ]
+  },
+  {
+   "id": "PXv_Lg-PR0E",
+   "title": "OPSWAT's AI-Powered Cybersecurity Protects the World's Critical Infrastructure",
+   "meta": [
+    "1M",
+    "2mo ago"
+   ],
+   "dur": [
+    "3:57"
+   ]
+  },
+  {
+   "id": "DFX-AOCRGgw",
+   "title": "Keeper Security: The Future of Identity Security; Next-Generation Privileged Access Management",
+   "meta": [
+    "594K",
+    "2mo ago"
+   ],
+   "dur": [
+    "1:53"
+   ]
+  },
+  {
+   "id": "U22-pMyvqJk",
+   "title": "Horizon3: Proactive Security for the AI vs. AI Era. Transform Exposure Management.",
+   "meta": [
+    "292K",
+    "2mo ago"
+   ],
+   "dur": [
+    "1:56"
+   ]
+  },
+  {
+   "id": "cuZRxMBz-kU",
+   "title": "Breach360: Production-Safe Autonomous Penetration Testing that Proves What's Exploitable",
+   "meta": [
+    "115K",
+    "2mo ago"
+   ],
+   "dur": [
+    "1:57"
+   ]
+  },
+  {
+   "id": "egCkogyGZAs",
+   "title": "VanishID: Visibility and Control of the External Identity Attack Surface",
+   "meta": [
+    "116K",
+    "3mo ago"
+   ],
+   "dur": [
+    "24:56"
+   ]
+  },
+  {
+   "id": "PA6GRSmY8ls",
+   "title": "Exaforce: SOC platform built for AI from the ground up. Works with your entire security stack.",
+   "meta": [
+    "112K",
+    "3mo ago"
+   ],
+   "dur": [
+    "1:54"
+   ]
+  },
+  {
+   "id": "yqrgjEnUxbg",
+   "title": "Nev Schulman, Host of MTV's \"Catfish: The TV Show,\" on Romance Scams, AI, & Real Estate.",
+   "meta": [
+    "169K",
+    "3mo ago"
+   ],
+   "dur": [
+    "5:55"
+   ]
+  },
+  {
+   "id": "lFzvbCXGIsc",
+   "title": "Recorded Future: The World's Largest Pure-Play Threat Intelligence Company",
+   "meta": [
+    "1.1M",
+    "3mo ago"
+   ],
+   "dur": [
+    "2:08"
+   ]
+  },
+  {
+   "id": "nuiaDHKs9S4",
+   "title": "Cylake: Cybersecurity Wasn't Built for the AI Era",
+   "meta": [
+    "1.2M",
+    "3mo ago"
+   ],
+   "dur": [
+    "38:06"
+   ]
+  },
+  {
+   "id": "3TYWfLVpe1Q",
+   "title": "JFrog: Software Supply Chain Solutions for DevOps & Security",
+   "meta": [
+    "1M",
+    "3mo ago"
+   ],
+   "dur": [
+    "1:55"
+   ]
+  },
+  {
+   "id": "MvvYp6Oh-3U",
+   "title": "Clover: Building the Future of Product Security",
+   "meta": [
+    "116K",
+    "3mo ago"
+   ],
+   "dur": [
+    "1:49"
+   ]
+  },
+  {
+   "id": "lo-REF3W8Oc",
+   "title": "Keyfactor: A world where every digital interaction is trusted, reliable, and quantum-safe.",
+   "meta": [
+    "109K",
+    "3mo ago"
+   ],
+   "dur": [
+    "1:25"
+   ]
+  },
+  {
+   "id": "KCGUZDfGvU4",
+   "title": "Wendy Nather and Joe Levy on the Security Poverty Line",
+   "meta": [
+    "1M",
+    "3mo ago"
+   ],
+   "dur": [
+    "28:55"
+   ]
+  },
+  {
+   "id": "35lEX2Dzjp4",
+   "title": "Women In Cybersecurity Report. Summer 2026. Black Hat(HER) Special Edition.",
+   "meta": [
+    "49K",
+    "3mo ago"
+   ],
+   "dur": [
+    "6:29"
+   ]
+  },
+  {
+   "id": "aPRDzncf_F4",
+   "title": "Binary Defense: Human-First, Agentic Security. AI SOC. You choose who runs it.",
+   "meta": [
+    "256K",
+    "3mo ago"
+   ],
+   "dur": [
+    "2:07"
+   ]
+  },
+  {
+   "id": "Ow-cfaawST8",
+   "title": "Kai: The agentic AI platform built to fight AI-enabled attacks.",
+   "meta": [
+    "173K",
+    "3mo ago"
+   ],
+   "dur": [
+    "2:10"
+   ]
+  }
+ ],
+ "popular": [
+  {
+   "id": "DgBwFq5K5jI",
+   "title": "Quantapocalypse: A Q-Day Documentary. Sponsored by Keyfactor.",
+   "meta": [
+    "2.7M views",
+    "1 month ago"
+   ],
+   "dur": [
+    "10:11"
+   ]
+  },
+  {
+   "id": "Bt3Og0434To",
+   "title": "The CISO\u2019s Guide to Securing a Board Seat | George Kurtz, CrowdStrike | RSAC 2025",
+   "meta": [
+    "2.5M views",
+    "1 year ago"
+   ],
+   "dur": [
+    "21:59"
+   ]
+  },
+  {
+   "id": "nVkC5L2Hsns",
+   "title": "Cybersecurity Almanac: 100 Facts, Figures, Predictions & Statistics. Cybercrime, Hackers, Ransomware",
+   "meta": [
+    "2M views",
+    "2 years ago"
+   ],
+   "dur": [
+    "2:17"
+   ]
+  },
+  {
+   "id": "AfBl85XxT3w",
+   "title": "Women in Cybersecurity with Alex Zoldova, AI & Security Risk Leader at Microsoft",
+   "meta": [
+    "1.6M views",
+    "11 months ago"
+   ],
+   "dur": [
+    "3:51"
+   ]
+  },
+  {
+   "id": "8xu_sji6pyo",
+   "title": "Security Disruptor, AI Pioneer: Meet Cybersecurity's CEO, George Kurtz",
+   "meta": [
+    "1.5M views",
+    "1 year ago"
+   ],
+   "dur": [
+    "3:02"
+   ]
+  },
+  {
+   "id": "gzm1qqpIG8Y",
+   "title": "CyberSaint Security: Your Cyber Risk Command Center, Automated with AI",
+   "meta": [
+    "1.4M views",
+    "1 year ago"
+   ],
+   "dur": [
+    "3:45"
+   ]
+  },
+  {
+   "id": "_BASmrx0pJc",
+   "title": "Matthew Modine on AI, Cybercrime, Hacking, the Internet, Robert De Niro, Netflix, and NYC",
+   "meta": [
+    "1.3M views",
+    "1 year ago"
+   ],
+   "dur": [
+    "16:13"
+   ]
+  },
+  {
+   "id": "z-ItR9j0umk",
+   "title": "2026 CISO Report from Cybercrime Magazine & Sophos: Security Leader Shortage; MSSPs Fill The Gap",
+   "meta": [
+    "1.3M views",
+    "6 months ago"
+   ],
+   "dur": [
+    "4:31"
+   ]
+  },
+  {
+   "id": "7jx5ioieg44",
+   "title": "AI-Powered Cyberattacks & Social Engineering. How to Detect and Defend Against Them.",
+   "meta": [
+    "1.3M views",
+    "1 year ago"
+   ],
+   "dur": [
+    "2:42"
+   ]
+  },
+  {
+   "id": "99l4QMQ6K7Y",
+   "title": "BreachLock: Offensive Security & Pentesting for CISOs and Cybersecurity Teams",
+   "meta": [
+    "1.2M views",
+    "2 years ago"
+   ],
+   "dur": [
+    "1:49"
+   ]
+  }
+ ],
+ "about": {
+  "subscriberCountText": "1.36M subscribers",
+  "viewCountText": "85,632,820 views",
+  "videoCountText": "669 videos",
+  "joinedDateText": "Joined Feb 22, 2018",
+  "country": "United States"
+ }
+}

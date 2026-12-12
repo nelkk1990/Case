@@ -1,0 +1,11 @@
+{"cmd": "npx remotion render build CaseFile out/casefile_c1.mp4 --concurrency=1", "rc": 0, "wall_s": 80.0, "peak_tree_rss_mb": 1048, "min_memavailable_mb": 1871, "end": "21:06:35"}
+{"cmd": "npx remotion render build CaseFile out/casefile_c2.mp4 --concurrency=2", "rc": 0, "wall_s": 61.6, "peak_tree_rss_mb": 1293, "min_memavailable_mb": 1880, "end": "21:07:36"}
+{"cmd": "npx remotion render build CaseFile out/casefile_c3.mp4 --concurrency=3", "rc": 1, "wall_s": 3.5, "peak_tree_rss_mb": 112, "min_memavailable_mb": 2767, "end": "21:07:40"}
+{"cmd": "npx remotion render build DeskThree out/three_c2.mp4 --concurrency=2 --gl=swangle", "rc": 0, "wall_s": 93.2, "peak_tree_rss_mb": 1452, "min_memavailable_mb": 1503, "end": "21:10:55"}
+{"cmd": "npx remotion render build DeskThree out/three_c1.mp4 --concurrency=1 --gl=swangle", "rc": 0, "wall_s": 92.7, "peak_tree_rss_mb": 1153, "min_memavailable_mb": 2019, "end": "21:12:27"}
+{"cmd": "python3 pil_casefile.py out/casefile_pillow.mp4", "rc": 0, "wall_s": 26.2, "peak_tree_rss_mb": 484, "min_memavailable_mb": 2267, "end": "21:12:54"}
+{"cmd": "npx remotion render build CaseFileLong out/casefile_long60s_c2.mp4 --concurrency=2", "rc": 0, "wall_s": 234.8, "peak_tree_rss_mb": 1313, "min_memavailable_mb": 1957, "end": "21:16:49"}
+{"cmd": "npx remotion render build CaseFile out/casefile_remotion.mp4 --concurrency=2", "rc": 0, "wall_s": 60.4, "peak_tree_rss_mb": 1297, "min_memavailable_mb": 2009, "end": "21:18:49"}
+{"cmd": "npx remotion render build DeskCSS3D out/css3d_c2.mp4 --concurrency=2", "rc": 0, "wall_s": 26.7, "peak_tree_rss_mb": 1228, "min_memavailable_mb": 1907, "end": "21:20:00"}
+{"cmd": "npx remotion render build CaseFile out/casefile_lite_noshadows.mp4 --concurrency=2 --props={\"lite\":true}", "rc": 0, "wall_s": 58.6, "peak_tree_rss_mb": 1360, "min_memavailable_mb": 1935, "end": "21:23:30"}
+{"cmd": "npx remotion render build CaseFile out/casefile_nocam.mp4 --concurrency=2 --props={\"nocam\":true}", "rc": 0, "wall_s": 38.3, "peak_tree_rss_mb": 1234, "min_memavailable_mb": 1966, "end": "21:24:25"}

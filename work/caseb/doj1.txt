@@ -1,0 +1,72 @@
+/workspace/projects/0d24d0f1-af4d-4253-bb2c-bb4c3a66b522/work/doj.py:6: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+  return t,[(datetime.datetime.utcfromtimestamp(int(r["date"])).date().isoformat(),r["title"][:150],r["url"]) for r in d.get("results",[])]
+
+## Javice
+  2025-09-29 Startup CEO Charlie Javice Sentenced To 85 Months In Prison For $175 Million Fraud https://www.justice.gov/usao-sdny/pr/startup-ceo-charlie-javice-sentenced-85-months-prison-175-million-fraud
+  2025-03-28 Statement Of Acting U.S. Attorney Matthew Podolsky On The Convictions Of Charlie Javice And Olivier Amar https://www.justice.gov/usao-sdny/pr/statement-acting-us-attorney-matthew-podolsky-convictions-charlie-javice-and-oliver
+
+## Ozy Media
+  2024-12-16 Carlos Watson, Founder and Former CEO of Ozy Media Inc., Sentenced to 116 Months in Prison for Leading Multi-Million Dollar Fraud Scheme https://www.justice.gov/usao-edny/pr/carlos-watson-founder-and-former-ceo-ozy-media-inc-sentenced-116-months-prison-leading
+  2024-07-16 Carlos Watson, Founder and Former CEO of Ozy Media Inc., Convicted of Multi-Million Dollar Fraud Scheme https://www.justice.gov/usao-edny/pr/carlos-watson-founder-and-former-ceo-ozy-media-inc-convicted-multi-million-dollar
+  2023-02-23 Ozy Media and Its Founder Carlos Watson Indicted in a Years-Long Multi-Million Dollar Fraud Scheme https://www.justice.gov/usao-edny/pr/ozy-media-and-its-founder-carlos-watson-indicted-years-long-multi-million-dollar-fraud
+
+## Gotbit
+  2025-06-13 Cryptocurrency Financial Services Firm “Gotbit” and Founder Sentenced for Market Manipulation and Fraud Conspiracy https://www.justice.gov/usao-ma/pr/cryptocurrency-financial-services-firm-gotbit-and-founder-sentenced-market-manipulation
+  2025-03-27 United States Seeks Civil Forfeiture of Approximately $23 Million in Cryptocurrency Seized from Gotbit https://www.justice.gov/usao-ma/pr/united-states-seeks-civil-forfeiture-approximately-23-million-cryptocurrency-seized
+  2025-03-21 Cryptocurrency Financial Services Firm &quot;Gotbit&quot; and Founder Plead Guilty to Market Manipulation and Fraud Conspiracy https://www.justice.gov/usao-ma/pr/cryptocurrency-financial-services-firm-gotbit-and-founder-plead-guilty-market
+  2025-02-26 Founder of Cryptocurrency Financial Services Firm “Gotbit” Extradited to the United States to Face Charges of Market Manipulation and Fraud Conspiracy https://www.justice.gov/usao-ma/pr/founder-cryptocurrency-financial-services-firm-gotbit-extradited-united-states-face
+  2024-10-31 Founder of Cryptocurrency Financial Services Firm &quot;Gotbit&quot; Indicted for Market Manipulation and Fraud Conspiracy https://www.justice.gov/usao-ma/pr/founder-cryptocurrency-financial-services-firm-gotbit-indicted-market-manipulation-and
+
+## NexFundAI
+
+## Wagenius
+
+## Moucka
+
+## Linwei Ding
+
+## Davis Lu
+  2024-09-27 Former UC Davis and Davis Club Water Polo Coach Sentenced to Over 7 Years in Prison for Distribution of Visual Depictions of Minors Engaged in Sexuall https://www.justice.gov/usao-edca/pr/former-uc-davis-and-davis-club-water-polo-coach-sentenced-over-7-years-prison
+  2024-06-13 Former UC Davis and Davis Club Water Polo Coach Pleads Guilty to Distribution of Visual Depictions of Minors Engaged in Sexually Explicit Conduct https://www.justice.gov/usao-edca/pr/former-uc-davis-and-davis-club-water-polo-coach-pleads-guilty-distribution-visual
+  2016-02-02 Former Davis, Ill. Resident Sentenced to 26 Months in Federal Prison for Failure to Register as a Convicted Sex Offender https://www.justice.gov/usao-ndil/pr/former-davis-ill-resident-sentenced-26-months-federal-prison-failure-register-convicted
+  2015-10-26 Former Davis, Ill. Resident Pleads Guilty To Failure To Register As A Convicted Sex Offender https://www.justice.gov/usao-ndil/pr/former-davis-ill-resident-pleads-guilty-failure-register-convicted-sex-offender
+  2015-06-02 Omaha Plumbing Business Is Sentenced For Davis-Bacon Act Violations https://www.justice.gov/usao-ne/pr/omaha-plumbing-business-sentenced-davis-bacon-act-violations
+  2013-12-19 El Departamento de Justicia Realiza Acuerdo Conciliatorio con Fort Davis State Bank en Resolución de Alegatos de Discriminación en el Otorgamiento de  https://www.justice.gov/es/opa/pr/el-departamento-de-justicia-realiza-acuerdo-conciliatorio-con-fort-davis-state-bank-en
+
+## Sokolovsky
+
+## Raccoon Infostealer
+  2024-12-18 Ukrainian National Sentenced to Federal Prison in “Raccoon Infostealer” Cybercrime Case https://www.justice.gov/usao-wdtx/pr/ukrainian-national-sentenced-federal-prison-raccoon-infostealer-cybercrime-case
+  2024-10-07 Ukrainian National Pleads Guilty to “Raccoon Infostealer” Cybercrime https://www.justice.gov/usao-wdtx/pr/ukrainian-national-pleads-guilty-raccoon-infostealer-cybercrime
+
+## Kramer
+
+## PowerSchool
+
+## Michael Smith artificial intelligence
+
+## Saniger
+
+## Smith-Griffin
+
+## Malone Lam
+
+## Noah Urban
+
+## Fitzpatrick BreachForums
+
+## Schulte
+  2024-02-01 Former CIA Officer Joshua Adam Schulte Sentenced To 40 Years In Prison For Espionage And Child Pornography Crimes https://www.justice.gov/usao-sdny/pr/former-cia-officer-joshua-adam-schulte-sentenced-40-years-prison-espionage-and-child
+  2023-09-13 Joshua Adam Schulte Convicted After Trial Of Multiple Child Pornography Crimes https://www.justice.gov/usao-sdny/pr/joshua-adam-schulte-convicted-after-trial-multiple-child-pornography-crimes
+  2023-09-05 Schulter Resident Sentenced For 2018 Murder https://www.justice.gov/usao-edok/pr/schulter-resident-sentenced-2018-murder
+  2022-07-13 Statement Of U.S. Attorney Damian Williams On The Espionage Conviction Of Ex-CIA Programmer Joshua Adam Schulte https://www.justice.gov/usao-sdny/pr/statement-us-attorney-damian-williams-espionage-conviction-ex-cia-programmer-joshua
+  2018-06-18 Joshua Adam Schulte Charged With The Unauthorized Disclosure Of Classified Information And Other Offenses Relating To The Theft Of Classified Material https://www.justice.gov/usao-sdny/pr/joshua-adam-schulte-charged-unauthorized-disclosure-classified-information-and-other
+  2018-06-18 Joshua Adam Schulte Charged with the Unauthorized Disclosure of Classified Information and Other Offenses Relating to the Theft of Classified Material https://www.justice.gov/archives/opa/pr/joshua-adam-schulte-charged-unauthorized-disclosure-classified-information-and-other-offenses
+
+## LockBit
+  2025-03-13 Dual Russian And Israeli National Extradited To The United States For His Role In The LockBit Ransomware Conspiracy https://www.justice.gov/usao-nj/pr/dual-russian-and-israeli-national-extradited-united-states-his-role-lockbit-ransomware
+  2024-12-20 United States Charges Dual Russian and Israeli National as Developer of LockBit Ransomware Group https://www.justice.gov/archives/opa/pr/united-states-charges-dual-russian-and-israeli-national-developer-lockbit-ransomware-group
+  2024-12-20 U.S. Charges Dual Russian And Israeli National As Developer Of Lockbit Ransomware Group https://www.justice.gov/usao-nj/pr/us-charges-dual-russian-and-israeli-national-developer-lockbit-ransomware-group
+  2024-07-18 Two Foreign Nationals Plead Guilty to Participation in LockBit Ransomware Group https://www.justice.gov/usao-nj/pr/two-foreign-nationals-plead-guilty-participation-lockbit-ransomware-group
+  2024-07-18 Two Foreign Nationals Plead Guilty to Participating in LockBit Ransomware Group https://www.justice.gov/archives/opa/pr/two-foreign-nationals-plead-guilty-participating-lockbit-ransomware-group
+  2024-05-07 U.S. Charges Russian National with Developing and Operating Lockbit Ransomware  https://www.justice.gov/usao-nj/pr/us-charges-russian-national-developing-and-operating-lockbit-ransomware

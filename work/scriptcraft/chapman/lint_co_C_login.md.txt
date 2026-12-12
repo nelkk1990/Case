@@ -1,0 +1,10 @@
+# co_C_login.md
+words 117 · est. 0:42 at 165 wpm · sentences 12
+sentence words: mean 9.8 · median 8.0 · sd 4.4 · <=6w 25% · >=25w 0%
+target (22d R10): body chapters mean 10-13 · sd >= 5 · <=6w 18-32% · >=25w <= 5%  (cold open alone: mean 6-10)
+re-hook markers 2 (target 13-20 per 16 min)
+[   --] INFO               P1 opened at 38s, not paid in this file (excerpt)
+[ 0:00] INFO               first number/date word at word 1 (target <= 10)
+[   --] INFO               but/so/then/instead links: 1 (8.5 per 1k words); 'and then': 0
+
+0 flags, 0 REVIEW items. A clean script has 0 flags (0 BANNED, 0 DIGIT/SYMBOL, 0 RE-HOOK GAP, 0 PROMISE, 0 LONG, 0 COLD OPEN...); every REVIEW item must be cleared in the claim log.

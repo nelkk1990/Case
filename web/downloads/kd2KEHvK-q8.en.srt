@@ -1,0 +1,1401 @@
+1
+00:00:34,960 --> 00:00:41,280
+At Kuala Lumpur International Airport, a Boeing
+777 is preparing for departure.
+
+2
+00:00:50,500 --> 00:00:58,400
+Malaysia Airlines Flight 370 is a daily passenger flight
+between Kuala Lumpur, Malaysia and Beijing, China.
+
+3
+00:01:07,360 --> 00:01:11,580
+Forty-two minutes past midnight, Flight 370
+is given clearance to depart.
+
+4
+00:01:11,580 --> 00:01:16,900
+On board are Captain Zaharie Ahmad Shah,
+First Officer Fariq Abdul Hamid,
+
+5
+00:01:16,900 --> 00:01:20,960
+ten cabin crew members,
+and 227 passengers.
+
+6
+00:01:40,400 --> 00:01:46,840
+Less than an hour into the flight, the plane is cruising
+over the South China Sea at an altitude of 35,000 feet.
+
+7
+00:01:46,840 --> 00:01:51,080
+The night sky is clear and the weather is calm.
+
+8
+00:01:51,080 --> 00:01:55,840
+Flight 370 is then instructed to signal air
+traffic control in Ho Chi Minh, Vietnam
+
+9
+00:01:55,840 --> 00:01:58,280
+as it is about to enter Vietnamese airspace.
+
+10
+00:01:58,280 --> 00:02:04,120
+The flight controller in Kuala Lumpur says good night
+with no sign that anything should be amiss.
+
+11
+00:02:29,080 --> 00:02:34,760
+One minute and forty-three seconds later,
+the aircraft suddenly vanish from radar screens
+
+12
+00:02:34,760 --> 00:02:38,080
+at Kuala Lumpur, Ho Chi Minh, and Bangkok.
+
+13
+00:02:38,080 --> 00:02:42,840
+This form of positional tracking depends on
+a signal being emitted by one of two transponders
+
+14
+00:02:42,840 --> 00:02:48,600
+aboard the plane, and so its disappearance
+would suggest both transponders ceased to function,
+
+15
+00:02:48,600 --> 00:02:53,500
+or the system was manually deactivated
+by someone onboard.
+
+16
+00:02:53,500 --> 00:02:59,340
+All subsequent attempts to contact and ascertain
+the whereabouts of Flight 370 are unsuccessful.
+
+17
+00:02:59,340 --> 00:03:02,960
+The aircraft has seemingly vanished without
+a trace.
+
+18
+00:03:02,960 --> 00:03:07,200
+After missing its scheduled time of arrival
+in Beijing some four hours later,
+
+19
+00:03:07,200 --> 00:03:11,960
+Flight 370 is officially declared missing, 
+and in the wake of that announcement,
+
+20
+00:03:11,960 --> 00:03:16,960
+the most expensive search effort
+in aviation history is about to commence.
+
+21
+00:03:29,480 --> 00:03:33,599
+The search was initially concentrated around
+the location of the flight's disappearance
+
+22
+00:03:33,599 --> 00:03:37,050
+between the South China Sea
+and the Gulf of Thailand.
+
+23
+00:03:37,050 --> 00:03:42,440
+The search area was soon expanded, however, after
+the Malaysian military disclosed additional information.
+
+24
+00:03:42,440 --> 00:03:48,640
+Unlike the radar system employed by Air Traffic Control,
+long-range military radar does not rely on transponders
+
+25
+00:03:48,640 --> 00:03:52,040
+but use reflectance to track
+the position of aerial targets.
+
+26
+00:03:52,040 --> 00:03:56,360
+A review of the data collected by the Malaysian
+military revealed that moments after contact
+
+27
+00:03:56,360 --> 00:04:01,000
+with Flight 370 was lost, the aircraft had
+deviated from its scheduled flight path
+
+28
+00:04:01,000 --> 00:04:05,120
+with a subtle turn to the right
+followed by a prolonged turn to the left.
+
+29
+00:04:05,120 --> 00:04:09,120
+The aircraft had then flown back towards and
+across the Malaysian peninsula
+
+30
+00:04:09,120 --> 00:04:12,000
+before turning right near the island of Penang.
+
+31
+00:04:12,000 --> 00:04:16,840
+It maintained this northwesterly heading until
+it escaped the radar's coverage.
+
+32
+00:04:16,840 --> 00:04:21,320
+Over the next few days, the Strait of Malacca,
+the Andaman Sea, and the Bay of Bengal
+
+33
+00:04:21,320 --> 00:04:28,480
+was scoured by a multinational fleet of aircraft
+and vessels, but there was no trace of Flight 370.
+
+34
+00:04:28,480 --> 00:04:33,720
+Meanwhile, investigators began to analyze
+the aircraft's satellite communication records.
+
+35
+00:04:33,720 --> 00:04:38,960
+Like all modern airliners, Flight 370 was
+equipped with a satellite communications terminal,
+
+36
+00:04:38,960 --> 00:04:44,080
+or SATCOM, to send and received transmissions
+to and from the ground.
+
+37
+00:04:44,080 --> 00:04:48,320
+Prior to departure, the SATCOM terminal had
+logged on to the satellite network
+
+38
+00:04:48,320 --> 00:04:52,440
+and established a connection
+with a ground station in Perth, Australia.
+
+39
+00:04:52,440 --> 00:04:57,120
+That station then maintained a detailed record
+of all the incoming and outgoing traffic
+
+40
+00:04:57,120 --> 00:04:59,680
+between it and Flight 370.
+
+41
+00:04:59,680 --> 00:05:01,560
+This is what it contained.
+
+42
+00:05:01,560 --> 00:05:04,640
+Prior to the flight's disappearance
+over the South China Sea,
+
+43
+00:05:04,640 --> 00:05:07,080
+everything appeared to be working as intended.
+
+44
+00:05:07,080 --> 00:05:12,840
+Then, at some point during this portion of
+the flight, the SATCOM link was severed.
+
+45
+00:05:12,840 --> 00:05:16,800
+For whatever reason, the terminal ceased to respond.
+
+46
+00:05:16,800 --> 00:05:20,160
+But three minutes after the flight vanished
+over the Andaman Sea
+
+47
+00:05:20,160 --> 00:05:23,360
+the terminal requested to log back on to the network.
+
+48
+00:05:23,360 --> 00:05:27,880
+The SATCOM link was successfully reestablished
+and was not disrupted again
+
+49
+00:05:27,880 --> 00:05:34,360
+until nearly six hours later when the flight is presumed
+to have crashed due to fuel exhaustion.
+
+50
+00:05:36,440 --> 00:05:41,560
+During these final hours, two attempts were
+made to contact the plane via satellite telephone.
+
+51
+00:05:41,560 --> 00:05:46,960
+Both calls were acknowledged by the SATCOM
+terminal and would've been routed to the cockpit,
+
+52
+00:05:46,960 --> 00:05:49,400
+yet they went unanswered.
+
+53
+00:05:49,400 --> 00:05:53,620
+The terminal had also responded
+to five automatic status requests.
+
+54
+00:05:53,620 --> 00:05:57,240
+In short, if the ground station had not heard
+from the aircraft in over an hour,
+
+55
+00:05:57,240 --> 00:06:01,160
+it would transmit a signal
+to confirm the terminal was still online.
+
+56
+00:06:01,160 --> 00:06:04,920
+While these transmissions did not contain
+any information about the flight's position,
+
+57
+00:06:04,920 --> 00:06:09,840
+investigators were able to measure the distance
+between the satellite and the aircraft
+
+58
+00:06:09,840 --> 00:06:13,760
+at the time of each transmission based on how
+long it took those transmissions
+
+59
+00:06:13,760 --> 00:06:15,880
+to be sent and received.
+
+60
+00:06:15,880 --> 00:06:19,800
+This generated seven rings of possible locations
+
+61
+00:06:19,800 --> 00:06:24,160
+from which seven of these transmissions
+are thought to have originated.
+
+62
+00:06:24,160 --> 00:06:28,120
+By taking fuel consumption, speed,
+and other factors into account,
+
+63
+00:06:28,120 --> 00:06:32,800
+flight path analysis indicated the most probable origin of the final transmission
+
+64
+00:06:32,800 --> 00:06:37,240
+to be somewhere along this arc
+in the southern Indian Ocean.
+
+65
+00:06:37,240 --> 00:06:42,000
+The search effort shifted accordingly, and
+as the region fell within the jurisdiction of Australia,
+
+66
+00:06:42,000 --> 00:06:45,360
+the Australian government took
+charge of the operation.
+
+67
+00:06:45,360 --> 00:06:50,520
+Over the next few weeks, the search area was
+progressively refined to account for oceanic drift
+
+68
+00:06:50,520 --> 00:06:53,440
+as well as improved estimations of the flight path.
+
+69
+00:06:53,440 --> 00:07:00,240
+But this part of the southern Indian Ocean
+is so remote it took six days just to get there.
+
+70
+00:07:00,240 --> 00:07:07,200
+A new fleet of aircraft and vessels gradually
+covered more than 4,500,000 km2 of ocean,
+
+71
+00:07:07,200 --> 00:07:10,800
+but Flight 370 was nowhere to be found.
+
+72
+00:07:17,320 --> 00:07:22,440
+If the impact with the ocean had been sufficiently
+forceful, it was possible the resulting sound
+
+73
+00:07:22,460 --> 00:07:27,040
+had been recorded by underwater listening
+devices known as hydrophones.
+
+74
+00:07:27,040 --> 00:07:31,680
+This possibility was investigated, and four hydroacoustic monitoring stations
+
+75
+00:07:31,680 --> 00:07:33,320
+had recorded something...
+
+76
+00:07:44,280 --> 00:07:48,160
+While the timing and direction of the sound 
+were reasonably consistent
+
+77
+00:07:48,160 --> 00:07:52,680
+with the final satellite transmission,
+the estimated origin was not.
+
+78
+00:07:52,680 --> 00:07:57,480
+The sound was in all likelihood caused by
+nothing more than geological activity.
+
+79
+00:07:57,480 --> 00:08:01,560
+Flight 370 was also equipped with two
+underwater locator beacons
+
+80
+00:08:01,560 --> 00:08:06,720
+which had a battery life of some 40 days,
+and as the deadline approached in early April,
+
+81
+00:08:06,720 --> 00:08:11,200
+signals with a pulse and frequency somewhat
+similar to the signal emitted by the beacons
+
+82
+00:08:11,200 --> 00:08:14,800
+were detected at depths of up to 3,000 meters.
+
+83
+00:08:14,800 --> 00:08:18,600
+An autonomous submersible
+then spent weeks scanning the seafloor
+
+84
+00:08:18,600 --> 00:08:22,840
+where the signals had been detected,
+but no wreckage was ever found.
+
+85
+00:08:25,080 --> 00:08:29,960
+And nothing would be found until more than
+16 months later when a discovery was made
+
+86
+00:08:29,960 --> 00:08:33,200
+on the opposite side of the Indian Ocean.
+
+87
+00:08:33,200 --> 00:08:38,720
+On the 29th of July, 2015, a group of people
+was cleaning up a beach in Réunion,
+
+88
+00:08:38,720 --> 00:08:42,600
+a small island to the east of Madagascar,
+when they stumbled upon this
+
+89
+00:08:42,600 --> 00:08:46,320
+2-meter-long metallic object covered in barnacles.
+
+90
+00:08:46,320 --> 00:08:51,920
+Aviation experts quickly identified the object
+as a section of an aircraft wing known as a flaperon.
+
+91
+00:08:51,920 --> 00:08:57,080
+Upon closer inspection, internal markings,
+including dates and serial numbers,
+
+92
+00:08:57,080 --> 00:09:02,040
+conclusively ascertained
+the flaperon belonged to Flight 370.
+
+93
+00:09:02,040 --> 00:09:06,360
+Even though Réunion Island is some
+4,000 km west of the search area,
+
+94
+00:09:06,360 --> 00:09:09,040
+and more than a year had gone by
+since the flight disappeared,
+
+95
+00:09:09,040 --> 00:09:13,400
+the location was consistent
+with simulations of debris dispersal patterns.
+
+96
+00:09:13,400 --> 00:09:19,560
+There was now tangible evidence that Flight 370
+had crashed somewhere in the Indian Ocean.
+
+97
+00:09:19,560 --> 00:09:22,120
+The discovery of the flaperon
+prompted numerous searches
+
+98
+00:09:22,120 --> 00:09:25,320
+along beaches and shorelines
+of southeastern Africa,
+
+99
+00:09:25,320 --> 00:09:30,440
+and at least 31 additional items of
+interest have since been recovered and examined.
+
+100
+00:09:30,440 --> 00:09:32,079
+Some of these items include:
+
+101
+00:09:32,080 --> 00:09:35,080
+A section of the outboard flap from the right wing.
+
+102
+00:09:36,280 --> 00:09:39,000
+A piece of cowling from one of the two engines.
+
+103
+00:09:40,320 --> 00:09:43,200
+A partial door from the nose landing gear.
+
+104
+00:09:44,320 --> 00:09:47,000
+A section of the vertical stabilizer.
+
+105
+00:09:48,040 --> 00:09:51,600
+And a mangled casing from one of the embedded
+headrest monitors.
+
+106
+00:09:52,600 --> 00:09:57,680
+Eighteen of these items were identified as either
+likely, highly likely, or almost certain
+
+107
+00:09:57,680 --> 00:10:02,280
+to have originated from Flight 370,
+whereas only three could be confirmed.
+
+108
+00:10:02,280 --> 00:10:05,160
+The remaining eleven could not be identified.
+
+109
+00:10:05,160 --> 00:10:08,840
+There were no traces of an explosion
+found on any of the debris tested
+
+110
+00:10:08,840 --> 00:10:15,160
+nor was there any evidence of a fire except for three small burn marks on one of the unidentifiable items.
+
+111
+00:10:15,960 --> 00:10:20,240
+The search for debris was further aided by
+Earth observation satellites.
+
+112
+00:10:20,240 --> 00:10:25,520
+Analyses of satellite imagery from March of 2014
+uncovered a number of images which appeared
+
+113
+00:10:25,520 --> 00:10:31,520
+to feature man-made objects floating on or
+just below the surface in the southern Indian Ocean.
+
+114
+00:10:31,520 --> 00:10:36,360
+However, the images were not nearly sharp
+enough to resolve any identifiable markings,
+
+115
+00:10:36,360 --> 00:10:41,000
+and multiple searches notwithstanding,
+this debris was never recovered.
+
+116
+00:10:41,000 --> 00:10:44,480
+A satellite image taken mere hours
+after the final transmission,
+
+117
+00:10:44,480 --> 00:10:49,680
+also captured what appeared to be a contrail
+some distance away from the search area.
+
+118
+00:10:49,680 --> 00:10:53,240
+A later analysis, however,
+concluded it was most likely a shadow
+
+119
+00:10:53,240 --> 00:10:55,880
+from a somewhat linear cloud formation.
+
+120
+00:11:01,840 --> 00:11:06,440
+The underwater portion of the search continued
+for months and eventually years
+
+121
+00:11:06,440 --> 00:11:09,560
+before it was finally suspended in early 2017.
+
+122
+00:11:09,560 --> 00:11:15,360
+By which point some 120,000 km2 of seabed
+had been scrutinized.
+
+123
+00:11:15,360 --> 00:11:19,880
+The search effort was then resumed by an American
+salvage company known as Ocean Infinity,
+
+124
+00:11:19,880 --> 00:11:23,920
+but after more than a year of searching,
+they too came up emptyhanded.
+
+125
+00:11:23,920 --> 00:11:27,640
+Unless the final resting place of Flight 370
+can be located,
+
+126
+00:11:27,640 --> 00:11:31,640
+it may be impossible to determine
+exactly why it crashed.
+
+127
+00:11:32,360 --> 00:11:36,160
+Nevertheless, there has been no shortage of theories.
+
+128
+00:11:41,800 --> 00:11:46,640
+On the day of the disappearance, two of the passengers
+raised suspicion as they had boarded the flight
+
+129
+00:11:46,640 --> 00:11:51,480
+with stolen passports which immediately
+prompted concerns of a hijacking.
+
+130
+00:11:51,480 --> 00:11:55,640
+But investigators were unable to link the
+two men to any terrorist organizations
+
+131
+00:11:55,640 --> 00:11:59,760
+and soon determined they had traveled under false
+identities because they were seeking asylum,
+
+132
+00:11:59,760 --> 00:12:02,160
+not due to any nefarious intent.
+
+133
+00:12:02,160 --> 00:12:06,320
+Similar suspicions were raised when one of
+the passengers were identified as a flight engineer
+
+134
+00:12:06,320 --> 00:12:11,280
+who might have possessed the necessary
+expertise to take control of a Boeing 777.
+
+135
+00:12:11,280 --> 00:12:18,120
+Apart from the 239 persons onboard,
+Flight 370 carried nearly 11 metric tons of cargo.
+
+136
+00:12:18,129 --> 00:12:22,790
+Among the items listed on the flight manifest
+was a shipment of lithium-ion batteries,
+
+137
+00:12:22,800 --> 00:12:26,760
+which lead some to suspect
+a fire might have broken out mid-flight.
+
+138
+00:12:26,760 --> 00:12:33,000
+For instance, the crash of UPS Airlines Flight 6
+in September of 2010 was the result of a fire
+
+139
+00:12:33,000 --> 00:12:36,230
+that was ignited by a pallet of lithium-ion batteries.
+
+140
+00:12:36,230 --> 00:12:40,499
+Another potential source of ignition would
+be an electrical malfunction.
+
+141
+00:12:40,499 --> 00:12:44,200
+The crash of Swissair Flight 111 in September of 1998
+
+142
+00:12:44,200 --> 00:12:48,560
+is thought to have been caused by a fire
+within the electrical wiring above the cockpit.
+
+143
+00:12:48,560 --> 00:12:55,200
+The fire damaged and disabled multiple avionic
+systems, including the transponders and SATCOM.
+
+144
+00:12:55,200 --> 00:12:58,480
+In the case of Flight 370,
+the sudden loss of communication
+
+145
+00:12:58,480 --> 00:13:04,199
+and subsequent deviation from its scheduled flight path
+might have been a direct response to a fire.
+
+146
+00:13:04,200 --> 00:13:08,240
+The two pilots may have turned back towards
+Malaysia to attempt an emergency landing
+
+147
+00:13:08,240 --> 00:13:10,520
+at the nearest suitable airport.
+
+148
+00:13:10,520 --> 00:13:13,080
+But no such attempt was ever made.
+
+149
+00:13:13,080 --> 00:13:19,000
+Instead, Flight 370 kept going
+and remained aloft for another six hours.
+
+150
+00:13:19,000 --> 00:13:22,200
+Some have theorized
+the crew might have been incapacitated
+
+151
+00:13:22,200 --> 00:13:25,360
+by a sudden or gradual loss of cabin pressure.
+
+152
+00:13:25,360 --> 00:13:31,040
+For instance, when Helios Airways Flight 522
+failed to pressurize in August of 2005,
+
+153
+00:13:31,040 --> 00:13:37,640
+the pilots quickly fell unconscious, yet the aircraft
+continued to fly on autopilot for more than two hours
+
+154
+00:13:37,640 --> 00:13:39,400
+until it ran out of fuel.
+
+155
+00:13:39,400 --> 00:13:42,559
+Airline pilots are of course trained for such an event.
+
+156
+00:13:42,560 --> 00:13:47,560
+In the event of cabin depressurization, an automatic
+system is designed to deploy oxygen masks
+
+157
+00:13:47,560 --> 00:13:52,960
+to give the pilots enough time to perform
+an emergency descent to a more breathable altitude.
+
+158
+00:13:52,960 --> 00:13:57,840
+The data recorded by the Malaysian military radar
+does indeed contain altitude information,
+
+159
+00:13:57,840 --> 00:14:00,440
+but it is highly inconsistent.
+
+160
+00:14:00,440 --> 00:14:06,480
+In fact, a Boeing 777 is incapable of performing
+the extreme altitude fluctuations recorded.
+
+161
+00:14:06,480 --> 00:14:12,119
+At one point the aircraft exceeded its maximum
+operating altitude by more than 15,000 feet
+
+162
+00:14:12,120 --> 00:14:16,880
+before making a 50,000 feet nosedive
+in less than a minute.
+
+163
+00:14:16,880 --> 00:14:21,360
+Attempts to recreate these maneuvers on a
+flight simulator were unsuccessful,
+
+164
+00:14:21,360 --> 00:14:24,760
+and thus the data
+was deemed inaccurate and unreliable.
+
+165
+00:14:26,840 --> 00:14:31,120
+If Flight 370 did loose cabin pressure at 35,000 feet
+
+166
+00:14:31,120 --> 00:14:35,760
+and the pilots were incapacitated before descending
+to a more oxygenated altitude,
+
+167
+00:14:35,760 --> 00:14:40,440
+it might explain why the aircraft
+remained aloft for as long as it did.
+
+168
+00:14:40,440 --> 00:14:45,800
+What is a bit more difficult to explain, however,
+are these alterations in heading.
+
+169
+00:14:45,800 --> 00:14:50,120
+Flight simulations have established the aircraft
+must have been under manual control
+
+170
+00:14:50,120 --> 00:14:55,480
+during the initial left turn as the bank angle,
+or inclination, of that turn,
+
+171
+00:14:55,480 --> 00:14:58,000
+was beyond the limits of the autopilot.
+
+172
+00:14:58,000 --> 00:15:01,680
+Subsequent turns, however, could have been
+either manual or automatic.
+
+173
+00:15:01,699 --> 00:15:06,720
+But for the autopilot to have made these course
+corrections, someone with the requisite knowledge
+
+174
+00:15:06,720 --> 00:15:09,120
+must have programmed it to do so.
+
+175
+00:15:09,120 --> 00:15:14,440
+The only other alternative is that the aircraft
+was in fact under manual control.
+
+176
+00:15:25,680 --> 00:15:30,600
+In late June of 2014, several news outlets
+reported that a special investigation
+
+177
+00:15:30,600 --> 00:15:34,680
+had identified the captain of Flight 370
+as a prime suspect.
+
+178
+00:15:34,680 --> 00:15:37,760
+A search of the captain's home
+had uncovered a flight simulator
+
+179
+00:15:37,760 --> 00:15:43,400
+which supposedly contained a suspicious route
+which ended in the southern Indian Ocean.
+
+180
+00:15:43,400 --> 00:15:47,509
+At the time, there was no official acknowledgment
+that such a route had been recovered,
+
+181
+00:15:47,520 --> 00:15:51,360
+and a lengthy public report,
+issued by the Malaysian government in 2015,
+
+182
+00:15:51,360 --> 00:15:54,040
+made no mention of such a discovery.
+
+183
+00:15:54,040 --> 00:15:59,120
+Then, in 2016, confidential documents
+pertaining to a forensic examination
+
+184
+00:15:59,120 --> 00:16:05,000
+conducted by the Royal Malaysia Police in May of 2014
+was leaked to the media.
+
+185
+00:16:05,000 --> 00:16:10,120
+These documents made it clear that such a route
+had not only been recovered but thoroughly examined.
+
+186
+00:16:10,120 --> 00:16:14,880
+Soon thereafter, the Malaysian government
+confirmed the existence of this simulated flight path
+
+187
+00:16:14,880 --> 00:16:16,720
+and this is what it looks like.
+
+188
+00:16:18,080 --> 00:16:24,600
+It should come as no surprise that many regard
+this as damning evidence of premeditation,
+
+189
+00:16:24,600 --> 00:16:28,240
+but according to investigators
+it is not quite so evident.
+
+190
+00:16:28,240 --> 00:16:31,400
+The data recovered consists of seven coordinates.
+
+191
+00:16:31,400 --> 00:16:32,800
+Two in Kuala Lumpur.
+
+192
+00:16:33,800 --> 00:16:35,200
+Two in the Strait of Malacca.
+
+193
+00:16:36,320 --> 00:16:37,720
+One in the Bay of Bengal.
+
+194
+00:16:38,800 --> 00:16:41,000
+And two in the southern Indian Ocean.
+
+195
+00:16:41,680 --> 00:16:46,080
+The data was reconstructed from a file that
+had been automatically generated and saved
+
+196
+00:16:46,100 --> 00:16:49,579
+by the simulation software
+a month before the incident.
+
+197
+00:16:49,579 --> 00:16:54,699
+However, it's not clear whether the coordinates
+originate from the same flight session.
+
+198
+00:16:54,699 --> 00:16:58,360
+In other words, it might not be correct to
+simply trace a continuous line
+
+199
+00:16:58,360 --> 00:17:02,759
+between these seven coordinates
+as they could be from separate sessions.
+
+200
+00:17:02,760 --> 00:17:06,840
+The forensic examination by the
+Royal Malaysia Police simply concluded:
+
+201
+00:17:06,840 --> 00:17:11,360
+"No activity captured conclusively indicate
+any kind of premeditated act
+
+202
+00:17:11,360 --> 00:17:14,440
+pertaining to the incident of MH370."
+
+203
+00:17:14,440 --> 00:17:19,840
+Even so, the similarities between this simulated
+route and the presumed route of Flight 370
+
+204
+00:17:19,840 --> 00:17:22,600
+directly influenced the search operation.
+
+205
+00:17:22,600 --> 00:17:25,360
+Australian investigators
+considered the possibility of someone
+
+206
+00:17:25,360 --> 00:17:31,560
+deliberately extending the range of the flight
+by gliding the aircraft after fuel exhaustion.
+
+207
+00:17:31,560 --> 00:17:35,340
+If so, the plane could have traveled
+an additional 200 kilometers.
+
+208
+00:17:35,340 --> 00:17:40,860
+Alternatively, the range could have been reduced
+by a controlled ditching prior to fuel exhaustion.
+
+209
+00:17:40,860 --> 00:17:45,760
+While ultimately deemed unlikely, these two
+scenarios did affect the search effort.
+
+210
+00:17:47,120 --> 00:17:51,320
+If the captain steered Flight 370 off-course
+with the intention of crashing
+
+211
+00:17:51,320 --> 00:17:56,400
+in a remote part of the southern Indian Ocean,
+his motive is an even greater mystery.
+
+212
+00:17:57,320 --> 00:18:01,920
+Zaharie Ahmad Shah was 53
+and married with three children.
+
+213
+00:18:01,920 --> 00:18:06,440
+He had more than 18,000 hours of flight experience
+and a spotless track record.
+
+214
+00:18:06,440 --> 00:18:09,200
+Investigators found no evidence of financial issues
+
+215
+00:18:09,200 --> 00:18:13,600
+and his monthly expenses before the disappearance
+indicated nothing unusual.
+
+216
+00:18:13,600 --> 00:18:17,480
+He had no history of mental illness nor had
+he displayed any recent changes
+
+217
+00:18:17,480 --> 00:18:20,039
+in lifestyle or behavior.
+
+218
+00:18:20,040 --> 00:18:23,840
+He was raised on the island of Penang
+which has led some to speculate
+
+219
+00:18:23,840 --> 00:18:30,200
+the flight's second turn to the southwest of Penang
+was the captain getting a final view of his hometown.
+
+220
+00:18:30,200 --> 00:18:32,840
+Some believe a hijacking
+could have been politically motivated
+
+221
+00:18:32,840 --> 00:18:36,400
+as Zaharie was an avid supporter of a
+democratic opposition leader
+
+222
+00:18:36,400 --> 00:18:41,040
+who was sentenced to five years in prison
+mere hours before Flight 370 took off.
+
+223
+00:18:41,040 --> 00:18:47,360
+Others point to unconfirmed reports of marital issues,
+but this is contradicted by the official investigation
+
+224
+00:18:47,360 --> 00:18:50,040
+and disputed by family members.
+
+225
+00:18:50,040 --> 00:18:53,600
+The only real inconsistency noted by the final report
+
+226
+00:18:53,600 --> 00:18:59,320
+is that the captain failed to repeat the assigned
+radio frequency during the last verbal communication.
+
+227
+00:19:06,920 --> 00:19:10,480
+It would have been standard procedure
+to repeat the assigned frequency
+
+228
+00:19:10,480 --> 00:19:13,360
+as the captain had correctly done a few minutes prior.
+
+229
+00:19:20,880 --> 00:19:27,000
+Whether this omission is indicative of anything
+but a mistake is anyone's best guess.
+
+230
+00:19:27,000 --> 00:19:31,480
+By all accounts, Captain Zaharie
+was an affable and well-respected pilot
+
+231
+00:19:31,480 --> 00:19:37,040
+who was passionate about aviation as evident by the
+photos and videos he shared on social media.
+
+232
+00:19:37,320 --> 00:19:42,440
+Captain Zaharie:
+Hi everyone. This is a YouTube video that I've made
+
+233
+00:19:42,460 --> 00:19:46,520
+Captain Zaharie:
+as a community service.
+
+234
+00:19:47,240 --> 00:19:50,560
+The copilot was found to be even less conspicuous.
+
+235
+00:19:50,570 --> 00:19:55,289
+Fariq Abdul Hamid was only 27
+and due to marry a fellow pilot.
+
+236
+00:19:55,289 --> 00:20:01,560
+He had nearly 3,000 hours of flight experience,
+although only 39 hours in this type of aircraft.
+
+237
+00:20:01,560 --> 00:20:06,960
+Much like Zaharie, Fariq had no financial,
+mental, or interpersonal issues of note,
+
+238
+00:20:06,960 --> 00:20:10,200
+nor was there any evidence of conflict
+between the two of them.
+
+239
+00:20:10,200 --> 00:20:13,800
+Some question the plausibility of a
+pilot-instigated hijacking
+
+240
+00:20:13,800 --> 00:20:17,160
+due to the apparent lack of interference
+by the other pilot.
+
+241
+00:20:17,160 --> 00:20:23,270
+Well, when Ethiopian Airlines Flight 702 was
+hijacked by the copilot in February of 2014,
+
+242
+00:20:23,280 --> 00:20:26,680
+he did so by merely waiting for the captain
+to take a bathroom break
+
+243
+00:20:26,680 --> 00:20:29,240
+before locking the cockpit door behind him.
+
+244
+00:20:29,240 --> 00:20:34,160
+The copilot was then free to divert the Italy-bound
+flight to Switzerland to seek asylum.
+
+245
+00:20:35,000 --> 00:20:41,440
+The only noteworthy piece of evidence in regards
+to the copilot of Flight 370 is his phone.
+
+246
+00:20:41,440 --> 00:20:47,080
+You see, when the confidential documents were leaked,
+they also confirmed another long-circulated rumor.
+
+247
+00:20:47,080 --> 00:20:51,870
+Namely, that a cellphone tower had briefly
+established a connection with an iPhone 5S
+
+248
+00:20:51,880 --> 00:20:56,560
+belonging to the copilot
+as Flight 370 approached the island of Penang.
+
+249
+00:20:56,560 --> 00:21:01,920
+According to investigators, it was not a phone
+call, as has been widely reported by the media,
+
+250
+00:21:01,930 --> 00:21:04,880
+but merely an automatic location signal.
+
+251
+00:21:04,880 --> 00:21:10,200
+Why this information was omitted from public reports,
+we may never know.
+
+252
+00:21:14,200 --> 00:21:16,670
+So what is one to make of all of this?
+
+253
+00:21:16,670 --> 00:21:20,549
+On the one hand, the simulated flight path
+seems suspicions.
+
+254
+00:21:20,560 --> 00:21:26,000
+On the other, it is difficult to cast any substantial
+doubt on either of the two pilots' character.
+
+255
+00:21:26,000 --> 00:21:31,360
+It is equally difficult to deny a hijacking
+is consistent with the available evidence.
+
+256
+00:21:31,360 --> 00:21:36,880
+Then again, we're missing some quite major
+and literal pieces of evidence.
+
+257
+00:21:36,880 --> 00:21:42,960
+The final report issued by the Malaysian government
+in 2018 could not attribute the loss of communication
+
+258
+00:21:42,970 --> 00:21:46,940
+nor diversion of Flight 370 to a malfunction.
+
+259
+00:21:46,940 --> 00:21:52,720
+Instead, it is believed that someone manually
+manipulated the aircraft and its systems.
+
+260
+00:21:52,720 --> 00:21:56,440
+For instance, investigators believe SATCOM
+was manually disabled
+
+261
+00:21:56,440 --> 00:21:59,800
+by a sudden and prolonged interruption of power.
+
+262
+00:21:59,800 --> 00:22:04,160
+Then, once power was restored, the terminal
+simply rebooted.
+
+263
+00:22:04,160 --> 00:22:09,560
+Likewise, the alterations in heading are believed
+to be the result of manual inputs.
+
+264
+00:22:09,560 --> 00:22:13,920
+With that being said, the uncertainty of these
+findings are repeatedly emphasized
+
+265
+00:22:13,920 --> 00:22:20,160
+due to the limited evidence available, and the report
+does never explicitly state the flight was hijacked.
+
+266
+00:22:20,160 --> 00:22:22,880
+In fact, no real conclusion is reached.
+
+267
+00:22:23,960 --> 00:22:29,920
+Both the Malaysian and Australian government agree
+that Flight 370 crashed in the southern Indian Ocean
+
+268
+00:22:29,920 --> 00:22:33,600
+but that the cause is indeterminable
+without a wreckage.
+
+269
+00:22:33,600 --> 00:22:38,400
+The location of which has managed to elude
+some of the foremost aviation experts in the world
+
+270
+00:22:38,400 --> 00:22:43,560
+as well as an impressive arsenal of cutting edge
+technology for more than half a decade.
+
+271
+00:22:43,560 --> 00:22:49,360
+Authors, aviation experts, and independent
+investigators have all chimed in to offer their own
+
+272
+00:22:49,360 --> 00:22:54,240
+thoughts and theories as to the nature of the crash
+and the location of the wreckage.
+
+273
+00:22:54,240 --> 00:22:59,560
+Some believe there was no crash but that the
+aircraft was shot down by an American naval base
+
+274
+00:22:59,560 --> 00:23:01,559
+in the middle of the Indian Ocean.
+
+275
+00:23:01,560 --> 00:23:06,360
+The satellite transmissions where then supposedly
+forged as part of a massive cover up.
+
+276
+00:23:06,360 --> 00:23:11,960
+Others believe the aircraft turned right towards
+India and traveled as far north as Kazakhstan
+
+277
+00:23:11,960 --> 00:23:13,720
+completely undetected.
+
+278
+00:23:13,720 --> 00:23:17,960
+Debris was then supposedly planted along shorelines
+of southeastern Africa
+
+279
+00:23:17,960 --> 00:23:20,280
+as part of a massive cover up.
+
+280
+00:23:20,280 --> 00:23:26,320
+Another theory suggest the aircraft was remotely
+hijacked and controlled by someone on the ground.
+
+281
+00:23:26,320 --> 00:23:29,360
+While Boeing and other companies
+have experimented with technology
+
+282
+00:23:29,360 --> 00:23:32,320
+that would allow for an aircraft
+to be remotely controlled,
+
+283
+00:23:32,320 --> 00:23:36,320
+no commercial airliner
+is known to be outfitted with such a system.
+
+284
+00:23:39,400 --> 00:23:44,320
+On the less conspiratorial side,
+the assumption that Flight 370 flew in a straight line
+
+285
+00:23:44,320 --> 00:23:48,560
+and at a constant speed after turning left
+towards the southern Indian Ocean
+
+286
+00:23:48,560 --> 00:23:50,960
+might simply be incorrect.
+
+287
+00:23:50,960 --> 00:23:57,000
+In early 2018, a French team of independent
+investigators proposed an alternate flight path
+
+288
+00:23:57,000 --> 00:24:02,559
+whereby an attempted landing on Christmas
+Island lead to a crash site much further north
+
+289
+00:24:02,560 --> 00:24:06,160
+than the region identified by the official investigation.
+
+290
+00:24:06,160 --> 00:24:11,600
+While a surface search of this area was conducted
+about a week after the disappearance,
+
+291
+00:24:11,600 --> 00:24:15,680
+the underwater phase never reached this far north.
+
+292
+00:24:20,640 --> 00:24:24,840
+As of the making of this video, the search
+operation has been suspended,
+
+293
+00:24:24,840 --> 00:24:28,040
+but there have been talks of
+potentially resuming the search.
+
+294
+00:24:28,720 --> 00:24:33,840
+For now, it seems, the vanishing of Flight
+370 will remain a mystery.
+

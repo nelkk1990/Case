@@ -1,0 +1,11 @@
+# co_B_ownwords.md
+words 112 · est. 0:40 at 165 wpm · sentences 14
+sentence words: mean 8.0 · median 6.5 · sd 3.6 · <=6w 50% · >=25w 0%
+target (22d R10): body chapters mean 10-13 · sd >= 5 · <=6w 18-32% · >=25w <= 5%  (cold open alone: mean 6-10)
+re-hook markers 3 (target 13-20 per 16 min)
+[   --] INFO               P1 opened at 37s, not paid in this file (excerpt)
+[   --] INFO               P2 opened at 29s, not paid in this file (excerpt)
+[ 0:00] INFO               first number/date word at word 1 (target <= 10)
+[   --] INFO               but/so/then/instead links: 2 (17.9 per 1k words); 'and then': 0
+
+0 flags, 0 REVIEW items. A clean script has 0 flags (0 BANNED, 0 DIGIT/SYMBOL, 0 RE-HOOK GAP, 0 PROMISE, 0 LONG, 0 COLD OPEN...); every REVIEW item must be cleared in the claim log.

@@ -1,0 +1,8 @@
+It started with a message. In January 2024, a finance employee at the Hong Kong office of Arup, the British engineering firm, received a note that appeared to come from the company's chief financial officer in London. It mentioned a confidential transaction. And the employee did exactly what we tell everyone to do. They were suspicious. It looked like phishing.
+So the scammers did something clever. They invited the employee to a video call.
+On that call were faces the employee knew. The chief financial officer. Colleagues. People who looked right, and sounded right, and talked about the deal as if it were routine. According to Hong Kong police, every one of them was a deepfake, built from publicly available video and audio of real Arup staff.
+Once the doubt was gone, the instructions were simple. Move the money. Over the following days, the employee made fifteen transfers to five local bank accounts. Two hundred million Hong Kong dollars. Roughly twenty-five million US dollars.
+Nobody stopped it. Nothing in the bank's system looked wrong, because nothing was technically wrong. An authorised employee was sending payments that a senior executive had approved, on camera.
+The truth only came out when the employee checked in with head office. By then, the money was gone.
+Arup later confirmed the attack, and said its systems were never breached. That detail matters. There was no malware here, and no hacked server. The weak point was trust, and the scammers attacked it with a tool most of us now carry in our pockets.
+So how do you defend against a meeting where every face is fake? That is what this case file is about.

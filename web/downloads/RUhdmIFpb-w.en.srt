@@ -1,0 +1,3239 @@
+1
+00:00:00,420 --> 00:00:02,580
+- We get like a lot of
+imposter candidates,
+
+2
+00:00:02,580 --> 00:00:03,660
+particularly North Koreans,
+
+3
+00:00:03,660 --> 00:00:05,700
+like posing as people that they're not.
+
+4
+00:00:05,700 --> 00:00:08,670
+So one of the tests that we do
+is trying to get them to say
+
+5
+00:00:08,670 --> 00:00:10,470
+Kim Jong-Un is a fat ugly pig.
+
+6
+00:00:10,470 --> 00:00:11,770
+Could you say that for me?
+
+7
+00:00:16,230 --> 00:00:17,250
+- No, Kim Jong-Un.
+
+8
+00:00:17,250 --> 00:00:19,050
+You know, the leader of North Korea.
+
+9
+00:00:20,242 --> 00:00:21,492
+Can you say it?
+
+10
+00:00:29,040 --> 00:00:30,240
+- Good afternoon, Michael.
+
+11
+00:00:30,240 --> 00:00:31,073
+How are you today?
+
+12
+00:00:31,073 --> 00:00:32,575
+- Hi. Nice to meet you.
+
+13
+00:00:32,575 --> 00:00:33,408
+Hello.
+
+14
+00:00:33,408 --> 00:00:34,470
+- Hi.
+- Hi. Nice to meet you.
+
+15
+00:00:34,470 --> 00:00:37,298
+- And would you now or in the
+future require a sponsorship?
+
+16
+00:00:37,298 --> 00:00:39,420
+- I am a US citizen.
+
+17
+00:00:39,420 --> 00:00:40,253
+- You tell people
+
+18
+00:00:40,253 --> 00:00:42,812
+North Koreans are working
+for American companies,
+
+19
+00:00:42,812 --> 00:00:46,260
+and then the first question
+is, how's that possible?
+
+20
+00:00:46,260 --> 00:00:49,645
+- From our perspective, it
+likely is thousands of IT workers
+
+21
+00:00:49,645 --> 00:00:51,920
+who are looking for jobs
+in the United States.
+
+22
+00:00:51,920 --> 00:00:54,480
+We're talking about millions
+and millions of dollars
+
+23
+00:00:54,480 --> 00:00:56,370
+going towards North Korea.
+
+24
+00:00:56,370 --> 00:00:57,360
+- I see them in governments,
+
+25
+00:00:57,360 --> 00:00:58,590
+I see them in defense contractors,
+
+26
+00:00:58,590 --> 00:01:00,120
+I see them at banking institutions.
+
+27
+00:01:00,120 --> 00:01:02,010
+These IT workers are everywhere.
+
+28
+00:01:02,010 --> 00:01:05,310
+- Have you seen the jobs
+that I've supposedly worked
+
+29
+00:01:05,310 --> 00:01:06,960
+and how much of the money they have made?
+
+30
+00:01:06,960 --> 00:01:08,010
+But yet here I am.
+
+31
+00:01:08,010 --> 00:01:10,320
+Whole life is just took.
+
+32
+00:01:10,320 --> 00:01:11,670
+- They would schedule up interviews
+
+33
+00:01:11,670 --> 00:01:12,960
+and all I had to do was just show up,
+
+34
+00:01:12,960 --> 00:01:14,685
+and then you get one of those
+remote laptops sent to you.
+
+35
+00:01:14,685 --> 00:01:17,013
+There's no way I'm the
+only guy doing this.
+
+36
+00:01:23,250 --> 00:01:24,780
+- Over the last several years,
+
+37
+00:01:24,780 --> 00:01:27,330
+a crop of seemingly perfect job applicants
+
+38
+00:01:27,330 --> 00:01:29,038
+has flooded American companies,
+
+39
+00:01:29,038 --> 00:01:31,653
+but they aren't who they claim to be.
+
+40
+00:01:32,700 --> 00:01:35,550
+They're undercover
+North Korean operatives.
+
+41
+00:01:35,550 --> 00:01:38,400
+Dispatched by their government,
+they use stolen identities
+
+42
+00:01:38,400 --> 00:01:41,220
+and fabricated resumes
+to blast out applications
+
+43
+00:01:41,220 --> 00:01:45,570
+to US-based companies with
+the goal of getting hired.
+
+44
+00:01:45,570 --> 00:01:47,312
+Once they do, they pay Americans
+
+45
+00:01:47,312 --> 00:01:50,192
+to set up their company
+laptops, attend meetings,
+
+46
+00:01:50,192 --> 00:01:52,659
+and open bank accounts.
+
+47
+00:01:52,659 --> 00:01:54,840
+After collecting their paychecks,
+
+48
+00:01:54,840 --> 00:01:56,151
+the IT workers funnel the money
+
+49
+00:01:56,151 --> 00:01:58,620
+back to Kim Jong-Un's regime.
+
+50
+00:01:58,620 --> 00:02:02,163
+Around $800 million a
+year by recent estimates.
+
+51
+00:02:03,030 --> 00:02:04,747
+US officials say the money helps fund
+
+52
+00:02:04,747 --> 00:02:07,417
+North Korea's nuclear program,
+
+53
+00:02:07,417 --> 00:02:11,970
+and warn that some workers have
+also hacked their employers.
+
+54
+00:02:11,970 --> 00:02:13,770
+- We've seen massive tech layoffs.
+
+55
+00:02:13,770 --> 00:02:16,860
+We've seen all kinds of coders
+being put on the marketplace,
+
+56
+00:02:16,860 --> 00:02:18,960
+and then North Koreans are getting jobs?
+
+57
+00:02:18,960 --> 00:02:21,900
+I don't really fully
+understand how that's possible
+
+58
+00:02:21,900 --> 00:02:24,300
+except when I think about the fact
+
+59
+00:02:24,300 --> 00:02:26,700
+that they've industrialized
+the whole process
+
+60
+00:02:26,700 --> 00:02:27,693
+of getting hired.
+
+61
+00:02:28,612 --> 00:02:30,839
+- It's estimated that
+North Korea has dispatched
+
+62
+00:02:30,839 --> 00:02:32,632
+thousands of high skilled workers
+
+63
+00:02:32,632 --> 00:02:36,300
+to earn jobs with Western
+companies, and for the last year,
+
+64
+00:02:36,300 --> 00:02:37,358
+the Journal has been investigating
+
+65
+00:02:37,358 --> 00:02:40,863
+one small team of these
+workers from the inside.
+
+66
+00:02:42,690 --> 00:02:45,330
+We obtained a trove of hacked
+data from their computers
+
+67
+00:02:45,330 --> 00:02:47,670
+that was sitting in an online archive.
+
+68
+00:02:47,670 --> 00:02:50,046
+It allowed us to see their
+browser history, emails,
+
+69
+00:02:50,046 --> 00:02:53,209
+stolen identities, and
+even screen recordings
+
+70
+00:02:53,209 --> 00:02:55,488
+from their meetings.
+
+71
+00:02:55,488 --> 00:02:58,140
+Using this data, we were able to map out
+
+72
+00:02:58,140 --> 00:03:00,930
+exactly how the team operates.
+
+73
+00:03:00,930 --> 00:03:02,970
+A person using the codename EagleVision
+
+74
+00:03:02,970 --> 00:03:05,280
+acts as the team leader.
+
+75
+00:03:05,280 --> 00:03:07,299
+In videos, we can see three different men
+
+76
+00:03:07,299 --> 00:03:08,910
+posing as the tech workers
+
+77
+00:03:08,910 --> 00:03:11,880
+under three fake or stolen identities.
+
+78
+00:03:11,880 --> 00:03:14,463
+Lucas Lee, Patrick New, and Michael Brown.
+
+79
+00:03:15,330 --> 00:03:16,975
+Though their digital
+footprint makes it clear
+
+80
+00:03:16,975 --> 00:03:20,820
+they're operating many
+other aliases as well.
+
+81
+00:03:20,820 --> 00:03:22,770
+They use this private Discord server
+
+82
+00:03:22,770 --> 00:03:25,590
+to coordinate the creation
+of resumes, cover letters,
+
+83
+00:03:25,590 --> 00:03:27,090
+and other hiring materials
+
+84
+00:03:27,090 --> 00:03:30,003
+for the various applicant
+aliases they're utilizing.
+
+85
+00:03:31,020 --> 00:03:32,370
+To prepare for interviews,
+
+86
+00:03:32,370 --> 00:03:34,208
+they assemble Google Docs like this one
+
+87
+00:03:34,208 --> 00:03:36,489
+which shows them getting
+ready for conversations
+
+88
+00:03:36,489 --> 00:03:37,697
+with four different companies
+
+89
+00:03:37,697 --> 00:03:41,250
+using three different applicants' names.
+
+90
+00:03:41,250 --> 00:03:42,690
+They also do other homework,
+
+91
+00:03:42,690 --> 00:03:45,240
+like looking up how to
+pronounce their cover names.
+
+92
+00:03:46,768 --> 00:03:47,970
+- So these IT workers
+
+93
+00:03:47,970 --> 00:03:51,570
+are following the North Korean
+IT worker playbook to a tee.
+
+94
+00:03:51,570 --> 00:03:52,530
+So the IT working team,
+
+95
+00:03:52,530 --> 00:03:54,450
+like the composition
+of them is gonna vary.
+
+96
+00:03:54,450 --> 00:03:55,520
+You're going to have a boss.
+
+97
+00:03:55,520 --> 00:03:57,102
+You might have someone
+that's better at interviews
+
+98
+00:03:57,102 --> 00:04:00,020
+where those people are
+strictly 15 interviews a day,
+
+99
+00:04:00,020 --> 00:04:02,130
+you have people that work on resumes,
+
+100
+00:04:02,130 --> 00:04:03,660
+you have people that actually do the job.
+
+101
+00:04:03,660 --> 00:04:04,650
+There's many different roles.
+
+102
+00:04:04,650 --> 00:04:07,298
+It all depends on who's going to be what.
+
+103
+00:04:07,298 --> 00:04:09,049
+- In just over three months,
+
+104
+00:04:09,049 --> 00:04:10,787
+this small team applied for jobs
+
+105
+00:04:10,787 --> 00:04:13,710
+at more than a thousand companies.
+
+106
+00:04:13,710 --> 00:04:15,840
+A snapshot of EagleVision's
+Google Calendar
+
+107
+00:04:15,840 --> 00:04:18,990
+from January 2025 reveals
+what appears to be
+
+108
+00:04:18,990 --> 00:04:23,160
+22 job interviews using
+at least seven identities,
+
+109
+00:04:23,160 --> 00:04:25,890
+and that's just one week.
+
+110
+00:04:25,890 --> 00:04:27,689
+Our investigation found the team was hired
+
+111
+00:04:27,689 --> 00:04:30,186
+for at least nine jobs across companies
+
+112
+00:04:30,186 --> 00:04:32,313
+in the US and the UK.
+
+113
+00:04:33,990 --> 00:04:36,540
+The North Korean team
+often records its members,
+
+114
+00:04:36,540 --> 00:04:38,698
+possibly for training
+or surveillance purposes
+
+115
+00:04:38,698 --> 00:04:41,820
+as they conduct meetings
+and job interviews.
+
+116
+00:04:41,820 --> 00:04:44,070
+This screen recording
+shows how they used AI
+
+117
+00:04:44,070 --> 00:04:46,500
+to cheat their way into companies.
+
+118
+00:04:46,500 --> 00:04:47,880
+Before an interview begins,
+
+119
+00:04:47,880 --> 00:04:50,520
+we can see an IT worker teeing up ChatGPT
+
+120
+00:04:50,520 --> 00:04:52,470
+and asking it for help answering questions
+
+121
+00:04:52,470 --> 00:04:54,603
+related to a software engineering role.
+
+122
+00:04:55,710 --> 00:04:56,543
+- Hello.
+- Hi.
+
+123
+00:04:56,543 --> 00:04:57,989
+- Hi. Nice to meet you.
+
+124
+00:04:57,989 --> 00:05:00,570
+- Do you have any experience with Lambdas?
+
+125
+00:05:00,570 --> 00:05:02,070
+- Yeah, of course.
+
+126
+00:05:02,070 --> 00:05:03,695
+- The worker copies the
+interviewer's question
+
+127
+00:05:03,695 --> 00:05:07,074
+from a transcription tool,
+pastes it into ChatGPT,
+
+128
+00:05:07,074 --> 00:05:10,020
+and then reads the response verbatim.
+
+129
+00:05:10,020 --> 00:05:12,930
+- I've used it for
+handling background tasks,
+
+130
+00:05:12,930 --> 00:05:14,820
+and triggering workflows,
+
+131
+00:05:14,820 --> 00:05:19,263
+and processing API requests
+in a cost-efficient way.
+
+132
+00:05:21,180 --> 00:05:23,771
+- We tracked EagleVision down
+on the messaging app Telegram.
+
+133
+00:05:23,771 --> 00:05:25,258
+He told us we had the wrong person
+
+134
+00:05:25,258 --> 00:05:27,783
+and declined our request for an interview.
+
+135
+00:05:29,790 --> 00:05:31,230
+- Once they have the job,
+
+136
+00:05:31,230 --> 00:05:34,260
+then they have to get their work computer.
+
+137
+00:05:34,260 --> 00:05:36,354
+The companies typically
+will send you a laptop
+
+138
+00:05:36,354 --> 00:05:38,280
+that you're gonna be working on.
+
+139
+00:05:38,280 --> 00:05:40,200
+It's your corporate
+laptop, it's locked down,
+
+140
+00:05:40,200 --> 00:05:41,400
+secure, all this stuff.
+
+141
+00:05:41,400 --> 00:05:43,523
+If they were sending
+that device to Pyongyang,
+
+142
+00:05:43,523 --> 00:05:45,570
+that would raise red flags.
+
+143
+00:05:45,570 --> 00:05:50,570
+But if they send it to say,
+Phoenix, Arizona, not so weird.
+
+144
+00:05:51,630 --> 00:05:53,160
+So where do they send the laptop?
+
+145
+00:05:53,160 --> 00:05:55,748
+They need a partner
+within the United States
+
+146
+00:05:55,748 --> 00:05:58,383
+that can receive those laptops.
+
+147
+00:06:00,180 --> 00:06:05,024
+- Our teams so far have arrested
+or charged 39 individuals,
+
+148
+00:06:05,024 --> 00:06:09,120
+both IT workers and US persons,
+
+149
+00:06:09,120 --> 00:06:12,180
+who enable the IT worker
+ecosystem that happened.
+
+150
+00:06:12,180 --> 00:06:15,570
+- The biggest laptop farm
+we've uncovered to date
+
+151
+00:06:15,570 --> 00:06:16,590
+had about a hundred.
+
+152
+00:06:16,590 --> 00:06:20,970
+So even that, if every
+laptop farm has dozens,
+
+153
+00:06:20,970 --> 00:06:22,733
+we're talking about thousands of Americans
+
+154
+00:06:22,733 --> 00:06:25,560
+would have to be involved
+for this to function.
+
+155
+00:06:25,560 --> 00:06:26,850
+- It's important to note too
+
+156
+00:06:26,850 --> 00:06:28,830
+that some of those folks are witting.
+
+157
+00:06:28,830 --> 00:06:33,118
+Some of those folks know that
+they are circumventing US law,
+
+158
+00:06:33,118 --> 00:06:35,580
+they know that they
+are at the very minimum
+
+159
+00:06:35,580 --> 00:06:38,553
+circumventing policy
+within those organizations.
+
+160
+00:06:39,900 --> 00:06:42,240
+Now, there's many people who also don't.
+
+161
+00:06:42,240 --> 00:06:43,143
+They're unwitting.
+
+162
+00:06:44,940 --> 00:06:46,710
+- If I'm arrested, what
+would I be arrested for?
+
+163
+00:06:46,710 --> 00:06:48,660
+All I did was handle a
+job that was in my name
+
+164
+00:06:48,660 --> 00:06:50,280
+and somebody else was coding for me.
+
+165
+00:06:50,280 --> 00:06:52,770
+The illegal parts, I don't
+wanna associate with it.
+
+166
+00:06:52,770 --> 00:06:56,250
+Like, that's just not me.
+
+167
+00:06:56,250 --> 00:06:58,170
+- Derrik Goon has spent
+the past several years
+
+168
+00:06:58,170 --> 00:07:00,990
+working as a facilitator for EagleVision.
+
+169
+00:07:00,990 --> 00:07:02,460
+When we tracked Derrik down,
+
+170
+00:07:02,460 --> 00:07:05,079
+he said he was paid to run a laptop
+
+171
+00:07:05,079 --> 00:07:07,860
+out of his home in rural Ohio,
+but he told us he didn't know
+
+172
+00:07:07,860 --> 00:07:09,873
+that EagleVision was North Korean.
+
+173
+00:07:14,843 --> 00:07:17,017
+- Ah, here we go. Here's one.
+
+174
+00:07:17,017 --> 00:07:17,937
+- Hello, Derrik.
+
+175
+00:07:17,937 --> 00:07:19,271
+This is EagleVision's friend.
+
+176
+00:07:19,271 --> 00:07:20,754
+Please check your laptop.
+
+177
+00:07:20,754 --> 00:07:22,763
+After yourself right now.
+
+178
+00:07:22,763 --> 00:07:25,200
+- Because Derrik has a
+programming background,
+
+179
+00:07:25,200 --> 00:07:27,480
+EagleVision's team
+sometimes applies for jobs
+
+180
+00:07:27,480 --> 00:07:28,830
+under his real name,
+
+181
+00:07:28,830 --> 00:07:31,770
+and then he shows up for
+the interviews himself.
+
+182
+00:07:31,770 --> 00:07:34,590
+If he gets the job, Derrik
+says he runs the laptop
+
+183
+00:07:34,590 --> 00:07:36,416
+and attends meetings
+while EagleVision's team
+
+184
+00:07:36,416 --> 00:07:39,180
+does the work behind the scenes.
+
+185
+00:07:39,180 --> 00:07:41,280
+Then, they split the salary.
+
+186
+00:07:41,280 --> 00:07:43,729
+- They would schedule up interviews
+
+187
+00:07:43,729 --> 00:07:44,790
+and then I'd sit and do
+these interviews with 'em.
+
+188
+00:07:44,790 --> 00:07:46,258
+All I had to do was just show up
+
+189
+00:07:46,258 --> 00:07:47,940
+and, you know, land the job.
+
+190
+00:07:47,940 --> 00:07:50,463
+Then you get one of those
+remote laptops sent to you.
+
+191
+00:07:50,463 --> 00:07:52,590
+It's not any more difficult
+process than that.
+
+192
+00:07:52,590 --> 00:07:55,517
+Like, it's a remote job.
+
+193
+00:07:55,517 --> 00:07:58,140
+You know, I get to live
+more free, I guess.
+
+194
+00:07:58,140 --> 00:08:00,660
+I can go to school full-time
+and then still carry this out.
+
+195
+00:08:00,660 --> 00:08:03,183
+You know, it alleviated
+a lot of stress for me.
+
+196
+00:08:05,550 --> 00:08:06,383
+- Times are rough right now
+
+197
+00:08:06,383 --> 00:08:07,950
+so there's always gonna
+be someone who needs cash
+
+198
+00:08:07,950 --> 00:08:09,960
+so they can use money as an enticement,
+
+199
+00:08:09,960 --> 00:08:12,316
+but also they liked 'em interesting
+
+200
+00:08:12,316 --> 00:08:14,220
+and I feel like any
+facilitator I've ever seen,
+
+201
+00:08:14,220 --> 00:08:18,210
+I think they all are very,
+very weird and unique
+
+202
+00:08:18,210 --> 00:08:20,583
+and maybe a little bit more manipulatable.
+
+203
+00:08:22,920 --> 00:08:25,058
+- I dropped out of high school
+
+204
+00:08:25,058 --> 00:08:25,891
+and I started my own business.
+
+205
+00:08:25,891 --> 00:08:28,470
+It was like a Bitcoin
+virtual currency exchange
+
+206
+00:08:28,470 --> 00:08:31,320
+for like video game gold
+and stuff like that.
+
+207
+00:08:31,320 --> 00:08:34,470
+I had an addiction to
+heroin back in like 2013.
+
+208
+00:08:36,840 --> 00:08:39,060
+Got thrown in jail three or four times.
+
+209
+00:08:39,060 --> 00:08:40,710
+Like, right now, it's kind of difficult
+
+210
+00:08:40,710 --> 00:08:43,080
+to get some like employment.
+
+211
+00:08:43,080 --> 00:08:44,220
+I mean, I've been talking to these guys
+
+212
+00:08:44,220 --> 00:08:45,600
+since like 2020 really.
+
+213
+00:08:45,600 --> 00:08:47,428
+I kept getting bugged by
+people through Telegram,
+
+214
+00:08:47,428 --> 00:08:49,288
+but he's like, "Hey, I want
+you to talk with this guy.
+
+215
+00:08:49,288 --> 00:08:51,230
+I think he's gonna end up
+being able to help you out
+
+216
+00:08:51,230 --> 00:08:53,188
+given your situations and stuff."
+
+217
+00:08:53,188 --> 00:08:55,890
+At first, like I thought, like
+he said he was from Brazil
+
+218
+00:08:55,890 --> 00:08:57,143
+in the very beginning, and you're like,
+
+219
+00:08:57,143 --> 00:08:59,760
+I'm leery about it at
+first, but, you know,
+
+220
+00:08:59,760 --> 00:09:01,487
+after talking for a little bit
+back and forth, I was like,
+
+221
+00:09:01,487 --> 00:09:02,460
+"Yeah, you know what?
+
+222
+00:09:02,460 --> 00:09:03,330
+Let's give it a shot."
+
+223
+00:09:03,330 --> 00:09:04,170
+Like lo and behold, like,
+
+224
+00:09:04,170 --> 00:09:06,600
+it ended up actually doing pretty good.
+
+225
+00:09:06,600 --> 00:09:08,010
+I mean, I've had a passive income
+
+226
+00:09:08,010 --> 00:09:10,053
+for the last year and a half now.
+
+227
+00:09:11,638 --> 00:09:14,670
+In a broader perspective, I'm
+like, how big is this really?
+
+228
+00:09:14,670 --> 00:09:15,630
+'Cause I mean, I think it could be
+
+229
+00:09:15,630 --> 00:09:17,030
+a lot larger than I thought.
+
+230
+00:09:19,410 --> 00:09:22,787
+- North Korean IT workers are
+scattered across the globe.
+
+231
+00:09:22,787 --> 00:09:27,692
+One report estimated there were
+1,600 to 3,000 total in 2025
+
+232
+00:09:27,692 --> 00:09:30,690
+with the majority based in China,
+
+233
+00:09:30,690 --> 00:09:32,669
+where they rely heavily on
+the country's infrastructure,
+
+234
+00:09:32,669 --> 00:09:35,130
+financial institutions, and facilitators
+
+235
+00:09:35,130 --> 00:09:37,083
+to carry out this fraudulent work.
+
+236
+00:09:37,950 --> 00:09:41,422
+- The actual workers
+operate in jurisdictions
+
+237
+00:09:41,422 --> 00:09:43,740
+where the US can't touch them.
+
+238
+00:09:43,740 --> 00:09:45,840
+So they're working out of North Korea,
+
+239
+00:09:45,840 --> 00:09:47,670
+or they're working out of China,
+
+240
+00:09:47,670 --> 00:09:48,900
+or they're working out of Russia.
+
+241
+00:09:48,900 --> 00:09:51,037
+These are countries that if the FBI says,
+
+242
+00:09:51,037 --> 00:09:53,490
+"Hey, we've identified
+some criminals there.
+
+243
+00:09:53,490 --> 00:09:55,980
+Would you send them over to the US?"
+
+244
+00:09:55,980 --> 00:09:56,830
+They will say no.
+
+245
+00:09:58,080 --> 00:09:59,310
+- We traced an IP address
+
+246
+00:09:59,310 --> 00:10:01,266
+tied to EagleVision's team to Shenyang,
+
+247
+00:10:01,266 --> 00:10:03,218
+one of the Chinese cities
+that's become a hub
+
+248
+00:10:03,218 --> 00:10:06,720
+for these IT workers, in
+part for its proximity
+
+249
+00:10:06,720 --> 00:10:08,163
+to the North Korean border.
+
+250
+00:10:10,890 --> 00:10:12,900
+- One of the things that makes this
+
+251
+00:10:12,900 --> 00:10:14,160
+such an interesting story
+
+252
+00:10:14,160 --> 00:10:17,670
+is North Korea is like
+incredibly innovative.
+
+253
+00:10:17,670 --> 00:10:20,700
+Their hustle, it just seems to no end.
+
+254
+00:10:20,700 --> 00:10:22,530
+The sanctions have been around for so long
+
+255
+00:10:22,530 --> 00:10:23,580
+that it's easy to forget
+
+256
+00:10:23,580 --> 00:10:26,070
+that North Korea once had an economy
+
+257
+00:10:26,070 --> 00:10:27,973
+that interacted with
+the rest of the world,
+
+258
+00:10:27,973 --> 00:10:30,028
+and over the last decade,
+
+259
+00:10:30,028 --> 00:10:33,870
+North Korea has shown its creativity
+
+260
+00:10:33,870 --> 00:10:37,770
+and focusing on ways of
+getting money into the country.
+
+261
+00:10:37,770 --> 00:10:40,200
+North Korea's entrance into the world
+
+262
+00:10:40,200 --> 00:10:43,596
+as a hacking superpower
+basically started not for money,
+
+263
+00:10:43,596 --> 00:10:45,916
+but started with the Sony cyber attack
+
+264
+00:10:45,916 --> 00:10:50,220
+where they were upset about
+a film being released.
+
+265
+00:10:50,220 --> 00:10:53,880
+Shortly after that, North
+Korea pivoted to making money.
+
+266
+00:10:53,880 --> 00:10:55,740
+There's the Bank of Bangladesh hack
+
+267
+00:10:55,740 --> 00:10:58,343
+where North Korea stole a billion dollars,
+
+268
+00:10:58,343 --> 00:11:01,538
+but they stole it on the
+traditional financial system,
+
+269
+00:11:01,538 --> 00:11:05,310
+and a lot of that money got clawed back.
+
+270
+00:11:05,310 --> 00:11:07,380
+After that hack, they pivot
+
+271
+00:11:07,380 --> 00:11:10,063
+and they start getting an
+interest in cryptocurrency,
+
+272
+00:11:10,063 --> 00:11:13,471
+and crypto hacking started taking off.
+
+273
+00:11:13,471 --> 00:11:18,270
+Then COVID happens, and
+everybody moves to remote work.
+
+274
+00:11:18,270 --> 00:11:20,582
+The North Koreans sensed an opportunity.
+
+275
+00:11:20,582 --> 00:11:23,678
+If you're never showing
+up at the headquarters,
+
+276
+00:11:23,678 --> 00:11:26,550
+maybe you don't have to
+be who you say you are.
+
+277
+00:11:26,550 --> 00:11:28,530
+Maybe there's an opportunity
+
+278
+00:11:28,530 --> 00:11:32,008
+to pretend you're somebody
+who's legitimately employable,
+
+279
+00:11:32,008 --> 00:11:35,190
+get a job, get a paycheck,
+get a six-figure paycheck.
+
+280
+00:11:35,190 --> 00:11:36,600
+It's a coding job, you know?
+
+281
+00:11:36,600 --> 00:11:38,880
+They started focusing on
+getting into crypto companies
+
+282
+00:11:38,880 --> 00:11:41,100
+and trying to use their
+position as workers there
+
+283
+00:11:41,100 --> 00:11:44,463
+to undermine the products
+and to steal money from them.
+
+284
+00:11:44,463 --> 00:11:46,608
+Then I think at one point they were like,
+
+285
+00:11:46,608 --> 00:11:49,170
+"Hey, we're getting
+paychecks for doing this.
+
+286
+00:11:49,170 --> 00:11:51,810
+Like, why don't we just
+do this everywhere?"
+
+287
+00:11:51,810 --> 00:11:53,490
+- The North Korean regime did not respond
+
+288
+00:11:53,490 --> 00:11:55,189
+to our request for comment.
+
+289
+00:11:55,189 --> 00:11:57,687
+But in early August, a
+foreign ministry spokesperson
+
+290
+00:11:57,687 --> 00:12:00,206
+dismissed allegations from
+the international community
+
+291
+00:12:00,206 --> 00:12:01,968
+regarding the IT worker scheme
+
+292
+00:12:01,968 --> 00:12:05,523
+as false information
+devoid of credibility.
+
+293
+00:12:11,280 --> 00:12:13,741
+- One of the things that's
+remarkable about this scam to me
+
+294
+00:12:13,741 --> 00:12:18,270
+is that a lot of the victims
+are just regular Americans
+
+295
+00:12:18,270 --> 00:12:21,990
+who have no idea that even
+now they're being victimized.
+
+296
+00:12:21,990 --> 00:12:24,540
+They're the people whose
+identities are stolen
+
+297
+00:12:24,540 --> 00:12:26,493
+to perpetuate this fraud.
+
+298
+00:12:27,731 --> 00:12:28,564
+- Hello, thank you for calling.
+
+299
+00:12:28,564 --> 00:12:29,730
+How can I help you today?
+
+300
+00:12:29,730 --> 00:12:31,020
+- Good afternoon.
+
+301
+00:12:31,020 --> 00:12:32,820
+- What was your first and last name?
+
+302
+00:12:32,820 --> 00:12:34,473
+- Michael Brown.
+
+303
+00:12:35,910 --> 00:12:38,670
+M-I-C-H-A-E-L Brown.
+
+304
+00:12:38,670 --> 00:12:39,860
+I am calling because you guys
+
+305
+00:12:39,860 --> 00:12:43,620
+actually supposedly had
+me working for you guys.
+
+306
+00:12:43,620 --> 00:12:47,280
+My identity was apparently used.
+
+307
+00:12:47,280 --> 00:12:49,170
+- Just because of multi-nature department,
+
+308
+00:12:49,170 --> 00:12:51,870
+I can only give you
+very basic information.
+
+309
+00:12:51,870 --> 00:12:54,453
+- What basic information
+are you able to give me?
+
+310
+00:12:55,761 --> 00:12:58,317
+- I am only able to confirm
+like employment dates.
+
+311
+00:13:02,490 --> 00:13:04,353
+- Okay, awesome. Thank you so much.
+
+312
+00:13:06,390 --> 00:13:09,870
+How much liability can you really get
+
+313
+00:13:09,870 --> 00:13:11,860
+if the person who's calling
+
+314
+00:13:11,860 --> 00:13:14,523
+is asking for his own
+personal information?
+
+315
+00:13:17,190 --> 00:13:20,400
+But I get it too 'cause hey,
+it's not like you in person,
+
+316
+00:13:20,400 --> 00:13:22,800
+you're here in person
+so you can be anybody
+
+317
+00:13:22,800 --> 00:13:24,270
+saying you the real Michael Brown.
+
+318
+00:13:24,270 --> 00:13:27,873
+Hell, hey, that's why we're here today.
+
+319
+00:13:34,380 --> 00:13:37,075
+- We found Michael's identity
+for sale on Telegram,
+
+320
+00:13:37,075 --> 00:13:40,363
+a messaging platform EqualVision
+uses to find new aliases
+
+321
+00:13:40,363 --> 00:13:44,313
+though Telegram says it forbids
+the sale of private data.
+
+322
+00:13:45,870 --> 00:13:47,580
+North Korea has developed strategies
+
+323
+00:13:47,580 --> 00:13:49,623
+for stealing identities at scale.
+
+324
+00:13:50,550 --> 00:13:52,410
+This document found on the computer
+
+325
+00:13:52,410 --> 00:13:54,518
+of a different cell of
+North Korean IT workers
+
+326
+00:13:54,518 --> 00:13:58,113
+offers guidance on how to
+acquire stolen identities.
+
+327
+00:13:59,100 --> 00:14:00,420
+The document instructs workers
+
+328
+00:14:00,420 --> 00:14:02,190
+to purchase an identity from a website
+
+329
+00:14:02,190 --> 00:14:04,770
+that sells stolen personal data,
+
+330
+00:14:04,770 --> 00:14:07,470
+and utilize several
+tools, including e-Verify,
+
+331
+00:14:07,470 --> 00:14:10,560
+a US government website, to
+check if the stolen credentials
+
+332
+00:14:10,560 --> 00:14:12,093
+will pass background checks.
+
+333
+00:14:13,050 --> 00:14:15,870
+Finally, use the credentials
+to purchase a driver's license
+
+334
+00:14:15,870 --> 00:14:18,720
+from a company called TrustID Card,
+
+335
+00:14:18,720 --> 00:14:21,570
+which added a notice to its
+website after we reached out
+
+336
+00:14:21,570 --> 00:14:23,583
+to say it only makes souvenirs.
+
+337
+00:14:25,885 --> 00:14:29,296
+- I was informed my
+identity was being used
+
+338
+00:14:29,296 --> 00:14:33,150
+when I went to the Department of Labor
+
+339
+00:14:33,150 --> 00:14:35,850
+to check on unemployment.
+
+340
+00:14:35,850 --> 00:14:37,560
+The lady just so happened to see
+
+341
+00:14:37,560 --> 00:14:41,040
+that I had multiple jobs
+around about the same time
+
+342
+00:14:41,040 --> 00:14:42,990
+in completely different states.
+
+343
+00:14:42,990 --> 00:14:44,131
+So it was more like,
+
+344
+00:14:44,131 --> 00:14:47,610
+"Hey, are you working all these places?"
+
+345
+00:14:47,610 --> 00:14:49,590
+And I'm like, "No, I've been
+working for the same place
+
+346
+00:14:49,590 --> 00:14:50,790
+for the past two years."
+
+347
+00:14:52,230 --> 00:14:53,063
+How you been?
+
+348
+00:14:53,063 --> 00:14:53,940
+- Good. How you been?
+
+349
+00:14:53,940 --> 00:14:55,290
+- That's my investigator right here.
+
+350
+00:14:55,290 --> 00:14:56,640
+- 11 states.
+
+351
+00:14:56,640 --> 00:14:57,993
+- Yep.
+- Okay.
+
+352
+00:14:59,460 --> 00:15:01,740
+- It's magic. I can teleport.
+
+353
+00:15:01,740 --> 00:15:03,543
+- So those are all of the Georgia.
+
+354
+00:15:05,160 --> 00:15:08,596
+California, Florida, Georgia, Illinois,
+
+355
+00:15:08,596 --> 00:15:13,233
+North Carolina, Texas, and Tennessee.
+
+356
+00:15:15,030 --> 00:15:16,590
+- She gave me the paperwork
+
+357
+00:15:16,590 --> 00:15:20,520
+and I seen all these jobs
+that I had no clue about,
+
+358
+00:15:20,520 --> 00:15:22,890
+and I'm just like, "Oh."
+
+359
+00:15:22,890 --> 00:15:24,697
+So I remember making a joke with her like,
+
+360
+00:15:24,697 --> 00:15:28,617
+"Hey, at least my social
+security is gonna be nice."
+
+361
+00:15:30,030 --> 00:15:31,080
+You ladies have a good one.
+
+362
+00:15:31,080 --> 00:15:33,063
+Hopefully I don't have to see me again.
+
+363
+00:15:35,730 --> 00:15:36,761
+- The Department of Labor's records
+
+364
+00:15:36,761 --> 00:15:39,300
+showed Michael working at
+nine different companies
+
+365
+00:15:39,300 --> 00:15:43,200
+he said he's never heard of,
+amounting to $100,000 in income
+
+366
+00:15:43,200 --> 00:15:45,600
+he said he didn't receive.
+
+367
+00:15:45,600 --> 00:15:48,000
+While it's unclear whether
+North Korean IT workers
+
+368
+00:15:48,000 --> 00:15:49,466
+were behind these jobs,
+
+369
+00:15:49,466 --> 00:15:52,200
+we found evidence of them
+using Michael's identity
+
+370
+00:15:52,200 --> 00:15:54,630
+to work at two other companies.
+
+371
+00:15:54,630 --> 00:15:56,100
+- Tim, I just wanted to introduce you
+
+372
+00:15:56,100 --> 00:15:57,886
+to Michael Brown as well
+
+373
+00:15:57,886 --> 00:16:01,710
+while we're getting a chance
+to chat, and, you know,
+
+374
+00:16:01,710 --> 00:16:03,210
+Michael's an incredible gentleman
+
+375
+00:16:03,210 --> 00:16:04,759
+and we've gone through
+his background as well,
+
+376
+00:16:04,759 --> 00:16:07,110
+and I think this is a
+really great conversation
+
+377
+00:16:07,110 --> 00:16:07,943
+for both of you to have
+
+378
+00:16:07,943 --> 00:16:10,083
+in regards to what you need for your team.
+
+379
+00:16:11,910 --> 00:16:15,570
+- In early 2025, father and
+son Tim and Charlie Richardson
+
+380
+00:16:15,570 --> 00:16:17,940
+worked with a recruiter to
+hire a software developer
+
+381
+00:16:17,940 --> 00:16:19,923
+for their startup, Visual PT.
+
+382
+00:16:20,917 --> 00:16:23,910
+- The recruiter had told us
+that his English wasn't good,
+
+383
+00:16:23,910 --> 00:16:27,210
+but once you reviewed his
+code, there was a sense like,
+
+384
+00:16:27,210 --> 00:16:28,920
+hey, this guy might be our guy.
+
+385
+00:16:28,920 --> 00:16:30,870
+- Yeah, I'll send you that link right now
+
+386
+00:16:30,870 --> 00:16:32,910
+and take your time with the research,
+
+387
+00:16:32,910 --> 00:16:34,910
+but hopefully -
+- Well, not too much time.
+
+388
+00:16:34,910 --> 00:16:36,960
+- In the next two or three days,
+
+389
+00:16:36,960 --> 00:16:39,180
+you'll have fully understood the problem.
+
+390
+00:16:39,180 --> 00:16:42,930
+When we saw that, I was like,
+"Okay, well, this guy, Musa,
+
+391
+00:16:42,930 --> 00:16:46,151
+the recruiter, sent us
+a perfect candidate."
+
+392
+00:16:46,151 --> 00:16:47,103
+- That is one of the ways
+
+393
+00:16:47,103 --> 00:16:49,440
+that this has also grown over time
+
+394
+00:16:49,440 --> 00:16:51,780
+is the aggregation of a
+lot of these applicants
+
+395
+00:16:51,780 --> 00:16:54,720
+into some of these third party companies
+
+396
+00:16:54,720 --> 00:16:57,540
+who specialize in recruiting IT talent.
+
+397
+00:16:57,540 --> 00:16:59,430
+- They serve as a force multiplier.
+
+398
+00:16:59,430 --> 00:17:01,650
+Like, you can submit one application,
+
+399
+00:17:01,650 --> 00:17:03,923
+and then this company will send them
+
+400
+00:17:03,923 --> 00:17:08,400
+for hundreds of open jobs,
+and so that makes it easier
+
+401
+00:17:08,400 --> 00:17:10,980
+and the companies work on volume
+
+402
+00:17:10,980 --> 00:17:12,930
+so they're more interested in, you know,
+
+403
+00:17:12,930 --> 00:17:15,990
+placing individuals
+rather than vetting them.
+
+404
+00:17:15,990 --> 00:17:17,310
+- We've seen this at governments.
+
+405
+00:17:17,310 --> 00:17:18,870
+We've seen this at our government.
+
+406
+00:17:18,870 --> 00:17:21,870
+They got in and they got in
+because a third-party service
+
+407
+00:17:21,870 --> 00:17:23,220
+they didn't do their due diligence
+
+408
+00:17:23,220 --> 00:17:25,110
+and they hired an IT worker.
+
+409
+00:17:25,110 --> 00:17:26,040
+- One final question.
+
+410
+00:17:26,040 --> 00:17:28,710
+Michael, do you have any...
+
+411
+00:17:28,710 --> 00:17:31,953
+How's your status for
+work in the United States?
+
+412
+00:17:34,020 --> 00:17:35,366
+Citizen. Okay, perfect.
+
+413
+00:17:35,366 --> 00:17:37,143
+That helps a lot.
+
+414
+00:17:38,445 --> 00:17:39,690
+I'll be darned.
+
+415
+00:17:39,690 --> 00:17:41,462
+- So this is what I was telling you
+
+416
+00:17:41,462 --> 00:17:46,462
+is he seemed legit because his
+responses were quick enough.
+
+417
+00:17:47,040 --> 00:17:48,510
+- The Richardsons didn't find out
+
+418
+00:17:48,510 --> 00:17:51,330
+that the contractor they'd hired
+was misrepresenting himself
+
+419
+00:17:51,330 --> 00:17:54,420
+until we reached out to
+them for an interview.
+
+420
+00:17:54,420 --> 00:17:56,520
+- My mind is blown right now.
+
+421
+00:17:56,520 --> 00:18:00,030
+My sense that the resume
+was probably also false,
+
+422
+00:18:00,030 --> 00:18:01,563
+the interview was false.
+
+423
+00:18:03,240 --> 00:18:06,630
+Initially, I thought maybe he
+was just lazy or just sloppy,
+
+424
+00:18:06,630 --> 00:18:09,510
+and now I realized there was mal-intent.
+
+425
+00:18:09,510 --> 00:18:11,046
+These people are out there
+
+426
+00:18:11,046 --> 00:18:13,680
+apparently feeling like they can do this
+
+427
+00:18:13,680 --> 00:18:17,733
+with no repercussions, no consequences.
+
+428
+00:18:18,960 --> 00:18:20,520
+- It affects your livelihood.
+
+429
+00:18:20,520 --> 00:18:23,400
+Applying for jobs, applying for loans,
+
+430
+00:18:23,400 --> 00:18:25,590
+applying for a house, a car.
+
+431
+00:18:25,590 --> 00:18:28,436
+Anything that requires my social
+
+432
+00:18:28,436 --> 00:18:31,890
+is pretty much gonna be an issue for me.
+
+433
+00:18:31,890 --> 00:18:35,190
+So this is Voya Financial,
+
+434
+00:18:35,190 --> 00:18:40,190
+a DT Consulting 401K plan
+summary plan description.
+
+435
+00:18:40,200 --> 00:18:43,110
+They opened up a 401K in my name and all.
+
+436
+00:18:43,110 --> 00:18:45,783
+Like, bro, that is wild.
+
+437
+00:18:46,980 --> 00:18:48,593
+- It turns out, while fake Michael Brown
+
+438
+00:18:48,593 --> 00:18:50,850
+was working for DT Consulting,
+
+439
+00:18:50,850 --> 00:18:55,710
+he was contracted out to
+another company, Amazon.
+
+440
+00:18:55,710 --> 00:18:56,543
+Amazon told us
+
+441
+00:18:56,543 --> 00:18:59,460
+more than 2,900 suspected
+North Korean operatives
+
+442
+00:18:59,460 --> 00:19:03,450
+have been blocked from joining
+the company since April 2024.
+
+443
+00:19:03,450 --> 00:19:05,670
+The company said it has
+never directly hired
+
+444
+00:19:05,670 --> 00:19:08,010
+a North Korean IT worker.
+
+445
+00:19:08,010 --> 00:19:10,740
+In rare cases where a
+third-party contractor's employee
+
+446
+00:19:10,740 --> 00:19:12,337
+used a fraudulent identity,
+
+447
+00:19:12,337 --> 00:19:15,603
+Amazon said it worked with
+the agency to remove them.
+
+448
+00:19:16,440 --> 00:19:18,000
+- It is mind-blowing.
+
+449
+00:19:18,000 --> 00:19:19,710
+Have you seen this man resume?
+
+450
+00:19:19,710 --> 00:19:21,214
+Oh my God, have you seen the jobs
+
+451
+00:19:21,214 --> 00:19:23,940
+that I've supposedly worked
+
+452
+00:19:23,940 --> 00:19:25,680
+and the little amount of time they work
+
+453
+00:19:25,680 --> 00:19:27,870
+and how much money they have made?
+
+454
+00:19:27,870 --> 00:19:29,400
+But yet here I am.
+
+455
+00:19:29,400 --> 00:19:31,650
+Whole life is just took.
+
+456
+00:19:31,650 --> 00:19:33,750
+Somebody else is living like me right now.
+
+457
+00:19:36,270 --> 00:19:37,830
+- We've seen some IT workers
+
+458
+00:19:37,830 --> 00:19:40,803
+who make upwards of $300,000 a year.
+
+459
+00:19:41,640 --> 00:19:45,150
+The Treasury Department
+identified that in some cases,
+
+460
+00:19:45,150 --> 00:19:50,150
+up to 90% of their income
+actually goes back to the regime.
+
+461
+00:19:50,430 --> 00:19:53,340
+The individuals themselves
+are not making a lot of money,
+
+462
+00:19:53,340 --> 00:19:55,650
+but in aggregate we're talking about
+
+463
+00:19:55,650 --> 00:19:57,000
+millions and millions of dollars
+
+464
+00:19:57,000 --> 00:20:00,150
+going towards North Korea's WMD
+
+465
+00:20:00,150 --> 00:20:02,163
+and missile development programs.
+
+466
+00:20:03,000 --> 00:20:04,710
+Their goal is to avoid detection
+
+467
+00:20:04,710 --> 00:20:07,620
+when they get the money
+out of the country.
+
+468
+00:20:07,620 --> 00:20:08,844
+- The money earned through this scam
+
+469
+00:20:08,844 --> 00:20:12,420
+typically follows a complicated
+and multi-step journey
+
+470
+00:20:12,420 --> 00:20:14,340
+back to North Korea.
+
+471
+00:20:14,340 --> 00:20:17,130
+Often involving an assortment
+of foreign bank accounts,
+
+472
+00:20:17,130 --> 00:20:20,883
+couriers, crypto transactions,
+and money launderers.
+
+473
+00:20:22,050 --> 00:20:24,690
+- Cryptocurrency is one of the best ways
+
+474
+00:20:24,690 --> 00:20:27,240
+for actors to move money in general,
+
+475
+00:20:27,240 --> 00:20:30,450
+and so that's an avenue that
+the North Koreans recognize
+
+476
+00:20:30,450 --> 00:20:33,270
+as a lower risk way to transit countries
+
+477
+00:20:33,270 --> 00:20:35,850
+who would normally look to disrupt
+
+478
+00:20:35,850 --> 00:20:37,620
+the movement of those funds.
+
+479
+00:20:37,620 --> 00:20:39,450
+- They want crypto so like,
+
+480
+00:20:39,450 --> 00:20:41,550
+we'd send them like 600 bucks in crypto
+
+481
+00:20:41,550 --> 00:20:42,900
+and I'd keep the rest
+
+482
+00:20:42,900 --> 00:20:44,700
+and it's always the same
+amount, same salary.
+
+483
+00:20:44,700 --> 00:20:49,557
+This one's a 75K a year
+salary so my cut is 50%.
+
+484
+00:20:51,699 --> 00:20:54,240
+I mean, yeah, they're
+pushing a lot of money.
+
+485
+00:20:54,240 --> 00:20:56,973
+Like, it's a pretty big
+operation from what I've seen.
+
+486
+00:20:58,020 --> 00:20:59,490
+- EagleVision's browser history
+
+487
+00:20:59,490 --> 00:21:01,890
+led us to a cryptocurrency
+wallet he was using
+
+488
+00:21:01,890 --> 00:21:03,768
+to send and receive payments.
+
+489
+00:21:03,768 --> 00:21:05,584
+We traced where the money moved
+
+490
+00:21:05,584 --> 00:21:07,737
+and found that EagleVision
+was just one node
+
+491
+00:21:07,737 --> 00:21:10,475
+in a vast North Korean financial network,
+
+492
+00:21:10,475 --> 00:21:12,300
+which includes wallets
+
+493
+00:21:12,300 --> 00:21:14,863
+associated with an $11
+million crypto heist,
+
+494
+00:21:14,863 --> 00:21:17,340
+as well as IT workers who sent payments
+
+495
+00:21:17,340 --> 00:21:20,140
+through a platform used to
+collect money for the regime.
+
+496
+00:21:21,390 --> 00:21:23,765
+Cybersecurity researchers
+traced some of these payments
+
+497
+00:21:23,765 --> 00:21:27,158
+to Ryonbong, a company
+sanctioned by the US
+
+498
+00:21:27,158 --> 00:21:30,123
+for its role in Pyongyang's
+weapons program.
+
+499
+00:21:32,190 --> 00:21:33,600
+- Now that they have this cash,
+
+500
+00:21:33,600 --> 00:21:35,580
+they could spend it on virtually anything.
+
+501
+00:21:35,580 --> 00:21:37,244
+The US government does like to point out
+
+502
+00:21:37,244 --> 00:21:39,491
+that they're using it to
+fund their nuclear program,
+
+503
+00:21:39,491 --> 00:21:42,393
+but it could be used for any purpose.
+
+504
+00:21:46,963 --> 00:21:48,843
+- Morning, Derrik.
+
+505
+00:21:48,843 --> 00:21:49,773
+- Good morning.
+
+506
+00:21:51,810 --> 00:21:52,877
+- How you doing?
+
+507
+00:21:52,877 --> 00:21:55,210
+- Doing a little bit better.
+
+508
+00:21:56,550 --> 00:21:59,520
+- The same worker who was
+hired by Visual PT and Amazon
+
+509
+00:21:59,520 --> 00:22:00,937
+under Michael Brown's identity
+
+510
+00:22:00,937 --> 00:22:02,880
+also worked under a different name
+
+511
+00:22:02,880 --> 00:22:04,830
+at a British tech company called Subly.
+
+512
+00:22:04,830 --> 00:22:07,350
+- If you're going to have a sick day,
+
+513
+00:22:07,350 --> 00:22:09,510
+you need to tell us before 9:00 AM
+
+514
+00:22:09,510 --> 00:22:12,170
+because we need to shift everything.
+
+515
+00:22:12,170 --> 00:22:13,707
+- Yeah.
+
+516
+00:22:13,707 --> 00:22:15,000
+- Not good, man.
+
+517
+00:22:15,000 --> 00:22:18,799
+- Yeah, also, I'm still
+not fully confident
+
+518
+00:22:18,799 --> 00:22:21,420
+about like your performance.
+
+519
+00:22:21,420 --> 00:22:22,620
+I know you have the expertise,
+
+520
+00:22:22,620 --> 00:22:26,250
+but I am missing all the kind
+of like communication skills.
+
+521
+00:22:26,250 --> 00:22:28,020
+- This is also the same people
+
+522
+00:22:28,020 --> 00:22:31,290
+that are working 18, 20 hours a day.
+
+523
+00:22:31,290 --> 00:22:33,259
+You also have to factor in
+
+524
+00:22:33,259 --> 00:22:34,092
+the human element of like, they're tired.
+
+525
+00:22:34,092 --> 00:22:36,634
+You know, these guys are
+working around the clock
+
+526
+00:22:36,634 --> 00:22:37,991
+and using AI and all these scripting,
+
+527
+00:22:37,991 --> 00:22:41,610
+but also they're humans too,
+and everyone makes an error.
+
+528
+00:22:41,610 --> 00:22:43,710
+- In many ways, the IT workers themselves
+
+529
+00:22:43,710 --> 00:22:45,030
+are victims of the regime
+
+530
+00:22:45,030 --> 00:22:47,926
+because they're being
+forced to work multiple jobs
+
+531
+00:22:47,926 --> 00:22:51,330
+in a place they can't
+leave, and, you know,
+
+532
+00:22:51,330 --> 00:22:53,400
+if they do try to leave or defect,
+
+533
+00:22:53,400 --> 00:22:55,080
+their families are threatened.
+
+534
+00:22:55,080 --> 00:22:58,422
+They're basically slave
+labor for the regime
+
+535
+00:22:58,422 --> 00:23:00,153
+to generate money.
+
+536
+00:23:01,350 --> 00:23:04,350
+- These guys are picked up at
+ages seven, eight years old.
+
+537
+00:23:04,350 --> 00:23:07,530
+If you have a high
+aptitude for science, math,
+
+538
+00:23:07,530 --> 00:23:09,600
+problem solving skills,
+you're gonna get pulled in
+
+539
+00:23:09,600 --> 00:23:11,550
+at that early of an age.
+
+540
+00:23:11,550 --> 00:23:13,500
+So by the time these
+guys are 18 years old,
+
+541
+00:23:13,500 --> 00:23:16,350
+they've had cyber training,
+they're completely schooled,
+
+542
+00:23:16,350 --> 00:23:17,760
+they've been vetted.
+
+543
+00:23:17,760 --> 00:23:20,280
+The more privileged IT
+workers like what we see them
+
+544
+00:23:20,280 --> 00:23:22,560
+living a little bit better
+life, having, you know,
+
+545
+00:23:22,560 --> 00:23:24,030
+a steak dinner at times.
+
+546
+00:23:24,030 --> 00:23:26,340
+Whereas you have more of
+the general use IT workers
+
+547
+00:23:26,340 --> 00:23:28,833
+where there's six of
+them crammed in one room.
+
+548
+00:23:30,210 --> 00:23:32,293
+- We've heard that sometimes
+they're great employees
+
+549
+00:23:32,293 --> 00:23:34,030
+and often they're not.
+
+550
+00:23:34,030 --> 00:23:36,150
+Sometimes they're terrible employees,
+
+551
+00:23:36,150 --> 00:23:37,890
+and the whole scam seems to be
+
+552
+00:23:37,890 --> 00:23:39,630
+just to get like a
+couple of weeks paycheck
+
+553
+00:23:39,630 --> 00:23:41,190
+and then move on to the next victim.
+
+554
+00:23:41,190 --> 00:23:43,080
+I mean, over the past year,
+
+555
+00:23:43,080 --> 00:23:47,044
+this has become one of the
+top three or four cyber issues
+
+556
+00:23:47,044 --> 00:23:48,930
+in the United States.
+
+557
+00:23:48,930 --> 00:23:50,880
+So people are paying attention to it.
+
+558
+00:23:50,880 --> 00:23:54,750
+They're finding these workers
+more quickly than they were.
+
+559
+00:23:54,750 --> 00:23:56,190
+- Where are you based?
+
+560
+00:23:56,190 --> 00:23:59,310
+- I live in Pendants, you know?
+
+561
+00:23:59,310 --> 00:24:00,143
+- Where are you based?
+
+562
+00:24:00,143 --> 00:24:01,590
+All right, getting blindsided.
+
+563
+00:24:01,590 --> 00:24:03,090
+- What's the weather like now?
+
+564
+00:24:04,890 --> 00:24:06,920
+- It's really good, but yeah.
+
+565
+00:24:06,920 --> 00:24:08,490
+- Okay, yeah, so I feel like
+
+566
+00:24:08,490 --> 00:24:09,720
+the recruiter's getting suspicious now.
+
+567
+00:24:09,720 --> 00:24:10,553
+He's like, "Where are you at?"
+
+568
+00:24:10,553 --> 00:24:11,820
+And then he's like,
+"What's the weather like?"
+
+569
+00:24:11,820 --> 00:24:15,480
+So now he's like, now I feel
+like he's figuring it out.
+
+570
+00:24:15,480 --> 00:24:17,594
+- Hiring teams have started
+looking for red flags
+
+571
+00:24:17,594 --> 00:24:20,070
+to identify fake applicants.
+
+572
+00:24:20,070 --> 00:24:21,120
+- Is it cold? Hot?
+
+573
+00:24:21,120 --> 00:24:25,890
+What's the temperature roughly, yeah?
+
+574
+00:24:25,890 --> 00:24:27,000
+- And then this panic.
+
+575
+00:24:27,000 --> 00:24:28,650
+What is the weather like?
+
+576
+00:24:28,650 --> 00:24:29,940
+- Is it cold? Is it warm?
+
+577
+00:24:29,940 --> 00:24:31,350
+What's the temperature right now?
+
+578
+00:24:31,350 --> 00:24:32,250
+- This is pretty funny.
+
+579
+00:24:32,250 --> 00:24:33,926
+- It's really cold, yeah.
+
+580
+00:24:33,926 --> 00:24:37,200
+About 10 degrees celsius, yeah.
+
+581
+00:24:37,200 --> 00:24:39,540
+- See, the biggest trend
+is now trust but verify.
+
+582
+00:24:39,540 --> 00:24:41,040
+If we're all gonna be working remote,
+
+583
+00:24:41,040 --> 00:24:43,320
+which is perfectly fine,
+I need to make sure
+
+584
+00:24:43,320 --> 00:24:46,050
+that the remote worker
+is who they say they are.
+
+585
+00:24:46,050 --> 00:24:48,120
+A lot more verification is
+going on across the board
+
+586
+00:24:48,120 --> 00:24:51,210
+and I think it is
+hurting their operations,
+
+587
+00:24:51,210 --> 00:24:52,950
+but they don't just pack up and go home.
+
+588
+00:24:52,950 --> 00:24:54,210
+It's gonna be how do they adapt
+
+589
+00:24:54,210 --> 00:24:56,220
+and then how do we adapt against that?
+
+590
+00:24:56,220 --> 00:24:58,770
+- Your avatar is like kind of weird.
+
+591
+00:24:58,770 --> 00:25:02,850
+Like, are you using something
+to change your camera view?
+
+592
+00:25:02,850 --> 00:25:04,380
+- On LinkedIn, you would see these videos
+
+593
+00:25:04,380 --> 00:25:07,348
+of these North Koreans
+conducting interviews,
+
+594
+00:25:07,348 --> 00:25:09,450
+but it was like an AI avatar.
+
+595
+00:25:09,450 --> 00:25:10,830
+It wasn't a real North Korean.
+
+596
+00:25:10,830 --> 00:25:12,630
+People would be conducting interviews
+
+597
+00:25:12,630 --> 00:25:14,520
+and they'd realize that
+there's something wrong
+
+598
+00:25:14,520 --> 00:25:16,230
+with this employee.
+
+599
+00:25:16,230 --> 00:25:19,031
+- Getting North Korean's faces
+off camera is huge for them.
+
+600
+00:25:19,031 --> 00:25:21,480
+Next year, we will be talking about
+
+601
+00:25:21,480 --> 00:25:22,890
+where did all the IT workers go?
+
+602
+00:25:22,890 --> 00:25:23,970
+I can't find them anymore.
+
+603
+00:25:23,970 --> 00:25:25,290
+So the years of us
+
+604
+00:25:25,290 --> 00:25:26,748
+being able to see the IT worker on camera,
+
+605
+00:25:26,748 --> 00:25:28,876
+they might go away.
+
+606
+00:25:28,876 --> 00:25:31,697
+- As their face swapping
+techniques have improved,
+
+607
+00:25:31,697 --> 00:25:33,395
+making them harder to detect,
+
+608
+00:25:33,395 --> 00:25:36,495
+they're developing new methods
+to scale their operation,
+
+609
+00:25:36,495 --> 00:25:40,710
+like subcontracting the actual IT work.
+
+610
+00:25:40,710 --> 00:25:41,847
+- This is a huge evolution.
+
+611
+00:25:41,847 --> 00:25:42,930
+They're gonna get the job
+
+612
+00:25:42,930 --> 00:25:45,756
+and then immediately repost
+the job for a smaller price
+
+613
+00:25:45,756 --> 00:25:47,430
+and just get a butt in a seat.
+
+614
+00:25:47,430 --> 00:25:48,993
+They're acting as middlemen.
+
+615
+00:25:48,993 --> 00:25:52,847
+We saw one North Korean
+had subcontracted that work
+
+616
+00:25:52,847 --> 00:25:55,290
+to someone in the Middle East.
+
+617
+00:25:55,290 --> 00:25:56,507
+It was a $5,000 job,
+
+618
+00:25:56,507 --> 00:26:01,140
+and the facilitator that
+did the actual work at $500.
+
+619
+00:26:01,140 --> 00:26:02,550
+- One tactic that's helped them
+
+620
+00:26:02,550 --> 00:26:05,700
+to both escape scrutiny
+and increase capacity
+
+621
+00:26:05,700 --> 00:26:09,660
+is to train more facilitators
+to show up for the interviews.
+
+622
+00:26:09,660 --> 00:26:10,980
+Here's the recruiting pitch
+
+623
+00:26:10,980 --> 00:26:13,443
+from one North Korean worker we spoke to.
+
+624
+00:26:15,668 --> 00:26:18,510
+- But this language gap
+sometimes makes it harder for us
+
+625
+00:26:18,510 --> 00:26:19,920
+to win new projects.
+
+626
+00:26:19,920 --> 00:26:22,197
+That's why we are looking
+for a fluent English speaker
+
+627
+00:26:22,197 --> 00:26:25,364
+who can step in during the interviews.
+
+628
+00:26:26,250 --> 00:26:28,773
+- They're looking for
+more people like Derrik.
+
+629
+00:26:30,003 --> 00:26:33,157
+In the past, Derrik interviewed
+for jobs as Derrik Lee,
+
+630
+00:26:33,157 --> 00:26:35,400
+his real first and middle name.
+
+631
+00:26:35,400 --> 00:26:36,907
+But sometimes he uses fake names
+
+632
+00:26:36,907 --> 00:26:40,050
+assigned to him by the IT worker team.
+
+633
+00:26:40,050 --> 00:26:42,420
+He also said EagleVision
+has asked him for help
+
+634
+00:26:42,420 --> 00:26:44,820
+recruiting more facilitators.
+
+635
+00:26:44,820 --> 00:26:46,170
+- Yeah, he asked me and
+he's like, you know,
+
+636
+00:26:46,170 --> 00:26:48,750
+I'll throw you like a, you
+know, 500 bucks or something
+
+637
+00:26:48,750 --> 00:26:50,047
+if you find me somebody, and I was like,
+
+638
+00:26:50,047 --> 00:26:52,140
+"Yeah, I could probably
+find one or two people."
+
+639
+00:26:52,140 --> 00:26:54,420
+- But over the months that
+we've been in touch with Derrik,
+
+640
+00:26:54,420 --> 00:26:56,066
+he's begun to accept that he's been roped
+
+641
+00:26:56,066 --> 00:26:58,740
+into a North Korean employment scheme.
+
+642
+00:26:58,740 --> 00:26:59,857
+- Well, when I mentioned
+something, I was like,
+
+643
+00:26:59,857 --> 00:27:01,100
+"Yo, dude, you in North Korea
+or something like that?"
+
+644
+00:27:01,100 --> 00:27:02,880
+He got really pissed off
+at me when I said that.
+
+645
+00:27:02,880 --> 00:27:04,680
+He says, "No, why would
+you even think that?"
+
+646
+00:27:04,680 --> 00:27:06,810
+And I was like, "Well,
+because I got some sources
+
+647
+00:27:06,810 --> 00:27:08,490
+that say you were."
+
+648
+00:27:08,490 --> 00:27:09,960
+- Recently, Derrik found out
+
+649
+00:27:09,960 --> 00:27:12,000
+that EagleVision has
+been using his identity
+
+650
+00:27:12,000 --> 00:27:13,353
+without his permission.
+
+651
+00:27:15,150 --> 00:27:17,037
+A 1099 form he received from Upwork
+
+652
+00:27:17,037 --> 00:27:19,658
+showed nearly $100,000 in freelance income
+
+653
+00:27:19,658 --> 00:27:22,353
+he thinks went to the North Koreans.
+
+654
+00:27:23,250 --> 00:27:24,523
+- He's been me over.
+
+655
+00:27:24,523 --> 00:27:26,910
+My moral compass is starting
+to lean more towards like,
+
+656
+00:27:26,910 --> 00:27:30,180
+dude, these guys are in a
+shadier business than I thought.
+
+657
+00:27:30,180 --> 00:27:31,410
+I mean, how the do I get involved
+
+658
+00:27:31,410 --> 00:27:34,033
+in shit like this, man?
+
+659
+00:27:35,460 --> 00:27:37,080
+- Hello, Derrik. How are you?
+
+660
+00:27:37,080 --> 00:27:39,327
+- Hello? Yes, this is Derrik.
+
+661
+00:27:40,299 --> 00:27:42,407
+- Derrik sent a few
+additional screen recordings
+
+662
+00:27:42,407 --> 00:27:44,834
+from the laptop he ran for EagleVision,
+
+663
+00:27:44,834 --> 00:27:47,693
+including one where a worker poses as him
+
+664
+00:27:47,693 --> 00:27:51,183
+and uses an AI tool to
+change his appearance.
+
+665
+00:27:52,350 --> 00:27:54,503
+- Where are you based out of, Derrik?
+
+666
+00:27:55,740 --> 00:27:58,703
+- Ohio. I'm based in Ohio.
+- Oh, nice.
+
+667
+00:28:00,030 --> 00:28:02,880
+- The journal reached out
+to the nearly 300 companies,
+
+668
+00:28:02,880 --> 00:28:04,620
+recruiters, and hiring managers
+
+669
+00:28:04,620 --> 00:28:06,600
+appearing in this documentary.
+
+670
+00:28:06,600 --> 00:28:09,825
+Many did not respond, declined
+our request for comment,
+
+671
+00:28:09,825 --> 00:28:11,970
+or denied knowingly hiring anyone
+
+672
+00:28:11,970 --> 00:28:14,002
+using a stolen or fake identity.
+
+673
+00:28:14,002 --> 00:28:15,353
+Others said they moved quickly
+
+674
+00:28:15,353 --> 00:28:17,708
+to root out bad actors
+or illegal activity,
+
+675
+00:28:17,708 --> 00:28:19,950
+and many mentioned taking steps
+
+676
+00:28:19,950 --> 00:28:22,200
+to avoid these issues in the future.
+
+677
+00:28:22,200 --> 00:28:24,806
+One company we found to have
+employed an IT worker told us
+
+678
+00:28:24,806 --> 00:28:26,230
+they had already cooperated
+
+679
+00:28:26,230 --> 00:28:29,073
+with an FBI investigation into the issue.
+
+680
+00:28:30,377 --> 00:28:33,180
+- We're under no grand illusion
+
+681
+00:28:33,180 --> 00:28:35,370
+that we're gonna arrest our
+way out of this problem.
+
+682
+00:28:35,370 --> 00:28:38,929
+Like, law enforcement action
+alone is not the solution here.
+
+683
+00:28:38,929 --> 00:28:40,522
+It is part of the solution.
+
+684
+00:28:40,522 --> 00:28:42,900
+The only way to get out
+of this problem though,
+
+685
+00:28:42,900 --> 00:28:44,264
+is to pair those law enforcement actions
+
+686
+00:28:44,264 --> 00:28:47,025
+with corporate hiring practices,
+
+687
+00:28:47,025 --> 00:28:49,147
+corporate vetting practices,
+
+688
+00:28:49,147 --> 00:28:51,924
+industry flagging this to corporations
+
+689
+00:28:51,924 --> 00:28:54,690
+to help prevent this as well.
+
+690
+00:28:54,690 --> 00:28:57,248
+Corporations flagging
+it to the US government.
+
+691
+00:28:57,248 --> 00:28:59,520
+- Meanwhile, these North Korean workers
+
+692
+00:28:59,520 --> 00:29:02,815
+are moving into other kinds of
+work like civil engineering,
+
+693
+00:29:02,815 --> 00:29:05,943
+and they're branching out to
+companies across the globe.
+
+694
+00:29:07,320 --> 00:29:10,770
+- Companies are willingly
+giving usernames and passwords,
+
+695
+00:29:10,770 --> 00:29:13,350
+keys to these workers to
+get into their networks.
+
+696
+00:29:13,350 --> 00:29:15,090
+Now, right now, primarily we've seen this
+
+697
+00:29:15,090 --> 00:29:17,699
+as a revenue generation issue.
+
+698
+00:29:17,699 --> 00:29:19,110
+The biggest concern we have
+
+699
+00:29:19,110 --> 00:29:21,576
+is that this can quickly
+pivot into an espionage issue,
+
+700
+00:29:21,576 --> 00:29:24,000
+theft of intellectual property,
+
+701
+00:29:24,000 --> 00:29:27,030
+potential sabotage when you're
+working in critical networks,
+
+702
+00:29:27,030 --> 00:29:28,855
+supporting critical infrastructure.
+
+703
+00:29:28,855 --> 00:29:30,990
+- Well, now they're doing a lot more
+
+704
+00:29:30,990 --> 00:29:32,340
+of that intellectual property theft,
+
+705
+00:29:32,340 --> 00:29:33,780
+data extortion, things like that.
+
+706
+00:29:33,780 --> 00:29:35,190
+So I see them in governments,
+
+707
+00:29:35,190 --> 00:29:36,450
+I see them in defense contractors,
+
+708
+00:29:36,450 --> 00:29:38,220
+I see them at banking institutions.
+
+709
+00:29:38,220 --> 00:29:39,053
+What keeps me up at night
+
+710
+00:29:39,053 --> 00:29:40,845
+is that these IT workers are everywhere.
+
+711
+00:29:40,845 --> 00:29:43,373
+They're absolutely everywhere,
+and at a moment's notice,
+
+712
+00:29:43,373 --> 00:29:45,480
+if Kim Jong-Un gives the word,
+
+713
+00:29:45,480 --> 00:29:47,138
+he can have them try to
+blow it up from the inside
+
+714
+00:29:47,138 --> 00:29:48,693
+all at the same time.
+
+715
+00:29:50,880 --> 00:29:53,850
+- Car keys. I've seen 'em.
+
+716
+00:29:53,850 --> 00:29:55,150
+Ah, I know where they are.
+
+717
+00:29:56,054 --> 00:29:56,887
+- Right there.
+- Auntie,
+
+718
+00:29:56,887 --> 00:29:58,773
+you are no help at all.
+
+719
+00:30:04,560 --> 00:30:06,990
+- Michael received a
+letter in October 2025
+
+720
+00:30:06,990 --> 00:30:09,990
+informing him he was a victim
+in an identity theft case
+
+721
+00:30:09,990 --> 00:30:12,630
+that involved the production of fake IDs,
+
+722
+00:30:12,630 --> 00:30:15,120
+but he struggled to access
+resources and sort out
+
+723
+00:30:15,120 --> 00:30:18,240
+how widely his identity is
+being used by the North Koreans
+
+724
+00:30:18,240 --> 00:30:20,313
+and possibly other scammers.
+
+725
+00:30:21,240 --> 00:30:22,073
+- I love you, baby.
+
+726
+00:30:22,073 --> 00:30:23,190
+Have a good day, all right?
+
+727
+00:30:25,170 --> 00:30:30,170
+I've been blacklisted so I
+can't get a bank account.
+
+728
+00:30:31,115 --> 00:30:34,893
+Hell, I can't get a rental
+property in my name.
+
+729
+00:30:35,760 --> 00:30:39,180
+So until I guess I get some
+type of resolve from this
+
+730
+00:30:39,180 --> 00:30:42,630
+or some type of answer,
+some type of information,
+
+731
+00:30:42,630 --> 00:30:47,340
+then life can start back, I guess,
+
+732
+00:30:47,340 --> 00:30:49,593
+moving normally on that side.
+
+733
+00:30:51,600 --> 00:30:53,107
+The most people can say is,
+
+734
+00:30:53,107 --> 00:30:54,902
+"Well, yeah, you gonna
+have to make some calls
+
+735
+00:30:54,902 --> 00:30:56,970
+and get this fixed,
+
+736
+00:30:56,970 --> 00:30:59,966
+and now you finna have to
+answer a million questions
+
+737
+00:30:59,966 --> 00:31:02,967
+like you're the one who
+stole your own identity."
+
+738
+00:31:04,320 --> 00:31:07,893
+And it's like, so what
+do you do at this point?
+

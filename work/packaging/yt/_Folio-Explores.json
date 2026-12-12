@@ -1,0 +1,259 @@
+{
+ "handle": "@Folio-Explores",
+ "name": "Folio",
+ "channelId": "UCdBi202BloFe08P09xZfWIw",
+ "desc": "Welcome to Folio.\n\nHere, we tell the stories that have shaped the world: great civilizations, historical figures, mysteries, discoveries, and events that continue to fascinate us.\n\nEach video is made to be clear, engaging, and enjoyable to watch.\n\nIf you enjoy this kind of content, consider subscribing so you don\u2019t miss the next story.\n",
+ "latest": [
+  {
+   "id": "UrDnobzyUXw",
+   "title": "Two 14-Year-Olds Hacked a Bank ATM With the Password 123456",
+   "meta": [
+    "859",
+    "1mo ago"
+   ],
+   "dur": [
+    "15:01"
+   ]
+  },
+  {
+   "id": "Jcas3F8x1ow",
+   "title": "The Man Who Rigged McDonald\u2019s Monopoly for $24 Million",
+   "meta": [
+    "455",
+    "2mo ago"
+   ],
+   "dur": [
+    "18:03"
+   ]
+  },
+  {
+   "id": "VnVhJxQbF6g",
+   "title": "He Printed $250 Million in Fake Money and Walked Free",
+   "meta": [
+    "1.1K",
+    "2mo ago"
+   ],
+   "dur": [
+    "14:42"
+   ]
+  },
+  {
+   "id": "AF_7oWOj1Qg",
+   "title": "Police Came 3 Times, But They Still Stole $30 Million",
+   "meta": [
+    "1.8K",
+    "2mo ago"
+   ],
+   "dur": [
+    "14:20"
+   ]
+  },
+  {
+   "id": "zBU_-_GVFa4",
+   "title": "The Russian Math Genius Who Hacked Casino Algorithms",
+   "meta": [
+    "1.6K",
+    "3mo ago"
+   ],
+   "dur": [
+    "16:36"
+   ]
+  },
+  {
+   "id": "4AAQWJWf69U",
+   "title": "He Robbed a $10 Million Bank With a $5 Alarm Clock",
+   "meta": [
+    "720",
+    "3mo ago"
+   ],
+   "dur": [
+    "14:35"
+   ]
+  },
+  {
+   "id": "X-0qAsB-7Oo",
+   "title": "Did King Tut\u2019s Curse Really Kill Them?",
+   "meta": [
+    "303",
+    "3mo ago"
+   ],
+   "dur": [
+    "15:16"
+   ]
+  },
+  {
+   "id": "EvKck97U9rc",
+   "title": "What Really Happened to Amelia Earhart?",
+   "meta": [
+    "310",
+    "4mo ago"
+   ],
+   "dur": [
+    "14:59"
+   ]
+  },
+  {
+   "id": "nBSEottfIik",
+   "title": "The Bank Heist That Fooled an Entire City",
+   "meta": [
+    "2.9K",
+    "4mo ago"
+   ],
+   "dur": [
+    "15:04"
+   ]
+  },
+  {
+   "id": "Rf5sNWwD-rk",
+   "title": "How Auschwitz Was Engineered for Mass Murder",
+   "meta": [
+    "536",
+    "4mo ago"
+   ],
+   "dur": [
+    "15:02"
+   ]
+  },
+  {
+   "id": "rtLViB2ggP0",
+   "title": "The Heist So Perfect It Fooled the FBI for 6 Years",
+   "meta": [
+    "445K",
+    "4mo ago"
+   ],
+   "dur": [
+    "15:16"
+   ]
+  },
+  {
+   "id": "4p1fkkNFNKA",
+   "title": "Vietnam Built a Secret City Beneath the U.S. Army",
+   "meta": [
+    "392",
+    "4mo ago"
+   ],
+   "dur": [
+    "19:17"
+   ]
+  }
+ ],
+ "popular": [
+  {
+   "id": "rtLViB2ggP0",
+   "title": "The Heist So Perfect It Fooled the FBI for 6 Years",
+   "meta": [
+    "445K views",
+    "4 months ago"
+   ],
+   "dur": [
+    "15:16"
+   ]
+  },
+  {
+   "id": "nBSEottfIik",
+   "title": "The Bank Heist That Fooled an Entire City",
+   "meta": [
+    "2.9K views",
+    "4 months ago"
+   ],
+   "dur": [
+    "15:04"
+   ]
+  },
+  {
+   "id": "AF_7oWOj1Qg",
+   "title": "Police Came 3 Times, But They Still Stole $30 Million",
+   "meta": [
+    "1.8K views",
+    "2 months ago"
+   ],
+   "dur": [
+    "14:20"
+   ]
+  },
+  {
+   "id": "zBU_-_GVFa4",
+   "title": "The Russian Math Genius Who Hacked Casino Algorithms",
+   "meta": [
+    "1.6K views",
+    "3 months ago"
+   ],
+   "dur": [
+    "16:36"
+   ]
+  },
+  {
+   "id": "VnVhJxQbF6g",
+   "title": "He Printed $250 Million in Fake Money and Walked Free",
+   "meta": [
+    "1.1K views",
+    "2 months ago"
+   ],
+   "dur": [
+    "14:42"
+   ]
+  },
+  {
+   "id": "UrDnobzyUXw",
+   "title": "Two 14-Year-Olds Hacked a Bank ATM With the Password 123456",
+   "meta": [
+    "859 views",
+    "1 month ago"
+   ],
+   "dur": [
+    "15:01"
+   ]
+  },
+  {
+   "id": "4AAQWJWf69U",
+   "title": "He Robbed a $10 Million Bank With a $5 Alarm Clock",
+   "meta": [
+    "720 views",
+    "3 months ago"
+   ],
+   "dur": [
+    "14:35"
+   ]
+  },
+  {
+   "id": "Rf5sNWwD-rk",
+   "title": "How Auschwitz Was Engineered for Mass Murder",
+   "meta": [
+    "536 views",
+    "4 months ago"
+   ],
+   "dur": [
+    "15:02"
+   ]
+  },
+  {
+   "id": "Jcas3F8x1ow",
+   "title": "The Man Who Rigged McDonald\u2019s Monopoly for $24 Million",
+   "meta": [
+    "455 views",
+    "2 months ago"
+   ],
+   "dur": [
+    "18:03"
+   ]
+  },
+  {
+   "id": "4p1fkkNFNKA",
+   "title": "Vietnam Built a Secret City Beneath the U.S. Army",
+   "meta": [
+    "392 views",
+    "4 months ago"
+   ],
+   "dur": [
+    "19:17"
+   ]
+  }
+ ],
+ "about": {
+  "subscriberCountText": "1.49K subscribers",
+  "viewCountText": "455,764 views",
+  "videoCountText": "14 videos",
+  "joinedDateText": "Joined Jul 27, 2026",
+  "country": null
+ }
+}

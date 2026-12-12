@@ -1,0 +1,1168 @@
+[
+ {
+  "chapter": "00:00 COLD OPEN A - THE CAMERA",
+  "mode": "Hook",
+  "engine": "kokoro-82m-onnx",
+  "voice": "am_michael",
+  "lang": "en-us",
+  "speed": 1.061,
+  "words": 116,
+  "segments": [
+   {
+    "text": "May the eighth, twenty twenty-three.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "An insurer watches a new hire's laptop.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Day one.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "It tries to install remote-access software.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "A login attempt arrives from the Seychelles.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Security switches on the camera.",
+    "pause_after_s": 2.0
+   },
+   {
+    "text": "He'd said he was recovering from surgery, at his parents' place.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "The camera found a woman in Arizona.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Prosecutors say she helped workers into jobs at three hundred and nine companies.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Those jobs brought in seventeen point one million dollars.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "She kept about one in every hundred.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Christina Chapman.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "Convicted.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "Says she never knew who the workers were, though prosecutors say they were North Korean.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "The FBI affidavit describes that photo.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "It also describes one login,",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "from a city on the North Korean border.",
+    "pause_after_s": 0.8
+   }
+  ],
+  "edit_silences": [
+   {
+    "after_segment": 5,
+    "seconds": 2.0
+   }
+  ]
+ },
+ {
+  "chapter": "00:52 EXHIBIT A - THE OFFER",
+  "mode": "Exposition",
+  "engine": "kokoro-82m-onnx",
+  "voice": "am_michael",
+  "lang": "en-us",
+  "speed": 1.04,
+  "words": 358,
+  "segments": [
+   {
+    "text": "Exhibit A.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "March twenty twenty, Minnesota.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "A message arrives through Christina Chapman's LinkedIn page.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "The sender wants her to be, in the indictment's words, \"the U S face\" of their company.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Prosecutors told the court she never met a single person she worked for,",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "and never even learned the company's name.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Here's who she was, by her own account and her lawyers'.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "She was born in Busan, South Korea, where her father was serving with the US Marines.",
+    "pause_after_s": 0.34,
+    "ipa": {
+     "Busan": "buːsˈɑːn"
+    }
+   },
+   {
+    "text": "In twenty eighteen, her mother was diagnosed with cancer, and Chapman enrolled in a computer bootcamp to help pay for her care.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "She told the judge she'd wanted a Monday to Friday job, so she could be with her mother at weekends.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "This one was remote.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "It paid.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "And it came looking for her.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "We built this file from the court record.",
+    "pause_after_s": 0.25
+   },
+   {
+    "text": "The indictment, her plea, the sentencing transcript, and a sworn FBI affidavit.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "If you want the next file the day it opens, subscribing is how you'll get it.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Here's what the record says the job was.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Companies hired remote workers,",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "and the workers' company laptops went to her house instead.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "An FBI agent swore that from at least January twenty twenty-one, her address was listed as home for remote workers.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "The agent found no evidence that any of them lived there.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "The laptops arrived addressed to other people.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "In November twenty twenty-one, a paycheck arrived as well, made out to someone the record calls Jerry P.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "She offered to deposit it for them.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Remember the insurer's new hire, recovering from surgery at his parents' place?",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "The affidavit says that address was her house.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Money moved toward her, too.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "From March twenty twenty-one, an account in the name How-rahn Shoo sent her ninety separate payments.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "The notes on them said things like web design.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "Service fee.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Over two years, they added up to about one hundred and forty-three thousand dollars.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "How-rahn Shoo is an alias.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "That person is charged, presumed innocent, and still at large.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "And every laptop that came to her door carried a name.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "Not hers.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "And not the name of the person who would actually use it.",
+    "pause_after_s": 0.8
+   }
+  ],
+  "edit_silences": []
+ },
+ {
+  "chapter": "03:03 EXHIBIT B - THE NAMES",
+  "mode": "Exposition",
+  "engine": "kokoro-82m-onnx",
+  "voice": "am_michael",
+  "lang": "en-us",
+  "speed": 1.04,
+  "words": 256,
+  "segments": [
+   {
+    "text": "Exhibit B.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "Before the machine, the names.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "One of them belonged to a man the court record calls Cody W.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "The indictment lists about fifty thousand dollars in wages paid under his identity, for work he never did.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "He told the judge the news came just as he and his wife had a baby, and the stress robbed them of enjoying their newborn.",
+    "pause_after_s": 2.0
+   },
+   {
+    "text": "Prosecutors count sixty-eight people whose identities were stolen or borrowed to fill these jobs.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "She admitted the scheme left false tax bills in the names of more than seventy Americans.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Prosecutors say one person was refused unemployment benefits, because a worker was using that person's Social Security number.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "The government's own work-eligibility system was fed false information more than a hundred times.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "She admitted that too.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "From February twenty twenty-two, an account in her name, paid for with her debit card, ran background checks on fifty-seven of the people being impersonated.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Then there's the identity the indictment calls F C.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Under that one name, it lists nine hundred and fifty-two thousand dollars in wages.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "That's about fifteen years of pay for a typical full-time American worker.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "Keep that number in mind.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "But some names on the paychecks weren't stolen at all.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "In March twenty twenty-three, a worker told her that one of them, Irving B., wasn't a real person.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "Her reply waits in Exhibit D.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "The new hire on the insurer's laptop had a name too.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "In the affidavit, it's a black bar.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "And every one of those paychecks needed somewhere to land.",
+    "pause_after_s": 0.8
+   }
+  ],
+  "edit_silences": [
+   {
+    "after_segment": 4,
+    "seconds": 2.0
+   }
+  ]
+ },
+ {
+  "chapter": "04:42 EXHIBIT C - THE HOUSE",
+  "mode": "Exposition",
+  "engine": "kokoro-82m-onnx",
+  "voice": "am_michael",
+  "lang": "en-us",
+  "speed": 1.04,
+  "words": 315,
+  "segments": [
+   {
+    "text": "Exhibit C.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "Late October twenty twenty-two.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "She moved the operation from Minnesota to a rented house in Litchfield Park, Arizona.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Prosecutors say two assistants worked there with her.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "Neither was charged, and neither is named here.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Here's the whole method.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "Nobody broke in.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "The companies hired the workers.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "The companies mailed the laptops.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "She switched them on and kept them connected, so the workers could reach them from far away while the companies saw an American connection.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "In April twenty twenty-two, she told one worker how often she installed that remote-access software.",
+    "pause_after_s": 3.0
+   },
+   {
+    "text": "When one company's IT staff set up a call to fix a worker's laptop, she was asked to join it.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "Her question to the worker was simple.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "Who was she supposed to say she was?",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "The same month, a federal employment form needed a handwritten signature, in the name of the identity a worker was using.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "She admitted signing it herself.",
+    "pause_after_s": 3.0
+   },
+   {
+    "text": "So the paychecks had their landing spot.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "She admitted depositing more than sixteen checks made out to other people, worth about sixty-one thousand dollars, and passing the money on.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Her own cut, billed as rent and services, came to about one hundred and seventy-seven thousand dollars over two years.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "That's the one dollar in every hundred from the start of this file.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "But some of these jobs were inside the federal government.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "In September twenty twenty-three, a worker using the identity Dong C landed a contract with the General Services Administration.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "On the paperwork, he listed her address as his home, and Christina as his spouse.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "He joined a staff meeting, introduced himself, and said nothing else.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "Five days later, he was let go.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Another worker, using the identity Royd L., took a homeland-security contract.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "When it came time for fingerprints, he quit, citing a death in the family.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Not every laptop that came to that house was meant to stay there.",
+    "pause_after_s": 0.8
+   }
+  ],
+  "edit_silences": [
+   {
+    "after_segment": 10,
+    "seconds": 3.0
+   },
+   {
+    "after_segment": 15,
+    "seconds": 3.0
+   }
+  ]
+ },
+ {
+  "chapter": "06:47 MIDPOINT - THE BORDER",
+  "mode": "Reveal",
+  "engine": "kokoro-82m-onnx",
+  "voice": "am_michael",
+  "lang": "en-us",
+  "speed": 0.988,
+  "words": 196,
+  "segments": [
+   {
+    "text": "Between December twenty twenty-two and August twenty twenty-three, she admitted sending at least forty-nine laptops, tablets and other company computers out of the country.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Most went to one city.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "Thirty-five packages in about eight months, all to Dandong, China.",
+    "pause_after_s": 0.34,
+    "ipa": {
+     "Dandong": "dˈɑːndˈʊŋ"
+    }
+   },
+   {
+    "text": "Dandong sits on the border with North Korea.",
+    "pause_after_s": 0.34,
+    "ipa": {
+     "Dandong": "dˈɑːndˈʊŋ"
+    }
+   },
+   {
+    "text": "The indictment lists others going to Karachi, Shun-yahng, Yen-jee, Dubai and Ah-boo-jah.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "So did the money.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "The affidavit says the How-rahn Shoo account, the one paying her, listed an address in Dandong, less than a mile from the border.",
+    "pause_after_s": 0.34,
+    "ipa": {
+     "Dandong": "dˈɑːndˈʊŋ"
+    }
+   },
+   {
+    "text": "Now, that login.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "July the third, twenty twenty-two.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "A device signs in to her online payment account.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "Every other time, that device had hidden where it was.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "This once, it didn't.",
+    "pause_after_s": 0.8
+   },
+   {
+    "text": "It was in Dandong.",
+    "pause_after_s": 0.34,
+    "ipa": {
+     "Dandong": "dˈɑːndˈʊŋ"
+    }
+   },
+   {
+    "text": "Two days later, it was hiding again, behind an address in Los Angeles.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "The agent swore that she would have had to be in direct contact with whoever signed in that day.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "In court, the prosecutor put it plainly.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "One search for Dandong, she said, would have told Chapman what the city was.",
+    "pause_after_s": 0.34,
+    "ipa": {
+     "Dandong": "dˈɑːndˈʊŋ"
+    }
+   },
+   {
+    "text": "So the boxes went to the border.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "The harder question is what she understood about who was waiting on the other side.",
+    "pause_after_s": 0.8
+   }
+  ],
+  "edit_silences": []
+ },
+ {
+  "chapter": "08:02 EXHIBIT D - WHAT SHE KNEW",
+  "mode": "Exposition",
+  "engine": "kokoro-82m-onnx",
+  "voice": "am_michael",
+  "lang": "en-us",
+  "speed": 1.04,
+  "words": 340,
+  "segments": [
+   {
+    "text": "Exhibit D.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "In her own words.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "June twenty-eighth, twenty twenty-two.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "She asks a worker what happens if her bank flags her for sending large payments overseas.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "She answers herself.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "Trouble, and prison.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Three days later, the prosecutor told the court, she wrote that a lawyer had warned her about serious legal trouble.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Four days after that, she wrote that most of what she did for them could put her in federal prison.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "In March twenty twenty-three came the name that wasn't real.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "She wrote that she could go to prison for fraud for that.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "Then she wrote this.",
+    "pause_after_s": 3.0
+   },
+   {
+    "text": "In April twenty twenty-three, her mother died.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Two months later, the prosecutor said, she wrote that she was working for people in a country considered an enemy of the United States.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "She added that a lawyer had already advised her about the laws she was breaking.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "August the second, twenty twenty-three.",
+    "pause_after_s": 3.0
+   },
+   {
+    "text": "But she kept going.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "In September, the indictment alleges, she was asked to arrange for someone to collect an ID badge at an aerospace company.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "It says she wrote back that this was a stolen identity, and that they were asking her to have someone do something illegal.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Now her side, at full weight.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "She says she never knew the workers were North Korean.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Her lawyers wrote that she did come to realise the job wasn't legitimate.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "But she kept going, they said, out of fear of losing the means to care for her dying mother.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "At sentencing, she said a lawyer had told her it was a gray area.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Her public defender called her a pawn, and said that when the word enemy came up, the country on her mind was Pakistan.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "The judge drew the line between the two.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "He said she may have got involved unwittingly at first.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "But he found she knew she was helping some enemy of the United States.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "Which enemy she had in mind, he said, wasn't clear.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "About twelve weeks after that federal-prison message, the FBI came to the house.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "She wasn't home.",
+    "pause_after_s": 0.8
+   }
+  ],
+  "edit_silences": [
+   {
+    "after_segment": 10,
+    "seconds": 3.0
+   },
+   {
+    "after_segment": 14,
+    "seconds": 3.0
+   }
+  ]
+ },
+ {
+  "chapter": "10:04 EXHIBIT E - THE SLIP",
+  "mode": "Exposition",
+  "engine": "kokoro-82m-onnx",
+  "voice": "am_michael",
+  "lang": "en-us",
+  "speed": 1.04,
+  "words": 278,
+  "segments": [
+   {
+    "text": "Exhibit E.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "So what gave her away?",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "The record goes quiet on which thread mattered most.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "The affidavit doesn't rank them.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "It stacks them.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "By date, the first picture of her in this file came from a company's camera, in May twenty twenty-three.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "The second came a month later, and she posted it herself.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "An FBI agent swore that a video on her own social media account showed more than ten laptops that appeared to be running.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "But other threads were already running.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "Companies the FBI contacted went back through their records.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "One found a photo its new hire had sent of a voided paycheck, addressed to her house.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "In September, a cyber-security firm got a tip that led it to three identities also used at her farm.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "In early October, another laptop host's customer rerouted a laptop to her, by name.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "On October twenty-fifth, a judge signed the search warrant.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "That same day, she admitted, she sent a worker a receipt for a laptop she'd shipped to Pakistan.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "That worker had taken leave, saying his father was ill, and was downloading large amounts of company data.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Late October, agents searched the house and seized more than ninety laptops.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "She warned her group chat.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "Then a member messaged her privately: delete everything.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "She deleted, by her own estimate, maybe ten conversations, and admitted it to the FBI.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "It counted against her at sentencing, as obstruction.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "When she was charged, the government put the scheme's revenue at six point eight million dollars.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Once more records came in, it became seventeen point one million.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "The last part of this file is still happening.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "Subscribe, and you'll hear when it moves.",
+    "pause_after_s": 0.8
+   }
+  ],
+  "edit_silences": []
+ },
+ {
+  "chapter": "11:46 EXHIBIT F - THE LEDGER",
+  "mode": "Court outcome",
+  "engine": "kokoro-82m-onnx",
+  "voice": "am_michael",
+  "lang": "en-us",
+  "speed": 1.019,
+  "words": 299,
+  "segments": [
+   {
+    "text": "Exhibit F.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "The ledger.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "May twenty twenty-four, a grand jury indicted her under seal.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "A week later, she was arrested at home in Arizona.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "The State Department offered up to five million dollars for information on the network behind her.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "In February twenty twenty-five, she pleaded guilty to three crimes.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "Conspiracy to commit wire fraud, aggravated identity theft, and conspiracy to launder money.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Then, in May, the court found she couldn't afford the flight to her own sentencing.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "It ordered the Marshals to pay.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "One way.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "The order says it doesn't cover her return travel.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "July twenty-fourth, twenty twenty-five.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "The judge calculated her guidelines at about twenty-two to thirty-one years.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Under her plea deal, prosecutors asked for the top of the agreed range, a hundred and eleven months.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "She got a hundred and two.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "Eight and a half years, starting that afternoon.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "The judge said he thought it exceedingly unlikely she'd ever break the law again.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "He told her he hoped she'd make good use of the time.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Now the ledger.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "On one side sits seventeen point one million dollars, the revenue the I R S estimated these jobs brought in.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Against that, the court ordered a forfeiture of about two hundred and eighty-five thousand dollars.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Restitution to victims, about twenty thousand.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "One company's entire documented loss was a single laptop that never came back.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Remember F C's nine hundred and fifty-two thousand in wages?",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "That's nearly fifty times the restitution for everyone.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "One condition of her release bans her from using any remote-desktop application at all.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "The same kind of software she once said she installed every day.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "The Bureau of Prisons' locator, as of December twenty twenty-six, projects her release in April twenty thirty-two.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "The three people charged under aliases alongside her are presumed innocent, and still at large.",
+    "pause_after_s": 0.8
+   }
+  ],
+  "edit_silences": []
+ },
+ {
+  "chapter": "13:48 LATE TWIST - THE FARM DIDN'T CLOSE",
+  "mode": "Reveal",
+  "engine": "kokoro-82m-onnx",
+  "voice": "am_michael",
+  "lang": "en-us",
+  "speed": 0.988,
+  "words": 172,
+  "segments": [
+   {
+    "text": "But the search didn't end everything at once.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "One company's own payroll records show a remote engineer, listed in Arizona, still being paid until November twenty-second, twenty twenty-three.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "That's about four weeks after the search.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "The record doesn't say why.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "February twenty twenty-six.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "Same courtroom, same judge.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Oleksandr Didenko, a Ukrainian man the prosecutor called essentially a one-stop shop for workers like hers, pleaded guilty.",
+    "pause_after_s": 0.28,
+    "ipa": {
+     "Didenko": "dɪdˈɛŋkoʊ",
+     "Oleksandr": "ˌoʊlɛksˈɑːndɚ"
+    }
+   },
+   {
+    "text": "He got five years.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "She got eight and a half.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "The judge explained the difference.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "She was an American citizen aiding North Korea, which he said raised unique concerns.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "He also called her far less sophisticated.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "In May twenty twenty-six, two more Americans who hosted laptops got eighteen months each.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "The Justice Department called them the seventh and eighth such sentences in five months.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "And it isn't only America.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "Radio-Canada and the CBC reported that in April twenty twenty-six, police in Surrey, British Columbia, raided a home they suspected of hosting a laptop farm.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "The man living there hasn't been charged, and the court records are sealed.",
+    "pause_after_s": 0.8
+   }
+  ],
+  "edit_silences": []
+ },
+ {
+  "chapter": "15:03 THE 3 CHECKS",
+  "mode": "The 3 Checks",
+  "engine": "kokoro-82m-onnx",
+  "voice": "am_michael",
+  "lang": "en-us",
+  "speed": 1.009,
+  "words": 144,
+  "segments": [
+   {
+    "text": "Three checks from this file.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "General safety information, not advice.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "One, for anyone who hires remotely.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "In this file, the step that stopped workers cold was the one they couldn't do from far away.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "When federal jobs asked for fingerprints, one worker quit and another was never hired.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "Ask for one step that has to happen in person.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Two, for you.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "The people in this file ended up with tax bills for jobs they never had.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Once a year, look at the income your tax office has on record in your name.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "An employer you've never heard of is the warning sign.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Three, for someone you love who's job-hunting online.",
+    "pause_after_s": 0.28
+   },
+   {
+    "text": "A job that asks them to receive laptops, keep them switched on, or deposit someone else's pay isn't a job.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "It's this file.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Where to report it, in four countries, is on screen now.",
+    "pause_after_s": 0.8
+   }
+  ],
+  "edit_silences": []
+ },
+ {
+  "chapter": "15:55 ECHO",
+  "mode": "Reveal",
+  "engine": "kokoro-82m-onnx",
+  "voice": "am_michael",
+  "lang": "en-us",
+  "speed": 0.988,
+  "words": 50,
+  "segments": [
+   {
+    "text": "In twenty twenty, strangers asked her to be the U S face of their company.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Prosecutors say she never met a single one of them.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "Three years later, a company switched on a camera, and hers was the face it found.",
+    "pause_after_s": 0.34
+   },
+   {
+    "text": "For her, case closed.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "For the network, case still open.",
+    "pause_after_s": 0.8
+   }
+  ],
+  "edit_silences": []
+ },
+ {
+  "chapter": "16:13 BRIDGE",
+  "mode": "Exposition",
+  "engine": "kokoro-82m-onnx",
+  "voice": "am_michael",
+  "lang": "en-us",
+  "speed": 1.04,
+  "words": 28,
+  "segments": [
+   {
+    "text": "She was the face for people no one could see.",
+    "pause_after_s": 0.3
+   },
+   {
+    "text": "Next file: a company video call where, Hong Kong police say, the familiar faces on screen were fakes.",
+    "pause_after_s": 0.8
+   }
+  ],
+  "edit_silences": []
+ }
+]

@@ -1,0 +1,12 @@
+# chapman/full_script.md
+words 2552 · est. 17:00 at 150 wpm · sentences 243
+sentence words: mean 10.5 · median 10 · sd 5.9 · <=6w 30% · >=25w 1%
+target (22d R10): body chapters mean 10-13 · sd >= 5 · <=6w 18-32% · >=25w <= 5%  (cold open alone: mean 6-10)
+re-hook markers 31 (target 13-20 per 16 min)
+[10:16] REVIEW             'she knew': But he found she knew she was helping some enemy of the United States.
+[   --] INFO               P1: opened 41s, paid 463s = 45% of runtime
+[   --] INFO               P2: opened 488s, paid 616s = 60% of runtime
+[ 0:00] INFO               first number/date word at word 1 (target <= 10)
+[   --] INFO               but/so/then/instead links: 18 (7.1 per 1k words); 'and then': 0
+
+0 flags, 1 REVIEW items. A clean script has 0 flags (0 BANNED, 0 DIGIT/SYMBOL, 0 RE-HOOK GAP, 0 PROMISE, 0 LONG, 0 COLD OPEN...); every REVIEW item must be cleared in the claim log.

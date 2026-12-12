@@ -1,0 +1,98 @@
+{
+ "ColdBrew": {
+  "f150_sent": 9,
+  "f150_mean": 16.7,
+  "f150_max": 33,
+  "f150_min": 4,
+  "nums": 3,
+  "first_number_at_word": 48
+ },
+ "Labubu": {
+  "f150_sent": 10,
+  "f150_mean": 15,
+  "f150_max": 28,
+  "f150_min": 5,
+  "nums": 7,
+  "first_number_at_word": 2
+ },
+ "Caser": {
+  "f150_sent": 15,
+  "f150_mean": 10,
+  "f150_max": 23,
+  "f150_min": 1,
+  "nums": 7,
+  "first_number_at_word": 11
+ },
+ "Coffeezilla": {
+  "f150_sent": 13,
+  "f150_mean": 11.5,
+  "f150_max": 23,
+  "f150_min": 1,
+  "nums": 1,
+  "first_number_at_word": 25
+ },
+ "Magnates": {
+  "f150_sent": 8,
+  "f150_mean": 18.8,
+  "f150_max": 31,
+  "f150_min": 3,
+  "nums": 2,
+  "first_number_at_word": 145
+ },
+ "fernChina": {
+  "f150_sent": 19,
+  "f150_mean": 7.9,
+  "f150_max": 19,
+  "f150_min": 1,
+  "nums": 7,
+  "first_number_at_word": 9
+ },
+ "fernMinecraft": {
+  "f150_sent": 16,
+  "f150_mean": 9.4,
+  "f150_max": 20,
+  "f150_min": 1,
+  "nums": 1,
+  "first_number_at_word": 101
+ },
+ "LEM_Cicada": {
+  "f150_sent": 7,
+  "f150_mean": 21.4,
+  "f150_max": 28,
+  "f150_min": 14,
+  "nums": 4,
+  "first_number_at_word": 2
+ },
+ "LEM_MH370": {
+  "f150_sent": 9,
+  "f150_mean": 16.7,
+  "f150_max": 23,
+  "f150_min": 10,
+  "nums": 6,
+  "first_number_at_word": 7
+ },
+ "BarelySoc": {
+  "f150_sent": 9,
+  "f150_mean": 16.7,
+  "f150_max": 38,
+  "f150_min": 3,
+  "nums": 8,
+  "first_number_at_word": 47
+ },
+ "Hadalogy": {
+  "f150_sent": 12,
+  "f150_mean": 12.5,
+  "f150_max": 21,
+  "f150_min": 6,
+  "nums": 5,
+  "first_number_at_word": 0
+ },
+ "Blackfiles": {
+  "f150_sent": 14,
+  "f150_mean": 10.7,
+  "f150_max": 40,
+  "f150_min": 1,
+  "nums": 7,
+  "first_number_at_word": 1
+ }
+}

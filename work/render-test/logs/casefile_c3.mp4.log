@@ -1,0 +1,9 @@
+
+Error: concurrency is set higher than the amount of CPU cores available. Available CPU cores: 2, value set: 3
+    at Object.validateConcurrency (/workspace/projects/0d24d0f1-af4d-4253-bb2c-bb4c3a66b522/work/render-test/node_modules/@remotion/renderer/dist/validate-concurrency.js:24:23)
+    at renderVideoFlow (/workspace/projects/0d24d0f1-af4d-4253-bb2c-bb4c3a66b522/work/render-test/node_modules/@remotion/cli/dist/render-flows/render.js:70:32)
+    at render (/workspace/projects/0d24d0f1-af4d-4253-bb2c-bb4c3a66b522/work/render-test/node_modules/@remotion/cli/dist/render.js:133:40)
+    at runCli (/workspace/projects/0d24d0f1-af4d-4253-bb2c-bb4c3a66b522/work/render-test/node_modules/@remotion/cli/dist/index.js:108:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async cli (/workspace/projects/0d24d0f1-af4d-4253-bb2c-bb4c3a66b522/work/render-test/node_modules/@remotion/cli/dist/index.js:227:18)
+{'cmd': 'npx remotion render build CaseFile out/casefile_c3.mp4 --concurrency=3', 'rc': 1, 'wall_s': 3.5, 'peak_tree_rss_mb': 112, 'min_memavailable_mb': 2767, 'end': '21:07:40'}

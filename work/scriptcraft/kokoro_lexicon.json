@@ -1,0 +1,17 @@
+{
+ "_note": "Kokoro (espeak en-us) pronunciation fixes for The Soft Heist. 'respell' changes the audio text only; 'ipa' swaps the espeak phonemes of a word for the IPA given (render_kokoro.py). Each entry was checked by a Whisper base.en round trip on 12 Dec 2026 unless marked unverified.",
+ "respell": {
+  "U.S.": "U S",
+  "IRS": "I R S",
+  "Haoran Xu": "How-rahn Shoo",
+  "Shenyang": "Shun-yahng",
+  "Yanji": "Yen-jee",
+  "Abuja": "Ah-boo-jah"
+ },
+ "ipa": {
+  "Dandong": "dˈɑːndˈʊŋ",
+  "Busan": "buːsˈɑːn",
+  "Didenko": "dɪdˈɛŋkoʊ",
+  "Oleksandr": "ˌoʊlɛksˈɑːndɚ"
+ }
+}

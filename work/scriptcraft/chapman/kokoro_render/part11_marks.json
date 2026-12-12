@@ -1,0 +1,21 @@
+{
+ "chapter": "16:13 BRIDGE",
+ "duration_s": 10.39,
+ "speech_s": 9.29,
+ "words": 28,
+ "speech_wpm": 180.9,
+ "marks": [
+  {
+   "seg": 0,
+   "start": 0.0,
+   "end": 2.291,
+   "text": "She was the face for people no one could see."
+  },
+  {
+   "seg": 1,
+   "start": 2.591,
+   "end": 9.587,
+   "text": "Next file: a company video call where, Hong Kong police say, the familiar faces on screen were fakes."
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "handle": "@Falsumdoc",
+ "name": "Falsum",
+ "channelId": "UCgxCAm6A9oxbSGdPPMQJFjg",
+ "desc": "I make high quality academia documentaries",
+ "latest": [
+  {
+   "id": "9pnntnVKfj8",
+   "title": "The \u201cFood Psychologist\u201d Who Fooled The World",
+   "meta": [
+    "90K",
+    "9mo ago"
+   ],
+   "dur": [
+    "15:51"
+   ]
+  },
+  {
+   "id": "OyMzW1NYB84",
+   "title": "The Fall of Psychology\u2019s Biggest Fraud",
+   "meta": [
+    "958K",
+    "10mo ago"
+   ],
+   "dur": [
+    "18:33"
+   ]
+  }
+ ],
+ "about": {
+  "subscriberCountText": "4.09K subscribers",
+  "viewCountText": "1,047,612 views",
+  "videoCountText": "2 videos",
+  "joinedDateText": "Joined Oct 18, 2025",
+  "country": null
+ }
+}

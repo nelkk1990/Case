@@ -1,0 +1,41 @@
+== co_A_camera.md
+0:00.0  May the eighth, twenty twenty-three. An insurer watches a new hire's laptop.
+0:04.5  Day one. It tries to install remote-access software. A login attempt arrives from the Seychelles.
+0:10.1  Security switches on the camera.
+0:12.0  [silence 2s]
+0:14.0  [SCREEN: FBI affidavit p14, highlighted: "turned on the laptop's camer
+0:14.0  He'd said he was recovering from surgery, at his parents' place.
+0:18.1  The camera found a woman in Arizona.
+0:20.8  Prosecutors say she helped workers into jobs at three hundred and nine companies.
+0:25.6  Those jobs brought in seventeen point one million dollars. She kept about one in every hundred.
+0:31.6  Christina Chapman. Convicted. Says she never knew who the workers were, though prosecutors say they were North Korean.
+0:38.4  The FBI affidavit describes that photo.
+0:40.6  It also describes one login, from a city on the North Korean border.
+0:45.5  END
+== co_B_ownwords.md
+0:00.0  August the second, twenty twenty-three. A woman in Arizona messages a group chat.
+0:04.9  [silence 3s]
+0:07.9  [SCREEN: message types on in silence: "I can go to FEDERAL PRISON for 
+0:07.9  Then she went back to work.
+0:10.1  Her job, prosecutors say, was to be the American address for workers who weren't in America.
+0:16.1  Sixty-eight stolen or borrowed identities. Three hundred and nine companies.
+0:19.9  Seventeen point one million dollars passed through, and she kept about one in every hundred.
+0:25.5  Prosecutors say the workers were North Korean. She says she never knew.
+0:30.0  On that question, her messages settle nothing at all.
+0:33.4  They do settle another one. Thirteen months earlier, she'd written that a lawyer had warned her.
+0:39.4  So why didn't she stop?
+0:41.2  It started with one message, on LinkedIn, in twenty twenty.
+0:45.0  END
+== co_C_login.md
+0:00.0  July the third, twenty twenty-two. A device in Dandong, China, logs into an American woman's payment account.
+0:06.4  Dandong sits on the border with North Korea.
+0:09.4  Every other time, that device hid its location.
+0:12.4  This once, it didn't.
+0:13.9  [SCREEN: FBI affidavit p20, highlighted: "the only time the device did
+0:13.9  The account belonged to Christina Chapman, in Arizona.
+0:16.9  Prosecutors say she helped workers get jobs at three hundred and nine companies.
+0:21.8  Those jobs brought in seventeen point one million dollars, and she kept about one in every hundred.
+0:28.1  Prosecutors say the workers were North Korean. She says she never knew.
+0:32.6  An FBI agent swore she'd have had to be in direct contact with whoever logged in that day.
+0:39.4  So how did a house in Arizona end up answering to Dandong?
+0:43.9  END
